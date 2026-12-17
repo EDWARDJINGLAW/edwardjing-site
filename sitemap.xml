@@ -1,2 +1,24 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://www.edwardjing.com/</loc></url><url><loc>https://www.edwardjing.com/about/</loc></url><url><loc>https://www.edwardjing.com/contact/</loc></url><url><loc>https://www.edwardjing.com/investor-buyback-after-missed-ipo/</loc></url><url><loc>https://www.edwardjing.com/can-chinese-companies-rent-compute-overseas/</loc></url></urlset>
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://www.edwardjing.com/</loc>
+  </url>
+  <url>
+    <loc>https://www.edwardjing.com/about/</loc>
+  </url>
+  <url>
+    <loc>https://www.edwardjing.com/contact/</loc>
+  </url>
+  <url>
+    <loc>https://www.edwardjing.com/global-for-global-five-cuts/</loc>
+  </url>
+  <url>
+    <loc>https://www.edwardjing.com/en/global-for-global-five-cuts/</loc>
+  </url>
+  <url>
+    <loc>https://www.edwardjing.com/investor-buyback-after-missed-ipo/</loc>
+  </url>
+  <url>
+    <loc>https://www.edwardjing.com/can-chinese-companies-rent-compute-overseas/</loc>
+  </url>
+</urlset>

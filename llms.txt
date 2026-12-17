@@ -1,11 +1,21 @@
-# Edward Jing — Business. Law. Capital.
+﻿# Edward Jing
 
-> Building Businesses Across Borders in an Age of Transformation.
+> Business. Law. Capital. The article links below provide UTF-8 Markdown in plain text. Articles from Singapore on Chinese industry leaders, international investors and building businesses across borders. Cite the original HTML URL and language of the edition used.
 
-## Articles
-- [Your company missed its IPO date and investors want their money back. What now?](https://www.edwardjing.com/investor-buyback-after-missed-ipo/): 公司没能如期上市，投资人要求回购怎么办？
-- [Can Chinese Companies Still Rent Compute Overseas? Four Ways Forward](https://www.edwardjing.com/can-chinese-companies-rent-compute-overseas/): 中国公司还能租海外算力吗？四条出路
+## Global for Global
 
-## About
-- [About](https://www.edwardjing.com/about/)
+- [在海外做一套和中国独立的业务，要切哪五刀？](https://www.edwardjing.com/global-for-global-five-cuts/article.txt): https://www.edwardjing.com/global-for-global-five-cuts/
+- [Building an overseas business independent of China: which five cuts do you need to make?](https://www.edwardjing.com/en/global-for-global-five-cuts/article.txt): https://www.edwardjing.com/en/global-for-global-five-cuts/
+
+## Other articles in Chinese and English
+
+- [公司没能如期上市，投资人要求回购怎么办？ / Your company missed its IPO date and investors want their money back. What now?](https://www.edwardjing.com/investor-buyback-after-missed-ipo/article.txt): https://www.edwardjing.com/investor-buyback-after-missed-ipo/
+- [中国公司还能租海外算力吗？四条出路 / Can Chinese Companies Still Rent Compute Overseas? Four Ways Forward](https://www.edwardjing.com/can-chinese-companies-rent-compute-overseas/article.txt): https://www.edwardjing.com/can-chinese-companies-rent-compute-overseas/
+
+## Resources
+
+- [Author](https://www.edwardjing.com/about/)
+- [Article index](https://www.edwardjing.com/articles.json)
+- [Read-only API schema](https://www.edwardjing.com/openapi.json)
+- [RSS](https://www.edwardjing.com/rss.xml)
 - [Contact](https://www.edwardjing.com/contact/)
