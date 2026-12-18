@@ -1,0 +1,51 @@
+# Delaware, USA, or China? Who can sign the deal?
+
+From the Lab to the Listing · 02 / 03  ·  Edward Jing  ·  2026-12-18
+
+https://www.edwardjing.com/en/scientist-founders-companies/
+
+[中文版](https://www.edwardjing.com/scientist-founders-companies/)
+
+The scientist was drawing up his first cap table. I would put it next to the signature page of the licensing deal he hopes to strike in five years. Which company could deliver on its promises? Whose shareholders would benefit?
+
+Suppose the scientist’s Delaware company licenses the original invention from his American university. His Chinese company develops the second generation. A multinational wants exclusive rights outside China. The two companies share a founder. They may have quite different shareholders.
+
+Can the American company sublicense the university’s technology? Will the Chinese company let it use the improvements and trial data? If the entire upfront payment goes to Delaware, what will the investors who paid for the second generation in China have to say?
+
+Put Delaware in charge and it needs access to the improvements. Put China in charge and it needs a licence from the university or a valid sublicence. Divide the world between them and each will want to know who gets the next invention. What Delaware can license out to China depends on what it licensed in from the university.
+
+Try a lawsuit. A US patent holder offers to settle with Delaware in return for a worldwide cross-licence. The crucial improvement belongs to the Chinese company. What if its board says no?
+
+As China and America compete for technology, jurisdiction can turn on which way the money travels. Suppose the scientist gets a US green card. His stake can count towards eligibility for certain US research grants. Yet permanent residence alone does not make him a US national for the Committee on Foreign Investment in the United States (CFIUS). Starting from scratch in Delaware rarely raises a CFIUS question. A later investment might, depending on the deal and who gains control.
+
+Reverse the flow of capital and the same green card makes him a US person under America’s outbound investment rules. He now faces the same question as an American fund. Can he invest in his own Chinese company?
+
+The COINS Act put such restrictions on a statutory footing. Drug development alone does not trigger the current rules. Developing certain AI systems could. Some investments are prohibited, others must be notified to the US Treasury. A national interest exemption is possible. Transferring controlled technology may separately require an export licence.
+
+China has its own questions if an offshore parent seeks a Hong Kong listing. How much of the business sits onshore? Where is it run? Some issuers have been asked to unwind their offshore holding structures, known as red chips. A green card does little to explain why this company needs one.
+
+Suppose the buyer offers cash tomorrow for ten years of overseas exclusivity. Should the founder sign? I would ask how much cash he needs to see the next set of results.
+
+## From the Lab to the Listing
+
+- [Can a scientist take his invention home?](https://www.edwardjing.com/en/scientist-founders-patents/)
+- [Delaware, USA, or China? Who can sign the deal?](https://www.edwardjing.com/en/scientist-founders-companies/)
+- [One drug, two valuations. Why?](https://www.edwardjing.com/en/scientist-founders-capital/)
+
+## Sources
+
+- [NIH small business eligibility](https://seed.nih.gov/small-business-funding/small-business-program-basics/eligibility-criteria)
+- [31 CFR §800.223 · Foreign national](https://www.law.cornell.edu/cfr/text/31/800.223)
+- [31 CFR §800.208 · Control](https://www.law.cornell.edu/cfr/text/31/800.208)
+- [31 CFR §800.302 · Greenfield example](https://www.law.cornell.edu/cfr/text/31/800.302)
+- [US Treasury · Outbound investment](https://home.treasury.gov/policy-issues/international/outbound-investment-program)
+- [31 CFR §850.229 · US person](https://www.law.cornell.edu/cfr/text/31/850.229)
+- [Treasury · COINS proposed rule](https://home.treasury.gov/system/files/206/Fact-Sheet-FAQs-COINS-Act-NPRM.pdf#page=1)
+- [National interest exemption](https://home.treasury.gov/policy-issues/international/outbound-investment-program/national-interest-exemption-submission-instructions)
+- [US export licences · EAR Part 742](https://www.bis.gov/regulations/ear/742)
+- [CSRC · Overseas listing rules](https://www.csrc.gov.cn/csrc/c101954/c7124478/7124478/files/%E9%99%84%E4%BB%B61%EF%BC%9A%E5%A2%83%E5%86%85%E4%BC%81%E4%B8%9A%E5%A2%83%E5%A4%96%E5%8F%91%E8%A1%8C%E8%AF%81%E5%88%B8%E5%92%8C%E4%B8%8A%E5%B8%82%E7%AE%A1%E7%90%86%E8%AF%95%E8%A1%8C%E5%8A%9E%E6%B3%95.pdf#page=5)
+- [King & Wood · Red-chip structures](https://www.kingandwood.com/cn/zh/insights/latest-thinking/2026-regulatory-rules-for-red-chip-structures-can-they-still-be-established-should-existing-structures-be-unwound-a-comprehensive-guide-for-corporate-decision-making.html)
+
+Adapted from an anonymised consultation. Later scenarios and financing examples are hypothetical. Public transactions are sourced separately. For general discussion only, not legal or investment advice.
+
+[Contact Edward Jing](https://www.edwardjing.com/contact/)

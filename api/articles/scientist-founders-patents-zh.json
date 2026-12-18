@@ -1,0 +1,29 @@
+{
+  "id": "scientist-founders-patents-zh",
+  "title": "在美国大学做出的发明，能跟着博士回国吗？",
+  "languages": [
+    "zh-Hans"
+  ],
+  "datePublished": "2026-12-18",
+  "url": "https://www.edwardjing.com/scientist-founders-patents/",
+  "summary": "中国博士在美国大学做出发明，回国研发新药，谁有权申请第二件专利？从大学许可、资助条款谈到后续改进。",
+  "markdown": "https://www.edwardjing.com/scientist-founders-patents/article.txt",
+  "json": "https://www.edwardjing.com/api/articles/scientist-founders-patents-zh.json",
+  "featured": true,
+  "translation": "https://www.edwardjing.com/en/scientist-founders-patents/",
+  "series": "科学家团队创业三部曲",
+  "position": 1,
+  "author": "Edward Jing",
+  "bodyMarkdown": "# 在美国大学做出的发明，能跟着博士回国吗？\n\n科学家团队创业三部曲 · 01 / 03  ·  Edward Jing  ·  2026-12-18\n\nhttps://www.edwardjing.com/scientist-founders-patents/\n\n[English](https://www.edwardjing.com/en/scientist-founders-patents/)\n\n科学家可以选择下一间实验室。他的发明能否跟着走，要看他离开上一间实验室时，手里究竟有什么权利。\n\n最近，一位持中国护照的博士来找我。他在美国一所大学做出了一项发明，学校已经就基础技术提交了专利申请。据他介绍，这项研究得到了美国政府资助。他手里还有几份国内高校的教职邀请。这项技术将来值多少钱？我们谈到了几千万。\n\n他想先弄清楚，创业的第一家公司，设在中国，还是美国特拉华州？换句话说，创始团队和第一批投资人的名字，应该出现在哪家公司的股权表（cap table）上？\n\n他还有个问题。假如明天就去国内大学报到，继续用这项技术开发新药，在中国取得了新的突破，谁有权申请第二件专利？\n\n第一件也得回头看。即使申请文件把他列为发明人，也不能据此认定他拥有申请权。要弄清谁能把技术许可给公司，还要翻出当年进实验室时签的文件、此后的权利转让书和项目资助协议。\n\n和美国大学谈判，买断专利申请权是一条路，学校保留权利、公司取得独家许可是另一条。假设学校肯给全球独家，创业者也值得多问一句。公司能否把其中一个市场再许可给别人？实验室明年做出的改进，今天这份合同管得着吗？\n\n资助合同也可能影响工厂选址。假如这项发明受美国联邦资助的相关规则约束，要独家取得在美国使用或销售的权利，就得先弄清美国本土制造要求是否适用、能否豁免。\n\n如果他回国后承担了新学校的研究任务，第二件发明还可能牵涉中国高校的职务发明规则。假如产品同时用到两项技术，他可能得同两所学校各谈一次。\n\n再往前想一步。假如他在中美各办一家公司，一家拿到基础技术，另一家拿到改进技术。五年后，有人来谈海外独家。哪家公司有权签字？这笔钱又该进谁的账户？\n\n## 科学家团队创业三部曲\n\n- [在美国大学做出的发明，能跟着博士回国吗？](https://www.edwardjing.com/scientist-founders-patents/)\n- [美国特拉华州还是中国？两家公司，谁有权签字？](https://www.edwardjing.com/scientist-founders-companies/)\n- [同一款药，为什么投资人会给出两种估值？](https://www.edwardjing.com/scientist-founders-capital/)\n\n## 参考资料\n\n- [美国最高法院  Stanford v Roche](https://www.supremecourt.gov/opinions/boundvolumes/563bv.pdf#page=855)\n- [MIT 技术许可办公室](https://tlo.mit.edu/understand-ip/understanding-licensing-process)\n- [中国专利法第六条](https://www.cnipa.gov.cn/art/2020/11/23/art_97_155167.html?siteId=qingdao)\n- [美国法典 35 USC §204](https://uscode.house.gov/us/usc/t35/s204/)\n\n本文取材于匿名化咨询，后续情节与交易数字为推演，公开案例另据披露。仅供一般讨论，不构成法律或投资意见。\n\n[联系景岗](https://www.edwardjing.com/contact/)\n",
+  "sources": [
+    "https://www.supremecourt.gov/opinions/boundvolumes/563bv.pdf#page=855",
+    "https://tlo.mit.edu/understand-ip/understanding-licensing-process",
+    "https://www.cnipa.gov.cn/art/2020/11/23/art_97_155167.html?siteId=qingdao",
+    "https://uscode.house.gov/us/usc/t35/s204/"
+  ],
+  "related": [
+    "https://www.edwardjing.com/scientist-founders-companies/",
+    "https://www.edwardjing.com/scientist-founders-capital/"
+  ],
+  "contact": "https://www.edwardjing.com/contact/"
+}

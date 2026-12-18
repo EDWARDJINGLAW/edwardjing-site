@@ -1,0 +1,42 @@
+# Can a scientist take his invention home?
+
+From the Lab to the Listing · 01 / 03  ·  Edward Jing  ·  2026-12-18
+
+https://www.edwardjing.com/en/scientist-founders-patents/
+
+[中文版](https://www.edwardjing.com/scientist-founders-patents/)
+
+A scientist can choose his next laboratory. Whether his invention can travel with him depends on what he signed at the last one.
+
+A Chinese scientist came to see me recently. He had made an invention at an American university, with US government support, he told me. The university had filed a patent application. Several universities in China had offered him jobs. Talk of the invention’s commercial potential had already run to eight figures.
+
+He wanted to know where to set up the team’s first company. China or the US state of Delaware? In other words, on whose cap table should the founders and their first investors appear?
+
+His second question looked a little further ahead. Suppose he took up a university post in China tomorrow and made a major advance while developing a new drug there. Who would be entitled to file the second patent application?
+
+Even the first takes some unravelling. Being named as an inventor tells us little about title. To find out who can license it, I would want to see the papers he signed when he joined the lab, any subsequent assignments and the terms of the research funding.
+
+He might try to acquire the application outright. Or the university might retain title and offer his company an exclusive licence. Even a worldwide exclusive leaves room for two awkward questions. Can the company sublicense a single territory to a partner? What happens if the American lab improves the technology next year?
+
+The grant may even influence the choice of factory. For certain federally funded inventions, exclusive US rights to use or sell come with a requirement to manufacture substantially in America, subject to a possible waiver.
+
+His new university may have a claim of its own under China’s rules on inventions made in the course of employment. The hardest product to bring to market may be the one that needs permission from both laboratories.
+
+Now give him two companies. One has rights to the original invention, the other to the improvement. Five years on, a buyer wants exclusive rights outside China. Which company can sign? And whose shareholders stand to gain?
+
+## From the Lab to the Listing
+
+- [Can a scientist take his invention home?](https://www.edwardjing.com/en/scientist-founders-patents/)
+- [Delaware, USA, or China? Who can sign the deal?](https://www.edwardjing.com/en/scientist-founders-companies/)
+- [One drug, two valuations. Why?](https://www.edwardjing.com/en/scientist-founders-capital/)
+
+## Sources
+
+- [US Supreme Court · Stanford v Roche](https://www.supremecourt.gov/opinions/boundvolumes/563bv.pdf#page=855)
+- [MIT Technology Licensing Office](https://tlo.mit.edu/understand-ip/understanding-licensing-process)
+- [Patent Law of China · Article 6](https://www.cnipa.gov.cn/art/2020/11/23/art_97_155167.html?siteId=qingdao)
+- [35 USC §204 · US manufacturing](https://uscode.house.gov/us/usc/t35/s204/)
+
+Adapted from an anonymised consultation. Later scenarios and financing examples are hypothetical. Public transactions are sourced separately. For general discussion only, not legal or investment advice.
+
+[Contact Edward Jing](https://www.edwardjing.com/contact/)

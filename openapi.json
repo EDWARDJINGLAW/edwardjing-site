@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Edward Jing | Public articles",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "servers": [
     {
@@ -80,6 +80,11 @@
                           },
                           "alternativeHeadline": {
                             "type": "string"
+                          },
+                          "position": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "description": "Reading order within the series, per language."
                           }
                         }
                       }
@@ -105,6 +110,12 @@
             "schema": {
               "type": "string",
               "enum": [
+                "scientist-founders-patents-zh",
+                "scientist-founders-patents-en",
+                "scientist-founders-companies-zh",
+                "scientist-founders-companies-en",
+                "scientist-founders-capital-zh",
+                "scientist-founders-capital-en",
                 "global-for-global-five-cuts-zh",
                 "global-for-global-five-cuts-en",
                 "investor-buyback-after-missed-ipo",
@@ -171,6 +182,22 @@
                       "items": {
                         "type": "string"
                       }
+                    },
+                    "position": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "description": "Reading order within the series, per language."
+                    },
+                    "related": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "format": "uri"
+                      }
+                    },
+                    "contact": {
+                      "type": "string",
+                      "format": "uri"
                     }
                   }
                 }

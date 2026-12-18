@@ -1,6 +1,15 @@
-﻿# Edward Jing
+# Edward Jing
 
 > Business. Law. Capital. The article links below provide UTF-8 Markdown in plain text. Articles from Singapore on Chinese industry leaders, international investors and building businesses across borders. Cite the original HTML URL and language of the edition used.
+
+## 科学家团队创业三部曲 / From the Lab to the Listing
+
+- 1 (zh-Hans) [在美国大学做出的发明，能跟着博士回国吗？](https://www.edwardjing.com/scientist-founders-patents/article.txt) · [HTML](https://www.edwardjing.com/scientist-founders-patents/) · [JSON](https://www.edwardjing.com/api/articles/scientist-founders-patents-zh.json)
+- 1 (en) [Can a scientist take his invention home?](https://www.edwardjing.com/en/scientist-founders-patents/article.txt) · [HTML](https://www.edwardjing.com/en/scientist-founders-patents/) · [JSON](https://www.edwardjing.com/api/articles/scientist-founders-patents-en.json)
+- 2 (zh-Hans) [美国特拉华州还是中国？两家公司，谁有权签字？](https://www.edwardjing.com/scientist-founders-companies/article.txt) · [HTML](https://www.edwardjing.com/scientist-founders-companies/) · [JSON](https://www.edwardjing.com/api/articles/scientist-founders-companies-zh.json)
+- 2 (en) [Delaware, USA, or China? Who can sign the deal?](https://www.edwardjing.com/en/scientist-founders-companies/article.txt) · [HTML](https://www.edwardjing.com/en/scientist-founders-companies/) · [JSON](https://www.edwardjing.com/api/articles/scientist-founders-companies-en.json)
+- 3 (zh-Hans) [同一款药，为什么投资人会给出两种估值？](https://www.edwardjing.com/scientist-founders-capital/article.txt) · [HTML](https://www.edwardjing.com/scientist-founders-capital/) · [JSON](https://www.edwardjing.com/api/articles/scientist-founders-capital-zh.json)
+- 3 (en) [One drug, two valuations. Why?](https://www.edwardjing.com/en/scientist-founders-capital/article.txt) · [HTML](https://www.edwardjing.com/en/scientist-founders-capital/) · [JSON](https://www.edwardjing.com/api/articles/scientist-founders-capital-en.json)
 
 ## Global for Global
 

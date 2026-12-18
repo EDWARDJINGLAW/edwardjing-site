@@ -1,0 +1,33 @@
+{
+  "id": "scientist-founders-capital-en",
+  "title": "One drug, two valuations. Why?",
+  "languages": [
+    "en"
+  ],
+  "datePublished": "2026-12-18",
+  "url": "https://www.edwardjing.com/en/scientist-founders-capital/",
+  "summary": "How territorial rights, trial costs and dilution shape a biotech valuation, from the first university licence to an IPO.",
+  "markdown": "https://www.edwardjing.com/en/scientist-founders-capital/article.txt",
+  "json": "https://www.edwardjing.com/api/articles/scientist-founders-capital-en.json",
+  "featured": true,
+  "translation": "https://www.edwardjing.com/scientist-founders-capital/",
+  "series": "From the Lab to the Listing",
+  "position": 3,
+  "author": "Edward Jing",
+  "bodyMarkdown": "# One drug, two valuations. Why?\n\nFrom the Lab to the Listing · 03 / 03  ·  Edward Jing  ·  2026-12-18\n\nhttps://www.edwardjing.com/en/scientist-founders-capital/\n\n[中文版](https://www.edwardjing.com/scientist-founders-capital/)\n\nGive two funds the same clinical data. One models worldwide sales, the other counts only China. Before the scientist picks the bigger number, I would turn to the page of his licence headed “Territory”.\n\nSuppose his team needs another Rmb50m to get the next set of trial results. Raising it at a pre-money valuation of Rmb200m leaves existing shareholders with 80%. Good results may fetch a better licensing deal. Bad ones could scare off today’s bidder.\n\nWhere he runs the trial matters. The US Food and Drug Administration says some first-in-human trials can take two years to complete in America. Similar trials finish much sooner in China. Boston Consulting Group puts Chinese drug discovery costs at 20–30% of US levels. Enrolling a patient in an early trial costs less than half as much.\n\nDoes a new drug cost half a billion dollars? A JAMA Network Open study put the average at $516m including failures and $879m after adding the cost of capital, both in 2018 dollars. The team needs to know how much cash will get it to the next readout.\n\nA US fund may pay a premium for global rights. Domestic investors dominate China’s A-share market. A fund familiar with local hospitals and reimbursement may prefer Chinese sales forecasts. Hong Kong attracts both regional and international investors. All might ask the same question.\n\nWhen the first box sells in America, how much does this company get?\n\nHengrui granted Kailera, which later listed on Nasdaq, exclusive rights to develop and commercialise several drug candidates outside Greater China. The same sale means different things to their shareholders. Hong Kong’s Chapter 18A requires disclosure of material rights and obligations on in-licensed core products.\n\nThe team could issue shares, license a territory or do both. Pfizer agreed to pay 3SBio $1.25bn upfront for a licence and invest a further $100m in equity.\n\nSay a licence nets the team Rmb30m. Raising the remaining Rmb20m dilutes shareholders by 9.1% at the original valuation. If granting overseas exclusivity cuts the pre-money valuation to Rmb80m, they are back at 80%. One deal leaves them worldwide rights, the other a partner and perhaps royalties. Which 80% would you rather own?\n\nOn day one I would sit the scientist down with someone who understands both law and capital. Together they would sketch the next five years. When will cash run short? What can they sell? What will they want to keep?\n\nFive years later, who will invest, what the business is worth and where it can go may all turn on a question the scientist thought to ask before signing his first university licence.\n\n“We can’t afford worldwide rights today. Could we license China now and take a two-year option on the rest of the world?”\n\n## From the Lab to the Listing\n\n- [Can a scientist take his invention home?](https://www.edwardjing.com/en/scientist-founders-patents/)\n- [Delaware, USA, or China? Who can sign the deal?](https://www.edwardjing.com/en/scientist-founders-companies/)\n- [One drug, two valuations. Why?](https://www.edwardjing.com/en/scientist-founders-capital/)\n\n## Sources\n\n- [FDA · First-in-human trials](https://www.fda.gov/news-events/press-announcements/fda-launches-expedited-ind-pilot-begins-accepting-applications)\n- [BCG · Clinical costs and timing, Exhibit 3](https://web-assets.bcg.com/b1/9a/df6a839a43a29d6dd9ea0aff5bfe/bcg-chinas-next-leap-in-biopharma-innovation-en-apr-2026.pdf#page=7)\n- [JAMA Network Open · Drug development costs](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2820562)\n- [HKEX · Chapter 18A](https://www.hkex.com.hk/Join-Our-Market/IPO/-/media/44D415BD0A6C48CE9416604AE0F0A2A0.ashx#page=2)\n- [Kailera · IPO prospectus](https://www.sec.gov/Archives/edgar/data/2096997/000119312526161521/d113532d424b4.htm)\n- [Pfizer · 3SBio licensing agreement](https://www.pfizer.com/news/press-release/press-release-detail/pfizer-completes-licensing-agreement-3sbio)\n- [SAFE · H1 2026 balance of payments](https://www.safe.gov.cn/safe/file/file/20260929/d284252eca64456e855379c0eb58e303.pdf#page=40)\n- [HKEX · 2026 interim report](https://www.hkexgroup.com/-/media/HKEX-Group-Site/ssd/Investor-Relations/Regulatory-Reports/documents/2026/260831IR_e.pdf#page=23)\n\nAdapted from an anonymised consultation. Later scenarios and financing examples are hypothetical. Public transactions are sourced separately. For general discussion only, not legal or investment advice.\n\n[Contact Edward Jing](https://www.edwardjing.com/contact/)\n",
+  "sources": [
+    "https://www.fda.gov/news-events/press-announcements/fda-launches-expedited-ind-pilot-begins-accepting-applications",
+    "https://web-assets.bcg.com/b1/9a/df6a839a43a29d6dd9ea0aff5bfe/bcg-chinas-next-leap-in-biopharma-innovation-en-apr-2026.pdf#page=7",
+    "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2820562",
+    "https://www.hkex.com.hk/Join-Our-Market/IPO/-/media/44D415BD0A6C48CE9416604AE0F0A2A0.ashx#page=2",
+    "https://www.sec.gov/Archives/edgar/data/2096997/000119312526161521/d113532d424b4.htm",
+    "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-completes-licensing-agreement-3sbio",
+    "https://www.safe.gov.cn/safe/file/file/20260929/d284252eca64456e855379c0eb58e303.pdf#page=40",
+    "https://www.hkexgroup.com/-/media/HKEX-Group-Site/ssd/Investor-Relations/Regulatory-Reports/documents/2026/260831IR_e.pdf#page=23"
+  ],
+  "related": [
+    "https://www.edwardjing.com/en/scientist-founders-patents/",
+    "https://www.edwardjing.com/en/scientist-founders-companies/"
+  ],
+  "contact": "https://www.edwardjing.com/contact/"
+}
