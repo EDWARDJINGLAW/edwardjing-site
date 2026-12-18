@@ -2,9 +2,9 @@
 
 Edward Jing · 2026-12-17 · [Original](https://www.edwardjing.com/en/global-for-global-five-cuts/)
 
-Five cuts. Shareholders and funding, technology and IP, data, supply chain and contracts, people and management. Investors and customers will follow each of these lines to see what the overseas company can decide and deliver on its own. Gaps can hold up financing, unsettle customers or prompt further questions from regulators.
+Shareholders and funding, technology and IP, data, supply chain and contracts, people and management. Investors and customers will follow each of these lines to see what the overseas company can decide and deliver on its own. Gaps can hold up financing, unsettle customers or prompt further questions from regulators.
 
-## Mr Wang’s Singapore company · A fictional story
+## Mr Wang’s Singapore company
 
 Mr Wang makes smart-home devices in China. He has a well-established factory and a reliable supply chain. As orders from Europe and the US grow, customers start asking whether the overseas business could operate independently. A European investor is willing to invest on that condition.
 
@@ -98,4 +98,4 @@ How much equity can Chinese shareholders keep? Can the overseas team use technol
 - [US Internal Revenue Code §7701(a)(51) and (52)](https://uscode.house.gov/us/usc/t26/s7701/)
 - [IRS Notice 2026-15 on Sections 45X, 45Y and 48E](https://www.irs.gov/pub/irs-drop/n-26-15.pdf)
 
-Edward Jing’s notes. The story is fictional. This article is general information only. For advice on a specific jurisdiction, consult a qualified local lawyer.
+Edward Jing’s notes. This article is general information only. For advice on a specific jurisdiction, consult a qualified local lawyer.
