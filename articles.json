@@ -16,7 +16,22 @@
       "summary": "欧盟为何对TikTok罚款19.1亿欧元？从无限滑动、成瘾风险到司法救济，追问AI时代能否仅凭使用时长判断一个人上瘾。",
       "markdown": "https://www.edwardjing.com/tiktok-dsa/article.txt",
       "json": "https://www.edwardjing.com/api/articles/tiktok-dsa-zh.json",
-      "featured": false
+      "featured": false,
+      "translation": "https://www.edwardjing.com/en/tiktok-dsa/"
+    },
+    {
+      "id": "tiktok-dsa-en",
+      "title": "When does engagement become addiction?",
+      "languages": [
+        "en"
+      ],
+      "datePublished": "2026-12-18",
+      "url": "https://www.edwardjing.com/en/tiktok-dsa/",
+      "summary": "TikTok’s €1.91bn fine raises a question that will become considerably harder to answer in the age of AI.",
+      "markdown": "https://www.edwardjing.com/en/tiktok-dsa/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/tiktok-dsa-en.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/tiktok-dsa/"
     },
     {
       "id": "scientist-founders-patents-zh",

@@ -1,0 +1,121 @@
+# When does engagement become addiction?
+
+TikTok’s €1.91bn fine raises a question that will become considerably harder to answer in the age of AI.
+
+Edward Jing · 18 December 2026
+
+https://www.edwardjing.com/en/tiktok-dsa/
+
+[中文版](https://www.edwardjing.com/tiktok-dsa/)
+
+On December 17th, the European Commission fined TikTok €1.91bn and ordered it to change the design of its platform.
+
+Set geopolitics aside for a moment. How an adult chooses to spend an evening would ordinarily be a matter of personal preference. On what legal grounds, then, can Brussels intervene?
+
+## 1. Which law does infinite scrolling break?
+
+The European Commission found TikTok in breach of two provisions of the European Union’s Digital Services Act (DSA).
+
+**Article 34 requires an assessment of systemic risks.** Very large online platforms must examine how the design of their services might adversely affect users’ physical and mental well-being.
+
+**Article 35 requires those risks to be mitigated.** The measures adopted must be reasonable, proportionate and effective.
+
+Adults fall within the scope of these protections. Article 28 imposes additional obligations on platforms accessible to minors, requiring a high level of privacy, safety and security.
+
+The DSA contains no general prohibition on infinite scrolling. TikTok was fined for failing to assess adequately the risks associated with its design and to take effective measures to address them.
+
+## 2. How do you prove that someone is addicted?
+
+A television programme comes to an end. A book has a last page. A TikTok feed has neither.
+
+Infinite scrolling removes natural pauses. Autoplay dispenses with the need to make another choice. Personalised recommendations ensure that something potentially more interesting is always a swipe away.
+
+According to research cited by the Commission, 15% of minors spend more than four hours a day on TikTok. Some 29% of users aged 13 to 17 spend considerably longer on the platform than they intended.
+
+The Commission need not establish a clinical diagnosis of addiction in every individual case. Its task is to establish the existence of systemic risks and demonstrate where the platform has fallen short of its statutory obligations.
+
+Its investigation examined internal documents, risk assessments, scientific research, the frequency with which users opened the app and the time minors spent on it at night.
+
+Were I advising the platform, I would have one fairly straightforward question for its product manager.
+
+**When the screen-time reminder appears, how many users actually log off?**
+
+## 3. How did Brussels arrive at €1.91bn?
+
+Under Article 74 of the DSA, an intentional or negligent infringement may attract a fine of up to 6% of a platform provider’s worldwide annual turnover in the preceding financial year.
+
+The Commission took account of the gravity and duration of the infringements, as well as the number of users affected. The relative novelty of the legislation counted in TikTok’s favour. The detailed calculation awaits publication of the full decision.
+
+In May, Temu, another Chinese-founded platform, was fined €200m for failing adequately to assess the risks associated with the sale of illegal products on its marketplace. That case also concerned Article 34.
+
+TikTok’s fine is nearly ten times as large.
+
+For companies expanding internationally, the jurisdictional implications deserve particular attention.
+
+**The jurisdictional link is European. The revenue base for calculating the maximum fine is global.**
+
+Under Articles 2 and 56, the Commission can directly enforce the relevant obligations against designated platforms serving the European market, regardless of where they are established.
+
+Republican members of the US House Judiciary Committee have raised a related concern. When technology companies adopt uniform content-moderation policies worldwide, European regulation can influence what Americans are permitted to say and read online.
+
+## 4. What legal remedies are available to TikTok?
+
+Nearly 34 months elapsed between the opening of formal proceedings in February 2024 and the Commission’s decision.
+
+TikTok has announced that it will challenge the decision before the EU courts. Three avenues of relief deserve attention.
+
+**Annulment.** Under Article 263 of the Treaty on the Functioning of the European Union, TikTok may challenge the decision before the General Court. The ordinary deadline is two months from notification, with a further ten days allowed under the Court’s procedural rules.
+
+**Interim relief.** Legal proceedings do not automatically suspend enforcement. Under Article 278, TikTok may seek a suspension, subject to demonstrating a prima facie case, urgency and the prospect of serious and irreparable harm. The Court will also weigh the competing interests.
+
+**A reduction in the fine.** Article 81 of the DSA gives the EU courts unlimited jurisdiction to review financial penalties. They may cancel, reduce or even increase the fine.
+
+Pending litigation, TikTok will generally have to pay the fine provisionally or provide an acceptable financial guarantee. One ties up capital. The other carries a financing cost. Any amount provisionally paid and subsequently cancelled or reduced is repayable with interest.
+
+Meanwhile, TikTok has until the end of May 2027 to submit its remedial action plan. Continued non-compliance could attract daily penalties of up to 5% of its average daily worldwide turnover.
+
+The proceedings merit close attention from social-media companies, online marketplaces, gaming businesses and developers of AI companions operating in Europe.
+
+## 5. A question for the age of AI
+
+In its response to the Commission, TikTok raised an intriguing objection.
+
+How much can time spent on a platform tell us about whether somebody is being entertained, acquiring a skill, creating something or running a business?
+
+The question becomes considerably more complicated in the age of artificial intelligence.
+
+As AI takes over some of the work traditionally performed by the middle classes, it may also change how people spend their leisure time and conduct their intellectual and emotional lives.
+
+An increasing share of education, creativity, entertainment, social interaction and even companionship may take place in virtual environments.
+
+In August, the European Commission designated ChatGPT a Very Large Online Search Engine under the DSA, bringing it within the scope of more stringent systemic-risk obligations.
+
+Consider someone who spends eight hours a day working alongside AI, another two learning from it and a further two talking to an AI companion.
+
+Is he becoming more productive, leading a richer intellectual and emotional life, or developing an addiction?
+
+As the distinction between the physical and virtual worlds grows increasingly blurred, how useful a measure of human well-being and individual autonomy will screen time remain?
+
+**Is Europe’s Digital Services Act fit for the age of artificial intelligence?**
+
+## Sources
+
+- [European Commission · Preliminary findings on TikTok](https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act)
+- [European Commission · Decision announced on 17 December 2026](https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2854/IP_26_2854_EN.pdf)
+- [TikTok · Response to the Commission](https://newsroom.tiktok.com/tiktoks-response-to-the-european-commissions-decision-about-our-dsa-obligations?lang=en-150)
+- [European Commission · Temu’s risk assessment and remedies](https://digital-strategy.ec.europa.eu/en/news/commission-accepts-temus-corrective-measures-terminate-breach-digital-services-act)
+- [US House Judiciary Committee Republicans · Report on the DSA](https://judiciary.house.gov/media/press-releases/foreign-censorship-threat-how-european-unions-digital-services-act-compels)
+- [European Commission · Designation of ChatGPT](https://digital-strategy.ec.europa.eu/en/news/commission-designates-chatgpt-reddit-roblox-under-digital-services-act)
+
+## Legal authorities
+
+- [Digital Services Act · Regulation (EU) 2022/2065](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng/pdf)
+- [Article 263 TFEU · Actions for annulment](https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_263/oj/eng)
+- [Article 278 TFEU · Suspension of enforcement](https://eur-lex.europa.eu/eli/treaty/tfeu_2012/art_278/oj/eng)
+- [Rules of Procedure of the General Court · Article 60](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32015Q0423%2801%29)
+- [General Court · Interim relief](https://infocuria.curia.europa.eu/tabs/redirect/juris/documents.jsf?critereEcli=ECLI%3AEU%3AT%3A2016%3A427&language=EN)
+- [EU Financial Regulation · Article 108](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32024R2509)
+
+[Contact Edward Jing](https://www.edwardjing.com/contact/)
+
+For general discussion only. This article does not constitute legal or investment advice.

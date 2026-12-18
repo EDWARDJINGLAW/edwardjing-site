@@ -111,6 +111,7 @@
               "type": "string",
               "enum": [
                 "tiktok-dsa-zh",
+                "tiktok-dsa-en",
                 "scientist-founders-patents-zh",
                 "scientist-founders-patents-en",
                 "scientist-founders-companies-zh",

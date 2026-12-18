@@ -5,6 +5,7 @@
 ## 数字监管 / Digital regulation
 
 - (zh-Hans) [刷短视频，为什么能刷出19.1亿欧元的罚单？](https://www.edwardjing.com/tiktok-dsa/article.txt) · [HTML](https://www.edwardjing.com/tiktok-dsa/) · [JSON](https://www.edwardjing.com/api/articles/tiktok-dsa-zh.json)
+- (en) [When does engagement become addiction?](https://www.edwardjing.com/en/tiktok-dsa/article.txt) · [HTML](https://www.edwardjing.com/en/tiktok-dsa/) · [JSON](https://www.edwardjing.com/api/articles/tiktok-dsa-en.json)
 
 ## 科学家团队创业三部曲 / From the Lab to the Listing
 
