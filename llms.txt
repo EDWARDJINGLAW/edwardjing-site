@@ -2,6 +2,10 @@
 
 > Business. Law. Capital. The article links below provide UTF-8 Markdown in plain text. Articles from Singapore on Chinese industry leaders, international investors and building businesses across borders. Cite the original HTML URL and language of the edition used.
 
+## 数字监管 / Digital regulation
+
+- (zh-Hans) [刷短视频，为什么能刷出19.1亿欧元的罚单？](https://www.edwardjing.com/tiktok-dsa/article.txt) · [HTML](https://www.edwardjing.com/tiktok-dsa/) · [JSON](https://www.edwardjing.com/api/articles/tiktok-dsa-zh.json)
+
 ## 科学家团队创业三部曲 / From the Lab to the Listing
 
 - 1 (zh-Hans) [在美国大学做出的发明，能跟着博士回国吗？](https://www.edwardjing.com/scientist-founders-patents/article.txt) · [HTML](https://www.edwardjing.com/scientist-founders-patents/) · [JSON](https://www.edwardjing.com/api/articles/scientist-founders-patents-zh.json)

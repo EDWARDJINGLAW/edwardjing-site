@@ -6,6 +6,19 @@
   "contact": "https://www.edwardjing.com/contact/",
   "articles": [
     {
+      "id": "tiktok-dsa-zh",
+      "title": "刷短视频，为什么能刷出19.1亿欧元的罚单？",
+      "languages": [
+        "zh-Hans"
+      ],
+      "datePublished": "2026-12-18",
+      "url": "https://www.edwardjing.com/tiktok-dsa/",
+      "summary": "欧盟为何对TikTok罚款19.1亿欧元？从无限滑动、成瘾风险到司法救济，追问AI时代能否仅凭使用时长判断一个人上瘾。",
+      "markdown": "https://www.edwardjing.com/tiktok-dsa/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/tiktok-dsa-zh.json",
+      "featured": false
+    },
+    {
       "id": "scientist-founders-patents-zh",
       "title": "在美国大学做出的发明，能跟着博士回国吗？",
       "languages": [
