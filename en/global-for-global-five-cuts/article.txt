@@ -2,7 +2,7 @@
 
 Edward Jing · 2026-12-17 · [Original](https://www.edwardjing.com/en/global-for-global-five-cuts/)
 
-Shareholders and funding, technology and IP, data, supply chain and contracts, people and management. Investors and customers will follow each of these lines to see what the overseas company can decide and deliver on its own. Gaps can hold up financing, unsettle customers or prompt further questions from regulators.
+Shareholders and funding, technology and IP, data, supply chain and contracts, people and management. Investors and customers will follow each of these lines to see what the overseas company can decide and deliver on its own. A lack of genuine independence can make it harder to raise capital, undermine customer confidence and even lead to regulatory investigations or litigation.
 
 ## Mr Wang’s Singapore company
 
