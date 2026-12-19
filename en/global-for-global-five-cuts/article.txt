@@ -1,6 +1,12 @@
 ﻿# Building an overseas business independent of China: which five cuts do you need to make?
 
-Edward Jing · 2026-12-17 · [Original](https://www.edwardjing.com/en/global-for-global-five-cuts/)
+Edward Jing · 2026-12-17 · Updated 2026-12-19 · [Original](https://www.edwardjing.com/en/global-for-global-five-cuts/)
+
+“The era of globalism is over,” J.D. Vance, the US vice-president, told business leaders on 12 December 2026, ahead of the G20 summit.
+
+The next morning, a more pressing question might be waiting in a Chinese manufacturer’s inbox. A European customer will sign a five-year contract if spare parts are held locally and an engineer can be on site the day after a breakdown. Who leases the warehouse? Who puts up the money? Who signs?
+
+What is fading, in my view, is the expectation that a single set of rules will do everywhere. **Global business goes on.**
 
 Shareholders and funding, technology and IP, data, supply chain and contracts, people and management. Investors and customers will follow each of these lines to see what the overseas company can decide and deliver on its own. A lack of genuine independence can make it harder to raise capital, undermine customer confidence and even lead to regulatory investigations or litigation.
 
@@ -18,6 +24,14 @@ Mr Wang wanted a “global for global” business. He built it around selling fr
 
 Chinese participation as a shareholder or supplier depends on the rules for the market and the sector. Start by identifying the owners, sources of capital, technology rights, data locations and decision-makers. Then show the contracts and operating records that support each answer.
 
+## What do shareholders in China stand to gain?
+
+Suppose Mr Wang’s factory could already sell its equipment in Europe. If the same order now goes through Singapore, shareholders in China will want to know where their margin went.
+
+Now suppose the overseas team raises capital, stocks spare parts and hires engineers. It can make a five-year service commitment that the factory alone could not. The customer buys another 20,000 smart-home kits as a result. Deduct the extra costs and allow for the risks the factory still bears. What remains is the gain to its shareholders.
+
+One question comes before the arithmetic. Whose business opportunity was it?
+
 ## Cut one · Shareholders and funding
 
 How will international investors come in? How much can the Chinese side hold, and who has control? Read the share register alongside loan terms, guarantees and appointment rights.
@@ -33,6 +47,8 @@ China’s NDRC Order 49 took effect on 1 December 2026. It covers enterprises, o
 - For Chinese investment of US$100 million or more, or investment affecting diplomatic relations with the country concerned, a separate preliminary report is due at least ten working days before significant preparatory steps. Those include commitments to a foreign government and signing an investment agreement or similar document.
 
 For investments subject to approval or filing, foreign exchange and customs authorities will not process the relevant formalities without a valid approval or filing notice. The first cut often shapes the other four.
+
+[Read Part 1 · Should the Chinese company control the new overseas venture or should overseas investors take the lead?](https://www.edwardjing.com/en/global-for-global-shareholders/)
 
 ## Cut two · Technology and IP
 
@@ -86,7 +102,17 @@ Keep records for each cut. Check that actual practice matches what the agreement
 
 ## What comes next in Global for Global?
 
-How much equity can Chinese shareholders keep? Can the overseas team use technology developed in China? Who can access customer data? Can an independent company still buy from Chinese factories? What changes when you acquire an existing business and take over management? I will take these questions one at a time.
+Each article will ask two questions. **What does the law allow? Who can make the business work?**
+
+## Who will do the work?
+
+- **Ownership and funding.** Who will invest in the overseas company? Who will cover losses before the first customer pays?
+- **Technology and intellectual property.** Who will lead the overseas R&D team? Who approves the next product, pays for its development and owns the patents?
+- **Data.** Who can authorise an engineer to access customer data? Who has the access needed to fix a fault at midnight local time?
+- **Supply chains and contracts.** Who picks suppliers and signs contracts? If a part fails, who compensates the customer and pursues a claim against the factory?
+- **Management.** Who will run the business? If the chief executive wants to replace the founder’s factory as a supplier, who can approve or veto the decision?
+
+If you have customers and technology but still need an investor or someone to run the business, [get in touch](https://www.edwardjing.com/contact/). Tell me what you sell, where you plan to operate and which decision is holding you up. We can start with one transaction to work out what the law permits, which local partners you need and how much capital is missing. Please leave confidential material out of your first email.
 
 ## Sources
 
@@ -97,5 +123,7 @@ How much equity can Chinese shareholders keep? Can the overseas team use technol
 - [IRAS on corporate tax residence](https://www.iras.gov.sg/taxes/corporate-income-tax/basics-of-corporate-income-tax/tax-residency-of-a-company-certificate-of-residence)
 - [US Internal Revenue Code §7701(a)(51) and (52)](https://uscode.house.gov/us/usc/t26/s7701/)
 - [IRS Notice 2026-15 on Sections 45X, 45Y and 48E](https://www.irs.gov/pub/irs-drop/n-26-15.pdf)
+- [Reuters on J.D. Vance’s remarks ahead of the G20, 12 December 2026](https://www.reuters.com/world/us/era-globalism-is-over-vance-tell-ceos-ahead-g20-2026-12-12/)
+- [PRC Company Law, Articles 182–185 (in Chinese)](https://www.samr.gov.cn/djzcj/zcfg/fl/art/2026/art_9b4263a169cf43c2aba950cfc9ac1af2.html)
 
 Edward Jing’s notes. This article is general information only. For advice on a specific jurisdiction, consult a qualified local lawyer.

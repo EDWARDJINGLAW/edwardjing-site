@@ -68,9 +68,27 @@ The global approach is to run the China business in China (China to China) and t
 
 US export controls still matter. The BIS affiliates rule extended certain restrictions to entities at least 50% owned by listed entities. It is suspended until 10 January 2027, but has not been repealed. [6]
 
+## How much of the gain reaches shareholders in China?
+
+I would ask the founder to take two sets of figures to the board. What orders could the listed company win on its own, and at what margin? With an overseas partner, how much more would it earn and what extra risks would it take on?
+
+Suppose a local team wins a five-year service contract. How much more equipment would the listed company sell? What royalties would it earn? Deduct the extra costs and ask who extends credit, provides guarantees and handles warranty claims. Only part of the overseas revenue may translate into additional profit for shareholders in China.
+
+Before running the numbers, establish who brought in the customer, who paid for the research and whose credentials qualified the bidder. Even a profitable deal calls for a review of who owns the opportunity and which approval, recusal and disclosure rules apply. [21]
+
 ## Three questions
 
 Before acting, founders should be able to answer three questions. How do China, the US and the EU regulate this industry? If the Chinese company takes control, what belongs to it, what is new and where is the dividing line recorded? If a third party takes the lead, does it have the legal authority and the means to run the global business independently, and do the shareholdings and board arrangements reflect who actually exercises control?
+
+## Who should put up the money and own the overseas company?
+
+I would start with a contract a customer is prepared to sign. Between buying inventory and collecting payment, how large is the funding gap at its peak? If the customer pays six months late, who will put in more money?
+
+If the business needs local customers, engineers and a service network, I would look first for an industry partner who can put a team in the field. If it already has orders and staff but needs cash to build up inventory, I would show investors and banks the cash flows and collection times. A working-capital loan may save the founders from giving up equity.
+
+In sensitive sectors, first establish who may lawfully invest and exercise control. Where an independent third party is needed, look for one that can commit capital, hire a team, make decisions and bear losses. Negotiate ownership percentages last.
+
+If you are weighing two potential shareholders or still looking for an overseas partner, [write to me](mailto:edward@edwardjing.com). Tell me the sector, the target market and what you want a partner to bring. We can start by identifying the rights the overseas business can secure, then decide which industry partners and international investors to approach and who should lead those talks. Please omit client names and confidential documents.
 
 ## Sources and related articles
 
@@ -122,6 +140,6 @@ Overview   [Building an overseas business independent of China: which five cuts 
 Next   Can technology developed in China be transferred to an overseas company?  
 See also   [Your company missed its IPO date and investors want their money back. What now? (Chinese)](https://www.edwardjing.com/investor-buyback-after-missed-ipo/)
 
-Edward Jing. These personal observations are not legal advice. The example is fictional, though the situation may sound familiar. Consult qualified local counsel on questions of local law. To discuss your circumstances, contact [edward@edwardjing.com](mailto:edward@edwardjing.com).
+Edward Jing. These personal observations are not legal advice. The example is fictional, though the situation may sound familiar. Consult qualified local counsel on questions of local law.
 
 [Contact Edward Jing](https://www.edwardjing.com/contact/)
