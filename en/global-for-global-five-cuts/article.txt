@@ -4,7 +4,13 @@ Edward Jing · 2026-12-17 · Updated 2026-12-19 · [Original](https://www.edward
 
 “The era of globalism is over,” J.D. Vance, the US vice-president, told business leaders on 12 December 2026, ahead of the G20 summit.
 
-The next morning, a more pressing question might be waiting in a Chinese manufacturer’s inbox. A European customer will sign a five-year contract if spare parts are held locally and an engineer can be on site the day after a breakdown. Who leases the warehouse? Who puts up the money? Who signs?
+Imagine you run a Chinese solar company. It ranks among the world’s six largest module suppliers by shipments, and overseas sales are strong. The next morning, an email arrives from a long-standing customer abroad.
+
+“We still want your panels. We’ve agreed on the price. But if you’re still seen as a wholly Chinese company, it’s going to be hard for us to keep buying from you. We may struggle to place even the next order.”
+
+After years of trade friction, many executives in the solar and printed circuit board (PCB) industries will recognise that conversation.
+
+I would pick up the phone. What do you mean by ‘wholly Chinese’? Is it where the panels are made, who owns the overseas company or who makes the decisions? Does the requirement come from local law or from your own procurement policy?
 
 What is fading, in my view, is the expectation that a single set of rules will do everywhere. **Global business goes on.**
 
@@ -112,7 +118,7 @@ Each article will ask two questions. **What does the law allow? Who can make the
 - **Supply chains and contracts.** Who picks suppliers and signs contracts? If a part fails, who compensates the customer and pursues a claim against the factory?
 - **Management.** Who will run the business? If the chief executive wants to replace the founder’s factory as a supplier, who can approve or veto the decision?
 
-If you have customers and technology but still need an investor or someone to run the business, [get in touch](https://www.edwardjing.com/contact/). Tell me what you sell, where you plan to operate and which decision is holding you up. We can start with one transaction to work out what the law permits, which local partners you need and how much capital is missing. Please leave confidential material out of your first email.
+If overseas sales are strong but geopolitics and changing laws have left you unsure how to proceed, [write to me](mailto:edward@edwardjing.com). Start with the customer email that gave you pause. Tell me which market is involved and what the customer now wants. Please leave out confidential details and keep the original email private.
 
 ## Sources
 
