@@ -6,6 +6,34 @@
   "contact": "https://www.edwardjing.com/contact/",
   "articles": [
     {
+      "id": "global-for-global-shareholders-zh",
+      "title": "海外新公司，该由中国公司控股，还是海外主导？",
+      "languages": [
+        "zh-Hans"
+      ],
+      "datePublished": "2026-12-19",
+      "url": "https://www.edwardjing.com/global-for-global-shareholders/",
+      "summary": "先看行业，行业决定路线。非敏感行业，中国公司如何通过境外直接投资（ODI）控股？敏感行业，谁有资格主导全球业务？",
+      "markdown": "https://www.edwardjing.com/global-for-global-shareholders/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/global-for-global-shareholders-zh.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/en/global-for-global-shareholders/"
+    },
+    {
+      "id": "global-for-global-shareholders-en",
+      "title": "Should the Chinese company control the new overseas venture or should overseas investors take the lead?",
+      "languages": [
+        "en"
+      ],
+      "datePublished": "2026-12-19",
+      "url": "https://www.edwardjing.com/en/global-for-global-shareholders/",
+      "summary": "When should a Chinese company retain control through outbound direct investment? In sensitive sectors, who qualifies to lead the global business?",
+      "markdown": "https://www.edwardjing.com/en/global-for-global-shareholders/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/global-for-global-shareholders-en.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/global-for-global-shareholders/"
+    },
+    {
       "id": "tiktok-dsa-zh",
       "title": "刷短视频，为什么能刷出19.1亿欧元的罚单？",
       "languages": [
