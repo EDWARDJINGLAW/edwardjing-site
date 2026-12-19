@@ -4,11 +4,11 @@ Edward Jing · 2026-12-17 · Updated 2026-12-19 · [Original](https://www.edward
 
 “The era of globalism is over,” J.D. Vance, the US vice-president, told business leaders on 12 December 2026, ahead of the G20 summit.
 
-Imagine you run a Chinese solar company. It ranks among the world’s six largest module suppliers by shipments, and overseas sales are strong. The next morning, an email arrives from a long-standing customer abroad.
+Imagine you run a Chinese solar company that ranks among the world’s leaders. Overseas sales have been strong. Then, out of the blue, an email arrives from a major overseas customer you’ve worked with for years.
 
-“We still want your panels. We’ve agreed on the price. But if you’re still seen as a wholly Chinese company, it’s going to be hard for us to keep buying from you. We may struggle to place even the next order.”
+“We still want to buy your panels. We’ve worked very well together. But if you’re still seen as a wholly Chinese company, we may soon find it difficult even to place an order with you.”
 
-After years of trade friction, many executives in the solar and printed circuit board (PCB) industries will recognise that conversation.
+After years of trade friction, an email like this will sound familiar to many business owners.
 
 I would pick up the phone. What do you mean by ‘wholly Chinese’? Is it where the panels are made, who owns the overseas company or who makes the decisions? Does the requirement come from local law or from your own procurement policy?
 
