@@ -134,4 +134,6 @@ If overseas sales are strong but geopolitics and changing laws have left you uns
 - [Reuters on J.D. Vance’s remarks ahead of the G20, 12 December 2026](https://www.reuters.com/world/us/era-globalism-is-over-vance-tell-ceos-ahead-g20-2026-12-12/)
 - [PRC Company Law, Articles 182–185 (in Chinese)](https://www.samr.gov.cn/djzcj/zcfg/fl/art/2026/art_9b4263a169cf43c2aba950cfc9ac1af2.html)
 
+Regulatory reference  [Going global · A regulatory map for China, the US and the EU](https://www.edwardjing.com/en/global-for-global-regulatory-map/)
+
 Edward Jing’s notes. This article is general information only. For advice on a specific jurisdiction, consult a qualified local lawyer.

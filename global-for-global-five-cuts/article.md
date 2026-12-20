@@ -134,4 +134,6 @@
 - [路透社，万斯在二十国集团峰会前的讲话，2026年12月12日](https://www.reuters.com/world/us/era-globalism-is-over-vance-tell-ceos-ahead-g20-2026-12-12/)
 - [《中华人民共和国公司法》第182至185条](https://www.samr.gov.cn/djzcj/zcfg/fl/art/2026/art_9b4263a169cf43c2aba950cfc9ac1af2.html)
 
+配套清单  [出海法规地图 · 中国、美国、欧盟](https://www.edwardjing.com/global-for-global-regulatory-map/)
+
 景岗 · Edward Jing 随手记。本文仅为一般性讨论，不构成法律意见。涉及具体法域，请咨询当地有资质的律师。

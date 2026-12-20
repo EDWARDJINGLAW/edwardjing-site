@@ -6,7 +6,7 @@ https://www.edwardjing.com/en/global-for-global-shareholders/
 
 [中文版](https://www.edwardjing.com/global-for-global-shareholders/)
 
-Start with the industry. It determines the route. Find out how China, the United States and the European Union treat the business before deciding who should control it. In a less sensitive industry, the simplest route is often for the Chinese company to take control through outbound direct investment (ODI). Attend to the filings and draw a clear boundary around the listed company’s business. In sensitive sectors such as chips, AI, robotics, quantum computing and clean energy, I favour a global structure. Run the China business in China (China to China) and the overseas business overseas (Global to Global). I favour a third party that can lawfully lead the global business and has the means to invest and operate independently. The Chinese company can take a stake where permitted and earn revenue from supplies, technology licences and services.
+Start with the industry. It determines the route. Find out how China, the United States and the European Union treat the business before deciding who should control it. In a less sensitive industry, the simplest route is often for the Chinese company to take control through outbound direct investment (ODI). Attend to the filings and draw a clear boundary around the listed company’s business. In sensitive sectors such as chips, AI, robotics, quantum computing and clean energy, a global structure separates the business in China (China to China) from the business overseas (Global to Global). One option is for a third party that meets the applicable legal requirements and can invest and operate independently to lead the global business. The Chinese company can take a stake where permitted and earn revenue from supplies, technology licences and services.
 
 The founder of a listed Chinese company plans to start another business in Singapore. He already has the technology, the factories and the overseas customers. Several international funds have expressed an interest in investing.
 
@@ -138,6 +138,7 @@ Start with something that happened recently. Which market is involved? What new 
 
 [22]  [PRC Enterprise Income Tax Law, art 41](https://12366.chinatax.gov.cn/bzds/058/058-5-1.html)   ·   [IRAS transfer pricing guidance](https://www.iras.gov.sg/taxes/corporate-income-tax/specific-topics/transfer-pricing)
 
+Regulatory reference  [Going global · A regulatory map for China, the US and the EU](https://www.edwardjing.com/en/global-for-global-regulatory-map/)  
 Overview   [Building an overseas business independent of China: which five cuts do you need to make?](https://www.edwardjing.com/en/global-for-global-five-cuts/)  
 Next   [Can technology built by a Chinese team be moved to an overseas company?](https://www.edwardjing.com/en/global-for-global-technology-ip/)  
 See also   [Your company missed its IPO date and investors want their money back. What now? (Chinese)](https://www.edwardjing.com/investor-buyback-after-missed-ipo/)

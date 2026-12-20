@@ -3,6 +3,10 @@
 **Business. Law. Capital.**  
 [About Edward](https://www.edwardjing.com/about/) · [Citations / 引用](https://www.edwardjing.com/citations/) · [Contact](https://www.edwardjing.com/contact/) · [All articles](https://www.edwardjing.com/#articles)
 
+## Global for Global · Regulatory reference
+
+[出海法规地图 · 中国、美国、欧盟](https://www.edwardjing.com/global-for-global-regulatory-map/) · [Going global · A regulatory map for China, the US and the EU](https://www.edwardjing.com/en/global-for-global-regulatory-map/) · [PDF](https://www.edwardjing.com/global-for-global-regulatory-map/Edward-Jing-Regulatory-Map-2026-12-20.pdf)
+
 ## Global for Global · 02 · Technology and intellectual property
 
 ### [Can technology built by a Chinese team be moved to an overseas company?](https://www.edwardjing.com/en/global-for-global-technology-ip/)

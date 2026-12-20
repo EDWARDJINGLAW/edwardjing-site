@@ -128,6 +128,7 @@ https://www.edwardjing.com/global-for-global-technology-ip/
 
 [14]  [美国《联邦公报》2026-22793，2026年11月9日](https://www.govinfo.gov/content/pkg/FR-2026-11-09/html/2026-22793.htm)
 
+配套清单  [出海法规地图 · 中国、美国、欧盟](https://www.edwardjing.com/global-for-global-regulatory-map/)  
 总览  [在海外做一套和中国独立的业务，要切哪五刀？](https://www.edwardjing.com/global-for-global-five-cuts/)  
 上一篇  [海外新公司，该由中国公司控股，还是海外主导？](https://www.edwardjing.com/global-for-global-shareholders/)  
 下一篇  海外业务的数据，能放在中国的服务器上吗？

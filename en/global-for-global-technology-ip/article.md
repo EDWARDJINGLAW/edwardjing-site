@@ -128,6 +128,7 @@ Before committing, a founder should be able to answer a few questions. Is the te
 
 [14]  [Federal Register, document 2026-22793, 9 November 2026](https://www.govinfo.gov/content/pkg/FR-2026-11-09/html/2026-22793.htm)
 
+Regulatory reference  [Going global · A regulatory map for China, the US and the EU](https://www.edwardjing.com/en/global-for-global-regulatory-map/)  
 Overview  [Building an overseas business independent of China: which five cuts do you need to make?](https://www.edwardjing.com/en/global-for-global-five-cuts/)  
 Part 1  [Should the Chinese company control the new overseas venture or should overseas investors take the lead?](https://www.edwardjing.com/en/global-for-global-shareholders/)  
 Next  Can an overseas business keep its data on servers in China?

@@ -1,5 +1,51 @@
 [
   {
+    "id": "global-for-global-regulatory-map-zh",
+    "type": "webpage",
+    "title": "出海法规地图 · 中国、美国、欧盟",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          20
+        ]
+      ]
+    },
+    "URL": "https://www.edwardjing.com/global-for-global-regulatory-map/",
+    "language": "zh-Hans",
+    "container-title": "Edward Jing"
+  },
+  {
+    "id": "global-for-global-regulatory-map-en",
+    "type": "webpage",
+    "title": "Going global · A regulatory map for China, the US and the EU",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          20
+        ]
+      ]
+    },
+    "URL": "https://www.edwardjing.com/en/global-for-global-regulatory-map/",
+    "language": "en",
+    "container-title": "Edward Jing"
+  },
+  {
     "id": "global-for-global-technology-ip-zh",
     "type": "webpage",
     "title": "中国团队做的技术，能搬到海外公司吗？",

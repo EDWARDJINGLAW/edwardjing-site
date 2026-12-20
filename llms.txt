@@ -18,6 +18,8 @@
 
 ## Global for Global
 
+- 出海系列配套资料 (zh-Hans) [出海法规地图 · 中国、美国、欧盟](https://www.edwardjing.com/global-for-global-regulatory-map/article.txt) · [HTML](https://www.edwardjing.com/global-for-global-regulatory-map/) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-regulatory-map-zh.json) · [PDF](https://www.edwardjing.com/global-for-global-regulatory-map/Edward-Jing-Regulatory-Map-2026-12-20.pdf)
+- Regulatory reference (en) [Going global · A regulatory map for China, the US and the EU](https://www.edwardjing.com/en/global-for-global-regulatory-map/article.txt) · [HTML](https://www.edwardjing.com/en/global-for-global-regulatory-map/) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-regulatory-map-en.json) · [PDF](https://www.edwardjing.com/global-for-global-regulatory-map/Edward-Jing-Regulatory-Map-2026-12-20.pdf)
 - 2 (zh-Hans) [中国团队做的技术，能搬到海外公司吗？](https://www.edwardjing.com/global-for-global-technology-ip/article.txt) · [HTML](https://www.edwardjing.com/global-for-global-technology-ip/) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-technology-ip-zh.json)
 - 2 (en) [Can technology built by a Chinese team be moved to an overseas company?](https://www.edwardjing.com/en/global-for-global-technology-ip/article.txt) · [HTML](https://www.edwardjing.com/en/global-for-global-technology-ip/) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-technology-ip-en.json)
 - 1 (zh-Hans) [海外新公司，该由中国公司控股，还是海外主导？](https://www.edwardjing.com/global-for-global-shareholders/article.txt) · [HTML](https://www.edwardjing.com/global-for-global-shareholders/) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-shareholders-zh.json)

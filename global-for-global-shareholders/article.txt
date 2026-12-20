@@ -6,7 +6,7 @@ https://www.edwardjing.com/global-for-global-shareholders/
 
 [English](https://www.edwardjing.com/en/global-for-global-shareholders/)
 
-先看行业，行业决定路线。先弄清楚美国、中国、欧盟分别把你的行业视为敏感行业还是非敏感行业，然后再决定由中国公司控股，还是由海外主导。非敏感行业，中国公司通过境外直接投资（ODI）控股往往最直接，备案和上市公司的账都要理清。芯片、人工智能、机器人、量子计算、新能源这类敏感行业，要按全球方案设计：在中国做中国的业务（China to China），在海外做海外的业务（Global to Global）。我倾向于由符合相关法律要求、有能力独立投资和经营的第三方主导全球业务。中国企业可以依法参股，也可以通过供货、技术许可和服务取得收益。
+先看行业，行业决定路线。先弄清楚美国、中国、欧盟分别把你的行业视为敏感行业还是非敏感行业，然后再决定由中国公司控股，还是由海外主导。非敏感行业，中国公司通过境外直接投资（ODI）控股往往最直接，备案和上市公司的账都要理清。芯片、人工智能、机器人、量子计算、新能源这类敏感行业，要按全球方案设计：在中国做中国的业务（China to China），在海外做海外的业务（Global to Global）。由符合相关法律要求、具备独立投资和经营能力的第三方主导全球业务，是企业可以考虑的方案之一。中国企业可以依法参股，也可以通过供货、技术许可和服务取得收益。
 
 一家中国上市公司的创始人，准备在新加坡再创办一家企业。他不缺技术、不缺工厂，也不缺海外客户。几家国际基金甚至已经表达了投资意愿。
 
@@ -138,6 +138,7 @@ https://www.edwardjing.com/global-for-global-shareholders/
 
 [22]  [企业所得税法第41条](https://12366.chinatax.gov.cn/bzds/058/058-5-1.html)   ·   [新加坡税务局转让定价指引](https://www.iras.gov.sg/taxes/corporate-income-tax/specific-topics/transfer-pricing)
 
+配套清单  [出海法规地图 · 中国、美国、欧盟](https://www.edwardjing.com/global-for-global-regulatory-map/)  
 总览  [《在海外做一套和中国独立的业务，要切哪五刀？》](https://www.edwardjing.com/global-for-global-five-cuts/)  
 下一篇  [《中国团队做的技术，能搬到海外公司吗？》](https://www.edwardjing.com/global-for-global-technology-ip/)  
 另见  [《公司没能如期上市，投资人要求回购怎么办？》](https://www.edwardjing.com/investor-buyback-after-missed-ipo/)

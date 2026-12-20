@@ -6,6 +6,36 @@
   "contact": "https://www.edwardjing.com/contact/",
   "articles": [
     {
+      "id": "global-for-global-regulatory-map-zh",
+      "title": "出海法规地图 · 中国、美国、欧盟",
+      "languages": [
+        "zh-Hans"
+      ],
+      "datePublished": "2026-12-20",
+      "url": "https://www.edwardjing.com/global-for-global-regulatory-map/",
+      "summary": "中国企业开展跨境业务，需要查哪些法规？按中国、美国和欧盟分列 39 组条目，附适用范围、状态、核对要点和法源链接。",
+      "markdown": "https://www.edwardjing.com/global-for-global-regulatory-map/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/global-for-global-regulatory-map-zh.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/en/global-for-global-regulatory-map/",
+      "series": "Global for Global"
+    },
+    {
+      "id": "global-for-global-regulatory-map-en",
+      "title": "Going global · A regulatory map for China, the US and the EU",
+      "languages": [
+        "en"
+      ],
+      "datePublished": "2026-12-20",
+      "url": "https://www.edwardjing.com/en/global-for-global-regulatory-map/",
+      "summary": "Which rules apply to a cross-border business? Browse 39 entries for China, the US and the EU, with key provisions, relevant dates and links to sources.",
+      "markdown": "https://www.edwardjing.com/en/global-for-global-regulatory-map/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/global-for-global-regulatory-map-en.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/global-for-global-regulatory-map/",
+      "series": "Global for Global"
+    },
+    {
       "id": "global-for-global-technology-ip-zh",
       "title": "中国团队做的技术，能搬到海外公司吗？",
       "languages": [

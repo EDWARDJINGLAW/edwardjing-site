@@ -110,6 +110,8 @@
             "schema": {
               "type": "string",
               "enum": [
+                "global-for-global-regulatory-map-zh",
+                "global-for-global-regulatory-map-en",
                 "global-for-global-technology-ip-zh",
                 "global-for-global-technology-ip-en",
                 "global-for-global-shareholders-zh",
@@ -204,6 +206,56 @@
                     "contact": {
                       "type": "string",
                       "format": "uri"
+                    },
+                    "pdf": {
+                      "type": "string",
+                      "format": "uri",
+                      "description": "Downloadable bilingual reference, when available."
+                    },
+                    "entries": {
+                      "type": "array",
+                      "description": "Reference entries grouped by jurisdiction and ordered as published.",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "instrument": {
+                            "type": "string"
+                          },
+                          "scope": {
+                            "type": "string"
+                          },
+                          "status": {
+                            "type": "string"
+                          },
+                          "pointsToCheck": {
+                            "type": "string"
+                          },
+                          "topics": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          },
+                          "sources": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "name": {
+                                  "type": "string"
+                                },
+                                "url": {
+                                  "type": "string",
+                                  "format": "uri"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
                     }
                   }
                 }
