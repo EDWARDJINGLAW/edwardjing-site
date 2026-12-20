@@ -1,0 +1,36 @@
+# [Edward Jing · 景岗](https://www.edwardjing.com/)
+
+**Business. Law. Capital.**  
+[About Edward](https://www.edwardjing.com/about/) · [Contact](https://www.edwardjing.com/contact/) · [All articles](https://www.edwardjing.com/#articles)
+
+## Global for Global · 02 · Technology and intellectual property
+
+### [Can technology built by a Chinese team be moved to an overseas company?](https://www.edwardjing.com/en/global-for-global-technology-ip/)
+
+A company in China sells a machine to its Singapore affiliate. The buyer wants its engineers to fix faults locally. Does the contract let them inspect the source code, change the software and ship an update to a customer?
+
+I would put one document in front of both the shareholders in China and the prospective investor in Singapore. For each piece of technology, record who owns it, what crosses the border, what the buyer may do with it and which approvals apply. Separate existing technology, joint work and future independent development.
+
+[Read the English article and sources](https://www.edwardjing.com/en/global-for-global-technology-ip/) · [Markdown](en/global-for-global-technology-ip/article.md) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-technology-ip-en.json)
+
+### [中国团队做的技术，能搬到海外公司吗？](https://www.edwardjing.com/global-for-global-technology-ip/)
+
+国内公司卖给新加坡公司一台机器。客户要求在当地维修，新加坡的工程师能看源代码吗？能改吗？改完能把新版软件交给客户吗？
+
+我建议国内股东和海外投资人看同一张清单。把已有技术、共同开发的成果和今后独立研发的技术分开，逐项写清谁拥有、交付什么、授权到哪一步、要履行哪些手续。
+
+[阅读中文原文及引注](https://www.edwardjing.com/global-for-global-technology-ip/) · [Markdown](global-for-global-technology-ip/article.md) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-technology-ip-zh.json)
+
+## Global for Global · Series
+
+| Topic | 中文 | English |
+| --- | --- | --- |
+| Overview | [海外业务如何独立经营？](https://www.edwardjing.com/global-for-global-five-cuts/) | [Building an independent overseas business](https://www.edwardjing.com/en/global-for-global-five-cuts/) |
+| 01 · Shareholders | [谁来主导海外公司？](https://www.edwardjing.com/global-for-global-shareholders/) | [Who should control the venture?](https://www.edwardjing.com/en/global-for-global-shareholders/) |
+| 02 · Technology | [技术和知识产权](https://www.edwardjing.com/global-for-global-technology-ip/) | [Technology and intellectual property](https://www.edwardjing.com/en/global-for-global-technology-ip/) |
+
+## For researchers and agents
+
+[Article index](https://www.edwardjing.com/articles.json) · [RSS](https://www.edwardjing.com/rss.xml) · [OpenAPI](https://www.edwardjing.com/openapi.json) · [llms.txt](https://www.edwardjing.com/llms.txt)
+
+For citations, use the original article URL in the language you read. The examples are illustrative. These are personal observations for general discussion and do not constitute legal advice.
