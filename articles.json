@@ -6,6 +6,34 @@
   "contact": "https://www.edwardjing.com/contact/",
   "articles": [
     {
+      "id": "global-for-global-technology-ip-zh",
+      "title": "中国团队做的技术，能搬到海外公司吗？",
+      "languages": [
+        "zh-Hans"
+      ],
+      "datePublished": "2026-12-20",
+      "url": "https://www.edwardjing.com/global-for-global-technology-ip/",
+      "summary": "中国团队做的技术，海外公司能用到哪一步？从老王的一套调度算法谈技术出口、许可、共同研发和上市公司股东的利益。",
+      "markdown": "https://www.edwardjing.com/global-for-global-technology-ip/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/global-for-global-technology-ip-zh.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/en/global-for-global-technology-ip/"
+    },
+    {
+      "id": "global-for-global-technology-ip-en",
+      "title": "Can technology built by a Chinese team be moved to an overseas company?",
+      "languages": [
+        "en"
+      ],
+      "datePublished": "2026-12-20",
+      "url": "https://www.edwardjing.com/en/global-for-global-technology-ip/",
+      "summary": "Can a Chinese company supply a machine to its overseas affiliate without sharing the underlying technology? A founder’s dilemma over code, licences and joint research.",
+      "markdown": "https://www.edwardjing.com/en/global-for-global-technology-ip/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/global-for-global-technology-ip-en.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/global-for-global-technology-ip/"
+    },
+    {
       "id": "global-for-global-shareholders-zh",
       "title": "海外新公司，该由中国公司控股，还是海外主导？",
       "languages": [

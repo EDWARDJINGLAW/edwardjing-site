@@ -60,6 +60,8 @@ For investments subject to approval or filing, foreign exchange and customs auth
 
 Can technology developed in China be used by the overseas company? Check export requirements before sharing it. An assignment and a licence give the business different rights. Trace ownership of patents, code and employee inventions.
 
+[Read Part 2 · Can technology built by a Chinese team be moved to an overseas company?](https://www.edwardjing.com/en/global-for-global-technology-ip/)
+
 ## Cut three · Data
 
 China applies different rules to outbound transfers of personal information and important data. Decide where overseas data will sit, who can access it remotely and who can fix a fault. If the servers move, do access rights change too?

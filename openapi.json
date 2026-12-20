@@ -110,6 +110,8 @@
             "schema": {
               "type": "string",
               "enum": [
+                "global-for-global-technology-ip-zh",
+                "global-for-global-technology-ip-en",
                 "global-for-global-shareholders-zh",
                 "global-for-global-shareholders-en",
                 "tiktok-dsa-zh",
