@@ -32,6 +32,8 @@
 
 ## Resources
 
+- [Citation index · 引用目录](https://www.edwardjing.com/citations/) · [CSL JSON](https://www.edwardjing.com/citations/edward-jing.json)
+- King & Wood profiles · [English](https://www.kingandwood.com/us/en/people/edward-jing.html) · [中文](https://www.kingandwood.com/sg/zh/people/edward-jing.html)
 - [Author](https://www.edwardjing.com/about/)
 - [Article index](https://www.edwardjing.com/articles.json)
 - [Read-only API schema](https://www.edwardjing.com/openapi.json)

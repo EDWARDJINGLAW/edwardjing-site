@@ -1,0 +1,368 @@
+[
+  {
+    "id": "global-for-global-technology-ip-zh",
+    "type": "webpage",
+    "title": "中国团队做的技术，能搬到海外公司吗？",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          20
+        ]
+      ]
+    },
+    "container-title": "Edward Jing",
+    "URL": "https://www.edwardjing.com/global-for-global-technology-ip/",
+    "language": "zh-Hans"
+  },
+  {
+    "id": "global-for-global-technology-ip-en",
+    "type": "webpage",
+    "title": "Can technology built by a Chinese team be moved to an overseas company?",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          20
+        ]
+      ]
+    },
+    "container-title": "Edward Jing",
+    "URL": "https://www.edwardjing.com/en/global-for-global-technology-ip/",
+    "language": "en"
+  },
+  {
+    "id": "global-for-global-shareholders-zh",
+    "type": "webpage",
+    "title": "海外新公司，该由中国公司控股，还是海外主导？",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          19
+        ]
+      ]
+    },
+    "container-title": "Edward Jing",
+    "URL": "https://www.edwardjing.com/global-for-global-shareholders/",
+    "language": "zh-Hans"
+  },
+  {
+    "id": "global-for-global-shareholders-en",
+    "type": "webpage",
+    "title": "Should the Chinese company control the new overseas venture or should overseas investors take the lead?",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          19
+        ]
+      ]
+    },
+    "container-title": "Edward Jing",
+    "URL": "https://www.edwardjing.com/en/global-for-global-shareholders/",
+    "language": "en"
+  },
+  {
+    "id": "tiktok-dsa-zh",
+    "type": "webpage",
+    "title": "刷短视频，为什么能刷出19.1亿欧元的罚单？",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ]
+    },
+    "container-title": "Edward Jing",
+    "URL": "https://www.edwardjing.com/tiktok-dsa/",
+    "language": "zh-Hans"
+  },
+  {
+    "id": "tiktok-dsa-en",
+    "type": "webpage",
+    "title": "When does engagement become addiction?",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ]
+    },
+    "container-title": "Edward Jing",
+    "URL": "https://www.edwardjing.com/en/tiktok-dsa/",
+    "language": "en"
+  },
+  {
+    "id": "scientist-founders-patents-zh",
+    "type": "webpage",
+    "title": "在美国大学做出的发明，能跟着博士回国吗？",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ]
+    },
+    "container-title": "Edward Jing",
+    "URL": "https://www.edwardjing.com/scientist-founders-patents/",
+    "language": "zh-Hans"
+  },
+  {
+    "id": "scientist-founders-patents-en",
+    "type": "webpage",
+    "title": "Can a scientist take his invention home?",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ]
+    },
+    "container-title": "Edward Jing",
+    "URL": "https://www.edwardjing.com/en/scientist-founders-patents/",
+    "language": "en"
+  },
+  {
+    "id": "scientist-founders-companies-zh",
+    "type": "webpage",
+    "title": "美国特拉华州还是中国？两家公司，谁有权签字？",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ]
+    },
+    "container-title": "Edward Jing",
+    "URL": "https://www.edwardjing.com/scientist-founders-companies/",
+    "language": "zh-Hans"
+  },
+  {
+    "id": "scientist-founders-companies-en",
+    "type": "webpage",
+    "title": "Delaware, USA, or China? Who can sign the deal?",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ]
+    },
+    "container-title": "Edward Jing",
+    "URL": "https://www.edwardjing.com/en/scientist-founders-companies/",
+    "language": "en"
+  },
+  {
+    "id": "scientist-founders-capital-zh",
+    "type": "webpage",
+    "title": "同一款药，为什么投资人会给出两种估值？",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ]
+    },
+    "container-title": "Edward Jing",
+    "URL": "https://www.edwardjing.com/scientist-founders-capital/",
+    "language": "zh-Hans"
+  },
+  {
+    "id": "scientist-founders-capital-en",
+    "type": "webpage",
+    "title": "One drug, two valuations. Why?",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          18
+        ]
+      ]
+    },
+    "container-title": "Edward Jing",
+    "URL": "https://www.edwardjing.com/en/scientist-founders-capital/",
+    "language": "en"
+  },
+  {
+    "id": "global-for-global-five-cuts-zh",
+    "type": "webpage",
+    "title": "在海外做一套和中国独立的业务，要切哪五刀？",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          17
+        ]
+      ]
+    },
+    "container-title": "Edward Jing",
+    "URL": "https://www.edwardjing.com/global-for-global-five-cuts/",
+    "language": "zh-Hans"
+  },
+  {
+    "id": "global-for-global-five-cuts-en",
+    "type": "webpage",
+    "title": "Building an overseas business independent of China: which five cuts do you need to make?",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          17
+        ]
+      ]
+    },
+    "container-title": "Edward Jing",
+    "URL": "https://www.edwardjing.com/en/global-for-global-five-cuts/",
+    "language": "en"
+  },
+  {
+    "id": "investor-buyback-after-missed-ipo",
+    "type": "webpage",
+    "title": "公司没能如期上市，投资人要求回购怎么办？",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          14
+        ]
+      ]
+    },
+    "container-title": "Edward Jing",
+    "URL": "https://www.edwardjing.com/investor-buyback-after-missed-ipo/"
+  },
+  {
+    "id": "can-chinese-companies-rent-compute-overseas",
+    "type": "webpage",
+    "title": "中国公司还能租海外算力吗？四条出路",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          14
+        ]
+      ]
+    },
+    "container-title": "Edward Jing",
+    "URL": "https://www.edwardjing.com/can-chinese-companies-rent-compute-overseas/"
+  }
+]

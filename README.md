@@ -1,7 +1,7 @@
 # [Edward Jing · 景岗](https://www.edwardjing.com/)
 
 **Business. Law. Capital.**  
-[About Edward](https://www.edwardjing.com/about/) · [Contact](https://www.edwardjing.com/contact/) · [All articles](https://www.edwardjing.com/#articles)
+[About Edward](https://www.edwardjing.com/about/) · [Citations / 引用](https://www.edwardjing.com/citations/) · [Contact](https://www.edwardjing.com/contact/) · [All articles](https://www.edwardjing.com/#articles)
 
 ## Global for Global · 02 · Technology and intellectual property
 
