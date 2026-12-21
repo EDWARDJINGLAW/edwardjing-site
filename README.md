@@ -3,6 +3,20 @@
 **Business. Law. Capital.**  
 [About Edward](https://www.edwardjing.com/about/) · [Citations / 引用](https://www.edwardjing.com/citations/) · [Contact](https://www.edwardjing.com/contact/) · [All articles](https://www.edwardjing.com/#articles)
 
+## Global for Global · 03 · Data across borders
+
+### [Where is your company’s data, who can see it and who decides?](https://www.edwardjing.com/en/global-for-global-data/)
+
+In the age of AI, data is both infrastructure and an asset. Six questions for companies managing data across China, the US, Europe, the Middle East and Southeast Asia.
+
+[Markdown](en/global-for-global-data/article.md) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-data-en.json)
+
+### [出海公司的数据：放在哪里，谁能看到，谁说了算？](https://www.edwardjing.com/global-for-global-data/)
+
+AI时代，数据既是企业的基础设施，也是宝贵的资产。从六个层面看中国企业如何在中美欧、中东和东南亚布局数据，安排跨境访问、运营和AI训练。
+
+[Markdown](global-for-global-data/article.md) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-data-zh.json)
+
 ## Global for Global · Regulatory reference
 
 [出海法规地图 · 中国、美国、欧盟](https://www.edwardjing.com/global-for-global-regulatory-map/) · [Going global · A regulatory map for China, the US and the EU](https://www.edwardjing.com/en/global-for-global-regulatory-map/) · [PDF](https://www.edwardjing.com/global-for-global-regulatory-map/Edward-Jing-Regulatory-Map-2026-12-20.pdf)

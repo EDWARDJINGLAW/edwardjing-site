@@ -131,7 +131,7 @@ https://www.edwardjing.com/global-for-global-technology-ip/
 配套清单  [出海法规地图 · 中国、美国、欧盟](https://www.edwardjing.com/global-for-global-regulatory-map/)  
 总览  [在海外做一套和中国独立的业务，要切哪五刀？](https://www.edwardjing.com/global-for-global-five-cuts/)  
 上一篇  [海外新公司，该由中国公司控股，还是海外主导？](https://www.edwardjing.com/global-for-global-shareholders/)  
-下一篇  海外业务的数据，能放在中国的服务器上吗？
+下一篇  [出海公司的数据：放在哪里，谁能看到，谁说了算？](https://www.edwardjing.com/global-for-global-data/)
 
 文中人物和情节为虚构。本文仅供一般讨论，不构成法律意见。具体事项请咨询相关法域的合格律师。
 

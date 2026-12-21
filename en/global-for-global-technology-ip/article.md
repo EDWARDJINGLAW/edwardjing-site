@@ -131,7 +131,7 @@ Before committing, a founder should be able to answer a few questions. Is the te
 Regulatory reference  [Going global · A regulatory map for China, the US and the EU](https://www.edwardjing.com/en/global-for-global-regulatory-map/)  
 Overview  [Building an overseas business independent of China: which five cuts do you need to make?](https://www.edwardjing.com/en/global-for-global-five-cuts/)  
 Part 1  [Should the Chinese company control the new overseas venture or should overseas investors take the lead?](https://www.edwardjing.com/en/global-for-global-shareholders/)  
-Next  Can an overseas business keep its data on servers in China?
+Next  [Where is your company’s data, who can see it and who decides?](https://www.edwardjing.com/en/global-for-global-data/)
 
 The example is fictional. These personal observations are for general discussion and do not constitute legal advice. Consult qualified counsel in the relevant jurisdiction about specific matters.
 

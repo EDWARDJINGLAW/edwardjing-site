@@ -110,6 +110,8 @@
             "schema": {
               "type": "string",
               "enum": [
+                "global-for-global-data-zh",
+                "global-for-global-data-en",
                 "global-for-global-regulatory-map-zh",
                 "global-for-global-regulatory-map-en",
                 "global-for-global-technology-ip-zh",

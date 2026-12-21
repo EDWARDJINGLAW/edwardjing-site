@@ -1,5 +1,51 @@
 [
   {
+    "id": "global-for-global-data-zh",
+    "type": "webpage",
+    "title": "出海公司的数据：放在哪里，谁能看到，谁说了算？",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          21
+        ]
+      ]
+    },
+    "URL": "https://www.edwardjing.com/global-for-global-data/",
+    "language": "zh-Hans",
+    "container-title": "Edward Jing"
+  },
+  {
+    "id": "global-for-global-data-en",
+    "type": "webpage",
+    "title": "Where is your company’s data, who can see it and who decides?",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          21
+        ]
+      ]
+    },
+    "URL": "https://www.edwardjing.com/en/global-for-global-data/",
+    "language": "en",
+    "container-title": "Edward Jing"
+  },
+  {
     "id": "global-for-global-regulatory-map-zh",
     "type": "webpage",
     "title": "出海法规地图 · 中国、美国、欧盟",

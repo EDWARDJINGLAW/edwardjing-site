@@ -6,6 +6,36 @@
   "contact": "https://www.edwardjing.com/contact/",
   "articles": [
     {
+      "id": "global-for-global-data-zh",
+      "title": "出海公司的数据：放在哪里，谁能看到，谁说了算？",
+      "languages": [
+        "zh-Hans"
+      ],
+      "datePublished": "2026-12-21",
+      "url": "https://www.edwardjing.com/global-for-global-data/",
+      "summary": "AI时代，数据既是企业的基础设施，也是宝贵的资产。从六个层面看中国企业如何在中美欧、中东和东南亚布局数据，安排跨境访问、运营和AI训练。",
+      "markdown": "https://www.edwardjing.com/global-for-global-data/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/global-for-global-data-zh.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/en/global-for-global-data/",
+      "series": "Global for Global"
+    },
+    {
+      "id": "global-for-global-data-en",
+      "title": "Where is your company’s data, who can see it and who decides?",
+      "languages": [
+        "en"
+      ],
+      "datePublished": "2026-12-21",
+      "url": "https://www.edwardjing.com/en/global-for-global-data/",
+      "summary": "In the age of AI, data is both infrastructure and an asset. Six questions for companies managing data across China, the US, Europe, the Middle East and Southeast Asia.",
+      "markdown": "https://www.edwardjing.com/en/global-for-global-data/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/global-for-global-data-en.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/global-for-global-data/",
+      "series": "Global for Global"
+    },
+    {
       "id": "global-for-global-regulatory-map-zh",
       "title": "出海法规地图 · 中国、美国、欧盟",
       "languages": [

@@ -66,6 +66,8 @@ Can technology developed in China be used by the overseas company? Check export 
 
 China applies different rules to outbound transfers of personal information and important data. Decide where overseas data will sit, who can access it remotely and who can fix a fault. If the servers move, do access rights change too?
 
+[Read Part 3 · Where is your company’s data, who can see it and who decides?](https://www.edwardjing.com/en/global-for-global-data/)
+
 ## Cut four · Supply chain and contracts
 
 When the overseas company buys from a factory in China, who negotiates prices, signs the contract and handles defects? If one owner signs for both parties, expect questions about competing quotes and negotiation records. Related-party prices must also stand up to tax scrutiny.
