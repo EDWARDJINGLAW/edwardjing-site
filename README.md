@@ -3,6 +3,18 @@
 **Business. Law. Capital.**  
 [About Edward](https://www.edwardjing.com/about/) · [Citations / 引用](https://www.edwardjing.com/citations/) · [Contact](https://www.edwardjing.com/contact/) · [All articles](https://www.edwardjing.com/#articles)
 
+## Global for Global · Manufacturing, data and supply chains
+
+**[Each link in the chain could become an independent company](https://www.edwardjing.com/en/global-for-global-supply-chain/#capital)**  
+**[链条上的每一环，都可能成为独立的公司](https://www.edwardjing.com/global-for-global-supply-chain/#capital)**
+
+中国核心制造、海外技术研发、全球采购与贸易、当地系统集成与运营、独立售后与数据服务，都可能有各自的股东、客户和融资来源。
+
+| Business question | English | 中文 |
+| --- | --- | --- |
+| Who can use equipment data for maintenance or AI training? | [Six layers of data regulation](https://www.edwardjing.com/en/global-for-global-data/#layers) · [Warehouse robotics](https://www.edwardjing.com/en/global-for-global-data/#operating-data) | [数据合规的六个层面](https://www.edwardjing.com/global-for-global-data/#layers) · [仓储机器人案例](https://www.edwardjing.com/global-for-global-data/#operating-data) |
+| How does a supplier’s price affect shareholder returns and financing? | [The 10% stake](https://www.edwardjing.com/en/global-for-global-supply-chain/#returns) · [Independent financing](https://www.edwardjing.com/en/global-for-global-supply-chain/#capital) | [持股一成，调价如何影响股东收益](https://www.edwardjing.com/global-for-global-supply-chain/#returns) · [独立融资](https://www.edwardjing.com/global-for-global-supply-chain/#capital) |
+
 ## Global for Global · 04 · Supply chains and contracts
 
 ### [How Should Chinese Companies Structure Global Supply Chains, Set Prices and Share Returns Fairly?](https://www.edwardjing.com/en/global-for-global-supply-chain/)
