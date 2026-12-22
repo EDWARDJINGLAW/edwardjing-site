@@ -6,6 +6,36 @@
   "contact": "https://www.edwardjing.com/contact/",
   "articles": [
     {
+      "id": "global-for-global-supply-chain-zh",
+      "title": "中国企业出海，怎样布局全球供应链、确定交易价格、合理分享收益？",
+      "languages": [
+        "zh-Hans"
+      ],
+      "datePublished": "2026-12-22",
+      "url": "https://www.edwardjing.com/global-for-global-supply-chain/",
+      "summary": "苏州工厂只持有新加坡公司10%的股权。每台机器人涨价10美元，为什么苏州一方多得9美元？从一笔跨境采购看全球供应链的定价、合规与收益分享。",
+      "markdown": "https://www.edwardjing.com/global-for-global-supply-chain/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/global-for-global-supply-chain-zh.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/en/global-for-global-supply-chain/",
+      "series": "Global for Global"
+    },
+    {
+      "id": "global-for-global-supply-chain-en",
+      "title": "How Should Chinese Companies Structure Global Supply Chains, Set Prices and Share Returns Fairly?",
+      "languages": [
+        "en"
+      ],
+      "datePublished": "2026-12-22",
+      "url": "https://www.edwardjing.com/en/global-for-global-supply-chain/",
+      "summary": "A factory in China owns 10% of its Singapore customer. Why does a $10 price rise leave the factory’s side $9 better off? How pricing, customs and supply contracts shape returns across borders.",
+      "markdown": "https://www.edwardjing.com/en/global-for-global-supply-chain/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/global-for-global-supply-chain-en.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/global-for-global-supply-chain/",
+      "series": "Global for Global"
+    },
+    {
       "id": "global-for-global-data-zh",
       "title": "出海公司的数据：放在哪里，谁能看到，谁说了算？",
       "languages": [

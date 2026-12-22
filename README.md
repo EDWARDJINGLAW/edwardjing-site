@@ -3,6 +3,20 @@
 **Business. Law. Capital.**  
 [About Edward](https://www.edwardjing.com/about/) · [Citations / 引用](https://www.edwardjing.com/citations/) · [Contact](https://www.edwardjing.com/contact/) · [All articles](https://www.edwardjing.com/#articles)
 
+## Global for Global · 04 · Supply chains and contracts
+
+### [How Should Chinese Companies Structure Global Supply Chains, Set Prices and Share Returns Fairly?](https://www.edwardjing.com/en/global-for-global-supply-chain/)
+
+A factory in China owns 10% of its Singapore customer. Why does a $10 price rise leave the factory’s side $9 better off? How pricing, customs and supply contracts shape returns across borders.
+
+[Markdown](en/global-for-global-supply-chain/article.md) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-supply-chain-en.json)
+
+### [中国企业出海，怎样布局全球供应链、确定交易价格、合理分享收益？](https://www.edwardjing.com/global-for-global-supply-chain/)
+
+苏州工厂只持有新加坡公司10%的股权。每台机器人涨价10美元，为什么苏州一方多得9美元？从一笔跨境采购看全球供应链的定价、合规与收益分享。
+
+[Markdown](global-for-global-supply-chain/article.md) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-supply-chain-zh.json)
+
 ## Global for Global · 03 · Data across borders
 
 ### [Where is your company’s data, who can see it and who decides?](https://www.edwardjing.com/en/global-for-global-data/)

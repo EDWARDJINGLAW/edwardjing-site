@@ -72,6 +72,8 @@ China applies different rules to outbound transfers of personal information and 
 
 When the overseas company buys from a factory in China, who negotiates prices, signs the contract and handles defects? If one owner signs for both parties, expect questions about competing quotes and negotiation records. Related-party prices must also stand up to tax scrutiny.
 
+[Read Part 4 · How Should Chinese Companies Structure Global Supply Chains, Set Prices and Share Returns Fairly?](https://www.edwardjing.com/en/global-for-global-supply-chain/)
+
 ## Cut five · People and management
 
 Who makes the decisions, where do managers work and how does the board operate? Where decisions are actually made can affect regulatory and tax assessments. Could the overseas team change suppliers tomorrow on its own authority?

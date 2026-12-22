@@ -1,5 +1,51 @@
 [
   {
+    "id": "global-for-global-supply-chain-zh",
+    "type": "webpage",
+    "title": "中国企业出海，怎样布局全球供应链、确定交易价格、合理分享收益？",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "URL": "https://www.edwardjing.com/global-for-global-supply-chain/",
+    "language": "zh-Hans",
+    "container-title": "Edward Jing"
+  },
+  {
+    "id": "global-for-global-supply-chain-en",
+    "type": "webpage",
+    "title": "How Should Chinese Companies Structure Global Supply Chains, Set Prices and Share Returns Fairly?",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          22
+        ]
+      ]
+    },
+    "URL": "https://www.edwardjing.com/en/global-for-global-supply-chain/",
+    "language": "en",
+    "container-title": "Edward Jing"
+  },
+  {
     "id": "global-for-global-data-zh",
     "type": "webpage",
     "title": "出海公司的数据：放在哪里，谁能看到，谁说了算？",

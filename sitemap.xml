@@ -2,7 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.edwardjing.com/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://www.edwardjing.com/global-for-global-supply-chain/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
+    <loc>https://www.edwardjing.com/en/global-for-global-supply-chain/</loc>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://www.edwardjing.com/global-for-global-data/</loc>
@@ -77,11 +85,11 @@
   </url>
   <url>
     <loc>https://www.edwardjing.com/global-for-global-five-cuts/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://www.edwardjing.com/en/global-for-global-five-cuts/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
   <url>
     <loc>https://www.edwardjing.com/investor-buyback-after-missed-ipo/</loc>
@@ -91,6 +99,6 @@
   </url>
   <url>
     <loc>https://www.edwardjing.com/citations/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
   </url>
 </urlset>
