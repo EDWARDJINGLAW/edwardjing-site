@@ -1,5 +1,51 @@
 [
   {
+    "id": "global-for-global-management-zh",
+    "type": "webpage",
+    "title": "出海公司的海外团队如何设置？",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          23
+        ]
+      ]
+    },
+    "URL": "https://www.edwardjing.com/global-for-global-management/",
+    "language": "zh-Hans",
+    "container-title": "Edward Jing"
+  },
+  {
+    "id": "global-for-global-management-en",
+    "type": "webpage",
+    "title": "How should a company structure its overseas team?",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          23
+        ]
+      ]
+    },
+    "URL": "https://www.edwardjing.com/en/global-for-global-management/",
+    "language": "en",
+    "container-title": "Edward Jing"
+  },
+  {
     "id": "global-for-global-supply-chain-zh",
     "type": "webpage",
     "title": "中国企业出海，怎样布局全球供应链、确定交易价格、合理分享收益？",

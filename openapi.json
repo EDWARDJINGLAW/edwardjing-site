@@ -110,6 +110,8 @@
             "schema": {
               "type": "string",
               "enum": [
+                "global-for-global-management-zh",
+                "global-for-global-management-en",
                 "global-for-global-supply-chain-zh",
                 "global-for-global-supply-chain-en",
                 "global-for-global-data-zh",

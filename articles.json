@@ -6,6 +6,36 @@
   "contact": "https://www.edwardjing.com/contact/",
   "articles": [
     {
+      "id": "global-for-global-management-zh",
+      "title": "出海公司的海外团队如何设置？",
+      "languages": [
+        "zh-Hans"
+      ],
+      "datePublished": "2026-12-23",
+      "url": "https://www.edwardjing.com/global-for-global-management/",
+      "summary": "苏州想把一批库存转给新加坡，新加坡的总经理能说不吗？从谁作决定、谁考核团队，到两家公司如何按协议合作，看海外管理团队的独立判断为什么有价值。",
+      "markdown": "https://www.edwardjing.com/global-for-global-management/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/global-for-global-management-zh.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/en/global-for-global-management/",
+      "series": "Global for Global"
+    },
+    {
+      "id": "global-for-global-management-en",
+      "title": "How should a company structure its overseas team?",
+      "languages": [
+        "en"
+      ],
+      "datePublished": "2026-12-23",
+      "url": "https://www.edwardjing.com/en/global-for-global-management/",
+      "summary": "The factory in Suzhou wants Singapore to take its unsold stock. Can the Singapore general manager say no? Who makes decisions, who assesses the team and why independent judgement matters to investors.",
+      "markdown": "https://www.edwardjing.com/en/global-for-global-management/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/global-for-global-management-en.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/global-for-global-management/",
+      "series": "Global for Global"
+    },
+    {
       "id": "global-for-global-supply-chain-zh",
       "title": "中国企业出海，怎样布局全球供应链、确定交易价格、合理分享收益？",
       "languages": [

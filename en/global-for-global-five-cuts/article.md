@@ -78,6 +78,8 @@ When the overseas company buys from a factory in China, who negotiates prices, s
 
 Who makes the decisions, where do managers work and how does the board operate? Where decisions are actually made can affect regulatory and tax assessments. Could the overseas team change suppliers tomorrow on its own authority?
 
+[Read Part 5 · How should a company structure its overseas team?](https://www.edwardjing.com/en/global-for-global-management/)
+
 ## How will others test you? US solar and storage
 
 The One Big Beautiful Bill Act, signed on 4 July 2025, added restrictions to US tax credits under Sections 45X, 45Y and 48E. In February 2026, Treasury and the IRS issued Notice 2026-15 with interim guidance on material assistance from prohibited foreign entities (PFEs).

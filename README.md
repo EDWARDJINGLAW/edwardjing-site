@@ -15,6 +15,20 @@
 | Who can use equipment data for maintenance or AI training? | [Six layers of data regulation](https://www.edwardjing.com/en/global-for-global-data/#layers) · [Warehouse robotics](https://www.edwardjing.com/en/global-for-global-data/#operating-data) | [数据合规的六个层面](https://www.edwardjing.com/global-for-global-data/#layers) · [仓储机器人案例](https://www.edwardjing.com/global-for-global-data/#operating-data) |
 | How does a supplier’s price affect shareholder returns and financing? | [The 10% stake](https://www.edwardjing.com/en/global-for-global-supply-chain/#returns) · [Independent financing](https://www.edwardjing.com/en/global-for-global-supply-chain/#capital) | [持股一成，调价如何影响股东收益](https://www.edwardjing.com/global-for-global-supply-chain/#returns) · [独立融资](https://www.edwardjing.com/global-for-global-supply-chain/#capital) |
 
+## Global for Global · 05 · People and management
+
+### [How should a company structure its overseas team?](https://www.edwardjing.com/en/global-for-global-management/)
+
+The factory in Suzhou wants Singapore to take its unsold stock. Can the Singapore general manager say no? Who makes decisions, who assesses the team and why independent judgement matters to investors.
+
+[Markdown](en/global-for-global-management/article.md) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-management-en.json)
+
+### [出海公司的海外团队如何设置？](https://www.edwardjing.com/global-for-global-management/)
+
+苏州想把一批库存转给新加坡，新加坡的总经理能说不吗？从谁作决定、谁考核团队，到两家公司如何按协议合作，看海外管理团队的独立判断为什么有价值。
+
+[Markdown](global-for-global-management/article.md) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-management-zh.json)
+
 ## Global for Global · 04 · Supply chains and contracts
 
 ### [How Should Chinese Companies Structure Global Supply Chains, Set Prices and Share Returns Fairly?](https://www.edwardjing.com/en/global-for-global-supply-chain/)
