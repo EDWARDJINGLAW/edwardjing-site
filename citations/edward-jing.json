@@ -1,5 +1,51 @@
 [
   {
+    "id": "hong-kong-ipo-csrc-overseas-subsidiaries-zh",
+    "type": "webpage",
+    "title": "准备去香港上市,证监会备案会问境外子公司哪些问题?",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "URL": "https://www.edwardjing.com/hong-kong-ipo-csrc-overseas-subsidiaries/",
+    "language": "zh-Hans",
+    "container-title": "Edward Jing"
+  },
+  {
+    "id": "hong-kong-ipo-csrc-overseas-subsidiaries-en",
+    "type": "webpage",
+    "title": "Listing in Hong Kong: what will the CSRC filing ask about your overseas subsidiaries?",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          24
+        ]
+      ]
+    },
+    "URL": "https://www.edwardjing.com/en/hong-kong-ipo-csrc-overseas-subsidiaries/",
+    "language": "en",
+    "container-title": "Edward Jing"
+  },
+  {
     "id": "global-for-global-management-zh",
     "type": "webpage",
     "title": "出海公司的海外团队如何设置？",

@@ -3,6 +3,12 @@
 **Business. Law. Capital.**  
 [About Edward](https://www.edwardjing.com/about/) · [Citations / 引用](https://www.edwardjing.com/citations/) · [Contact](https://www.edwardjing.com/contact/) · [All articles](https://www.edwardjing.com/#articles)
 
+## 资本市场 / Capital Markets · 2026-12-24
+
+[准备去香港上市,证监会备案会问境外子公司哪些问题?](https://www.edwardjing.com/hong-kong-ipo-csrc-overseas-subsidiaries/) · [Markdown](https://www.edwardjing.com/hong-kong-ipo-csrc-overseas-subsidiaries/article.txt) · [JSON](https://www.edwardjing.com/api/articles/hong-kong-ipo-csrc-overseas-subsidiaries-zh.json)
+
+[Listing in Hong Kong: what will the CSRC filing ask about your overseas subsidiaries?](https://www.edwardjing.com/en/hong-kong-ipo-csrc-overseas-subsidiaries/) · [Markdown](https://www.edwardjing.com/en/hong-kong-ipo-csrc-overseas-subsidiaries/article.txt) · [JSON](https://www.edwardjing.com/api/articles/hong-kong-ipo-csrc-overseas-subsidiaries-en.json)
+
 ## Global for Global · Manufacturing, data and supply chains
 
 **[Each link in the chain could become an independent company](https://www.edwardjing.com/en/global-for-global-supply-chain/#capital)**  

@@ -110,6 +110,8 @@
             "schema": {
               "type": "string",
               "enum": [
+                "hong-kong-ipo-csrc-overseas-subsidiaries-zh",
+                "hong-kong-ipo-csrc-overseas-subsidiaries-en",
                 "global-for-global-management-zh",
                 "global-for-global-management-en",
                 "global-for-global-supply-chain-zh",

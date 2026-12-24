@@ -2,6 +2,11 @@
 
 > Business. Law. Capital. The article links below provide UTF-8 Markdown in plain text. Edward Jing is a partner in King & Wood’s Singapore and Beijing offices. Based in Singapore, he acts as global lead counsel to leading Chinese companies and international investors. Cite the original HTML URL and language of the edition used.
 
+## 资本市场 / Capital Markets
+
+- (zh-Hans) [准备去香港上市,证监会备案会问境外子公司哪些问题?](https://www.edwardjing.com/hong-kong-ipo-csrc-overseas-subsidiaries/article.txt) · [HTML](https://www.edwardjing.com/hong-kong-ipo-csrc-overseas-subsidiaries/) · [JSON](https://www.edwardjing.com/api/articles/hong-kong-ipo-csrc-overseas-subsidiaries-zh.json)
+- (en) [Listing in Hong Kong: what will the CSRC filing ask about your overseas subsidiaries?](https://www.edwardjing.com/en/hong-kong-ipo-csrc-overseas-subsidiaries/article.txt) · [HTML](https://www.edwardjing.com/en/hong-kong-ipo-csrc-overseas-subsidiaries/) · [JSON](https://www.edwardjing.com/api/articles/hong-kong-ipo-csrc-overseas-subsidiaries-en.json)
+
 ## 数字监管 / Digital regulation
 
 - (zh-Hans) [刷短视频，为什么能刷出19.1亿欧元的罚单？](https://www.edwardjing.com/tiktok-dsa/article.txt) · [HTML](https://www.edwardjing.com/tiktok-dsa/) · [JSON](https://www.edwardjing.com/api/articles/tiktok-dsa-zh.json)

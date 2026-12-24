@@ -6,6 +6,34 @@
   "contact": "https://www.edwardjing.com/contact/",
   "articles": [
     {
+      "id": "hong-kong-ipo-csrc-overseas-subsidiaries-zh",
+      "title": "准备去香港上市,证监会备案会问境外子公司哪些问题?",
+      "languages": [
+        "zh-Hans"
+      ],
+      "datePublished": "2026-12-24",
+      "url": "https://www.edwardjing.com/hong-kong-ipo-csrc-overseas-subsidiaries/",
+      "summary": "先说结论:问得最多的,是境外子公司的“境外投资”和“外汇登记”有没有补齐。",
+      "markdown": "https://www.edwardjing.com/hong-kong-ipo-csrc-overseas-subsidiaries/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/hong-kong-ipo-csrc-overseas-subsidiaries-zh.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/en/hong-kong-ipo-csrc-overseas-subsidiaries/"
+    },
+    {
+      "id": "hong-kong-ipo-csrc-overseas-subsidiaries-en",
+      "title": "Listing in Hong Kong: what will the CSRC filing ask about your overseas subsidiaries?",
+      "languages": [
+        "en"
+      ],
+      "datePublished": "2026-12-24",
+      "url": "https://www.edwardjing.com/en/hong-kong-ipo-csrc-overseas-subsidiaries/",
+      "summary": "The most frequent question is whether the overseas subsidiaries' outbound-investment and foreign-exchange formalities are complete.",
+      "markdown": "https://www.edwardjing.com/en/hong-kong-ipo-csrc-overseas-subsidiaries/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/hong-kong-ipo-csrc-overseas-subsidiaries-en.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/hong-kong-ipo-csrc-overseas-subsidiaries/"
+    },
+    {
       "id": "global-for-global-management-zh",
       "title": "出海公司的海外团队如何设置？",
       "languages": [
