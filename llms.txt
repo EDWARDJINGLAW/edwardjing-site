@@ -23,6 +23,9 @@
 
 ## Global for Global
 
+- (zh-Hans) [科学家做脑机接口，全球合规体系怎么搭？](https://www.edwardjing.com/brain-computer-interfaces/article.txt) · [HTML](https://www.edwardjing.com/brain-computer-interfaces/) · [JSON](https://www.edwardjing.com/api/articles/brain-computer-interfaces-zh.json)
+- (en) [How can scientists build a global brain–computer interface business?](https://www.edwardjing.com/en/brain-computer-interfaces/article.txt) · [HTML](https://www.edwardjing.com/en/brain-computer-interfaces/) · [JSON](https://www.edwardjing.com/api/articles/brain-computer-interfaces-en.json)
+
 - 出海系列配套资料 (zh-Hans) [出海法规地图 · 中国、美国、欧盟](https://www.edwardjing.com/global-for-global-regulatory-map/article.txt) · [HTML](https://www.edwardjing.com/global-for-global-regulatory-map/) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-regulatory-map-zh.json) · [PDF](https://www.edwardjing.com/global-for-global-regulatory-map/Edward-Jing-Regulatory-Map-2026-12-20.pdf)
 - Regulatory reference (en) [Going global · A regulatory map for China, the US and the EU](https://www.edwardjing.com/en/global-for-global-regulatory-map/article.txt) · [HTML](https://www.edwardjing.com/en/global-for-global-regulatory-map/) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-regulatory-map-en.json) · [PDF](https://www.edwardjing.com/global-for-global-regulatory-map/Edward-Jing-Regulatory-Map-2026-12-20.pdf)
 - 5 (zh-Hans) [出海公司的海外团队如何设置？](https://www.edwardjing.com/global-for-global-management/article.txt) · [HTML](https://www.edwardjing.com/global-for-global-management/) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-management-zh.json)

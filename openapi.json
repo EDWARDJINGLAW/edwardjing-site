@@ -110,6 +110,8 @@
             "schema": {
               "type": "string",
               "enum": [
+                "brain-computer-interfaces-zh",
+                "brain-computer-interfaces-en",
                 "hong-kong-ipo-csrc-overseas-subsidiaries-zh",
                 "hong-kong-ipo-csrc-overseas-subsidiaries-en",
                 "global-for-global-management-zh",

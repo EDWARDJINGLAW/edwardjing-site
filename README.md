@@ -3,6 +3,12 @@
 **Business. Law. Capital.**  
 [About Edward](https://www.edwardjing.com/about/) · [Citations / 引用](https://www.edwardjing.com/citations/) · [Contact](https://www.edwardjing.com/contact/) · [All articles](https://www.edwardjing.com/#articles)
 
+## Global for Global · Brain–computer interfaces · 2026-12-25
+
+[科学家做脑机接口，全球合规体系怎么搭？](https://www.edwardjing.com/brain-computer-interfaces/) · [Markdown](https://www.edwardjing.com/brain-computer-interfaces/article.txt) · [JSON](https://www.edwardjing.com/api/articles/brain-computer-interfaces-zh.json)
+
+[How can scientists build a global brain–computer interface business?](https://www.edwardjing.com/en/brain-computer-interfaces/) · [Markdown](https://www.edwardjing.com/en/brain-computer-interfaces/article.txt) · [JSON](https://www.edwardjing.com/api/articles/brain-computer-interfaces-en.json)
+
 ## 资本市场 / Capital Markets · 2026-12-24
 
 [准备去香港上市,证监会备案会问境外子公司哪些问题?](https://www.edwardjing.com/hong-kong-ipo-csrc-overseas-subsidiaries/) · [Markdown](https://www.edwardjing.com/hong-kong-ipo-csrc-overseas-subsidiaries/article.txt) · [JSON](https://www.edwardjing.com/api/articles/hong-kong-ipo-csrc-overseas-subsidiaries-zh.json)

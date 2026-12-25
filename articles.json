@@ -6,6 +6,36 @@
   "contact": "https://www.edwardjing.com/contact/",
   "articles": [
     {
+      "id": "brain-computer-interfaces-zh",
+      "title": "科学家做脑机接口，全球合规体系怎么搭？",
+      "languages": [
+        "zh-Hans"
+      ],
+      "datePublished": "2026-12-25",
+      "url": "https://www.edwardjing.com/brain-computer-interfaces/",
+      "summary": "在美国研发的脑机接口，能不能在中国做临床试验和量产，再卖到欧洲和全球去？假如中国团队开发出第二代产品，哪家公司有权卖？",
+      "markdown": "https://www.edwardjing.com/brain-computer-interfaces/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/brain-computer-interfaces-zh.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/en/brain-computer-interfaces/",
+      "series": "Global for Global"
+    },
+    {
+      "id": "brain-computer-interfaces-en",
+      "title": "How can scientists build a global brain–computer interface business?",
+      "languages": [
+        "en"
+      ],
+      "datePublished": "2026-12-25",
+      "url": "https://www.edwardjing.com/en/brain-computer-interfaces/",
+      "summary": "A US university owns the patent. A team in China develops the next generation. Who can sell it worldwide? A guide to clinical trials, data access and investment in China, the US and the EU.",
+      "markdown": "https://www.edwardjing.com/en/brain-computer-interfaces/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/brain-computer-interfaces-en.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/brain-computer-interfaces/",
+      "series": "Global for Global"
+    },
+    {
       "id": "hong-kong-ipo-csrc-overseas-subsidiaries-zh",
       "title": "准备去香港上市,证监会备案会问境外子公司哪些问题?",
       "languages": [
