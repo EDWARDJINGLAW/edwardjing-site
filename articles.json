@@ -6,6 +6,36 @@
   "contact": "https://www.edwardjing.com/contact/",
   "articles": [
     {
+      "id": "robotics-zh",
+      "title": "中国机器人整机企业怎样做全球生意？",
+      "languages": [
+        "zh-Hans"
+      ],
+      "datePublished": "2026-12-27",
+      "url": "https://www.edwardjing.com/robotics/",
+      "summary": "中国有硬件，美国有大模型，全球都需要机器人。两者能不能合在一起？海外业务由谁经营，谁负责持续升级，全球业务的价值又属于哪家公司？",
+      "markdown": "https://www.edwardjing.com/robotics/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/robotics-zh.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/en/robotics/",
+      "series": "Global for Global"
+    },
+    {
+      "id": "robotics-en",
+      "title": "How can Chinese robot manufacturers build a global business?",
+      "languages": [
+        "en"
+      ],
+      "datePublished": "2026-12-27",
+      "url": "https://www.edwardjing.com/en/robotics/",
+      "summary": "Can a Chinese robot manufacturer combine its hardware with a US AI model and sell worldwide? Who can run the overseas business, upgrade the robots and capture the value?",
+      "markdown": "https://www.edwardjing.com/en/robotics/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/robotics-en.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/robotics/",
+      "series": "Global for Global"
+    },
+    {
       "id": "brain-computer-interfaces-zh",
       "title": "科学家做脑机接口，全球合规体系怎么搭？",
       "languages": [

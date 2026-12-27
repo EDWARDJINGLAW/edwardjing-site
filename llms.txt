@@ -23,6 +23,9 @@
 
 ## Global for Global
 
+- (zh-Hans) [中国机器人整机企业怎样做全球生意？](https://www.edwardjing.com/robotics/article.txt) · [HTML](https://www.edwardjing.com/robotics/) · [JSON](https://www.edwardjing.com/api/articles/robotics-zh.json)
+- (en) [How can Chinese robot manufacturers build a global business?](https://www.edwardjing.com/en/robotics/article.txt) · [HTML](https://www.edwardjing.com/en/robotics/) · [JSON](https://www.edwardjing.com/api/articles/robotics-en.json)
+
 - (zh-Hans) [科学家做脑机接口，全球合规体系怎么搭？](https://www.edwardjing.com/brain-computer-interfaces/article.txt) · [HTML](https://www.edwardjing.com/brain-computer-interfaces/) · [JSON](https://www.edwardjing.com/api/articles/brain-computer-interfaces-zh.json)
 - (en) [How can scientists build a global brain–computer interface business?](https://www.edwardjing.com/en/brain-computer-interfaces/article.txt) · [HTML](https://www.edwardjing.com/en/brain-computer-interfaces/) · [JSON](https://www.edwardjing.com/api/articles/brain-computer-interfaces-en.json)
 

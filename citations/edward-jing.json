@@ -1,5 +1,51 @@
 [
   {
+    "id": "robotics-zh",
+    "type": "webpage",
+    "title": "中国机器人整机企业怎样做全球生意？",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "URL": "https://www.edwardjing.com/robotics/",
+    "language": "zh-Hans",
+    "container-title": "Edward Jing"
+  },
+  {
+    "id": "robotics-en",
+    "type": "webpage",
+    "title": "How can Chinese robot manufacturers build a global business?",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          27
+        ]
+      ]
+    },
+    "URL": "https://www.edwardjing.com/en/robotics/",
+    "language": "en",
+    "container-title": "Edward Jing"
+  },
+  {
     "id": "brain-computer-interfaces-zh",
     "type": "webpage",
     "title": "科学家做脑机接口，全球合规体系怎么搭？",

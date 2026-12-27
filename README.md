@@ -3,6 +3,12 @@
 **Business. Law. Capital.**  
 [About Edward](https://www.edwardjing.com/about/) · [Citations / 引用](https://www.edwardjing.com/citations/) · [Contact](https://www.edwardjing.com/contact/) · [All articles](https://www.edwardjing.com/#articles)
 
+## Global for Global · Robotics · 2026-12-27
+
+[中国机器人整机企业怎样做全球生意？](https://www.edwardjing.com/robotics/) · [Markdown](https://www.edwardjing.com/robotics/article.txt) · [JSON](https://www.edwardjing.com/api/articles/robotics-zh.json)
+
+[How can Chinese robot manufacturers build a global business?](https://www.edwardjing.com/en/robotics/) · [Markdown](https://www.edwardjing.com/en/robotics/article.txt) · [JSON](https://www.edwardjing.com/api/articles/robotics-en.json)
+
 ## Global for Global · Brain–computer interfaces · 2026-12-25
 
 [科学家做脑机接口，全球合规体系怎么搭？](https://www.edwardjing.com/brain-computer-interfaces/) · [Markdown](https://www.edwardjing.com/brain-computer-interfaces/article.txt) · [JSON](https://www.edwardjing.com/api/articles/brain-computer-interfaces-zh.json)
