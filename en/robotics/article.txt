@@ -1,6 +1,6 @@
 # How can Chinese robot manufacturers build a global business?
 
-Chinese hardware, US AI models and a different set of rules in every market
+Hardware from China, AI models from the US. How do the rules fit together across markets?
 
 Edward Jing · Global for Global · 2026-12-27
 
@@ -8,7 +8,7 @@ https://www.edwardjing.com/en/robotics/
 
 [中文版](https://www.edwardjing.com/robotics/)
 
-China has a comprehensive supply chain for robot hardware. In the US, foundation model developers are making rapid progress in helping robots apply what they have learned to unfamiliar tasks. Europe and Southeast Asia have customers eager to put robots to work and industrial partners who know the local markets. Can a Chinese robot manufacturer bring all three together and build a global business?
+China has a comprehensive supply chain for robot hardware. In the US, foundation model developers are making rapid progress in helping robots apply what they have learned to unfamiliar tasks. Europe and Southeast Asia have customers eager to put robots to work and industrial partners who know the local markets. Can a Chinese robot manufacturer bring these partners and their resources together to build a global business?
 
 Consider Mr Wang, who runs a robotics company in Shenzhen. His company makes humanoid robots and robots that combine wheels and legs. It mass-produces the bodies, joint modules and dexterous hands in China. His engineers want to use a US foundation model to interpret instructions from workers and plan the sequence of tasks. The control system would then direct the arm to pick up an object. Customers in Europe and the US are interested, and overseas investors are willing to put up capital.
 
