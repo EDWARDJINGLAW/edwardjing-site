@@ -110,6 +110,7 @@
             "schema": {
               "type": "string",
               "enum": [
+                "global-for-global-tax-zh",
                 "robotics-zh",
                 "robotics-en",
                 "brain-computer-interfaces-zh",

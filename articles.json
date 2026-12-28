@@ -6,6 +6,20 @@
   "contact": "https://www.edwardjing.com/contact/",
   "articles": [
     {
+      "id": "global-for-global-tax-zh",
+      "title": "中国企业家出海的新烦恼，复杂税务身份导航",
+      "languages": [
+        "zh-Hans"
+      ],
+      "datePublished": "2026-12-28",
+      "url": "https://www.edwardjing.com/global-for-global-tax/",
+      "summary": "公司开到了美国，家人也在考虑办绿卡。周总手里的公司、账户和筹划中的家族信托，哪些安排要重新看？从五个问题入手，附中国内地、香港、新加坡和美国的税务对照表。",
+      "markdown": "https://www.edwardjing.com/global-for-global-tax/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/global-for-global-tax-zh.json",
+      "featured": false,
+      "series": "Global for Global"
+    },
+    {
       "id": "robotics-zh",
       "title": "中国机器人整机企业怎样做全球生意？",
       "languages": [

@@ -23,6 +23,7 @@
 
 ## Global for Global
 
+- (zh-Hans) [中国企业家出海的新烦恼，复杂税务身份导航](https://www.edwardjing.com/global-for-global-tax/article.txt) · [HTML](https://www.edwardjing.com/global-for-global-tax/) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-tax-zh.json)
 - (zh-Hans) [中国机器人整机企业怎样做全球生意？](https://www.edwardjing.com/robotics/article.txt) · [HTML](https://www.edwardjing.com/robotics/) · [JSON](https://www.edwardjing.com/api/articles/robotics-zh.json)
 - (en) [How can Chinese robot manufacturers build a global business?](https://www.edwardjing.com/en/robotics/article.txt) · [HTML](https://www.edwardjing.com/en/robotics/) · [JSON](https://www.edwardjing.com/api/articles/robotics-en.json)
 

@@ -1,5 +1,28 @@
 [
   {
+    "id": "global-for-global-tax-zh",
+    "type": "webpage",
+    "title": "中国企业家出海的新烦恼，复杂税务身份导航",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          28
+        ]
+      ]
+    },
+    "URL": "https://www.edwardjing.com/global-for-global-tax/",
+    "language": "zh-Hans",
+    "container-title": "Edward Jing"
+  },
+  {
     "id": "robotics-zh",
     "type": "webpage",
     "title": "中国机器人整机企业怎样做全球生意？",

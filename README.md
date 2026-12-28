@@ -3,6 +3,10 @@
 **Business. Law. Capital.**  
 [About Edward](https://www.edwardjing.com/about/) · [Citations / 引用](https://www.edwardjing.com/citations/) · [Contact](https://www.edwardjing.com/contact/) · [All articles](https://www.edwardjing.com/#articles)
 
+## Global for Global · Cross-border tax · 2026-12-28
+
+[中国企业家出海的新烦恼，复杂税务身份导航](https://www.edwardjing.com/global-for-global-tax/) · [Markdown](https://www.edwardjing.com/global-for-global-tax/article.txt) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-tax-zh.json)
+
 ## Global for Global · Robotics · 2026-12-27
 
 [中国机器人整机企业怎样做全球生意？](https://www.edwardjing.com/robotics/) · [Markdown](https://www.edwardjing.com/robotics/article.txt) · [JSON](https://www.edwardjing.com/api/articles/robotics-zh.json)
