@@ -45,7 +45,7 @@ https://www.edwardjing.com/ma-2026/
 
 在同一份 [Mergermarket 报告](https://ionanalytics.com/insights/mergermarket/strategic-necessity-fuels-usd-5-61tn-ma-boom/)里，全球并购金额增长了9%，中国内地和香港合计却下降了27%。下面这张榜，我把范围放宽了一点。除了境内并购，也看看中国企业出海买了什么，海外买家又看中了中国的哪些公司。
 
-| 序 | 买方与标的 | 行业 | 金额（US$ billion） | 主要进展 |
+| 序 | 买方与标的 | 行业 | 金额（亿元人民币） | 主要进展 |
 | ---: | --- | --- | ---: | --- |
 | 1 | [沙特 Savvy Games 收购沐瞳科技](https://www.reuters.com/world/asia-pacific/bytedance-sell-gaming-unit-moonton-saudi-pif-owned-firm-2026-03-20/) | 游戏 | 超402 | [通过中国反垄断审查](https://www.bjnews.com.cn/detail/1794316655129634.html) |
 | 2 | [东方证券收购上海证券100%股权](https://static.cninfo.com.cn/finalpage/2026-07-28/1225443862.PDF) | 证券 | 251.20 | [11月完成股权过户](https://static.cninfo.com.cn/finalpage/2026-11-25/1225685464.PDF) |

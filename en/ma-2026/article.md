@@ -20,7 +20,7 @@ With the year nearly over, I put two lists side by side. Who was buying what, an
 
 ## Ten global deals that stood out
 
-| No. | Buyer and target | Sector | Value (亿元人民币) | Milestone |
+| No. | Buyer and target | Sector | Value (US$ billion) | Milestone |
 | ---: | --- | --- | ---: | --- |
 | 1 | [SpaceX buys xAI](https://www.reuters.com/business/musks-spacex-merge-with-xai-combined-valuation-125-trillion-bloomberg-news-2026-02-02/) | AI | 250 | [Closed in February](https://www.zawya.com/en/economy/ma/megadeals-to-drive-global-ma-surge-into-2027-bankers-say-3086668) |
 | 2 | [Marvell to buy Lumentum](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001193125-26-442714/d81187dex991.htm) | Optical communications | 115 | [All-share deal signed in November](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001193125-26-442714/d81187dex991.htm) |
