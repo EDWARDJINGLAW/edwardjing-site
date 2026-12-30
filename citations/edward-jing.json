@@ -1,5 +1,51 @@
 [
   {
+    "id": "ma-2026-zh",
+    "type": "webpage",
+    "title": "2026年全球并购创纪录，AI主导，中国能否在2027年迎来并购大年？",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "URL": "https://www.edwardjing.com/ma-2026/",
+    "language": "zh-Hans",
+    "container-title": "Edward Jing"
+  },
+  {
+    "id": "ma-2026-en",
+    "type": "webpage",
+    "title": "AI led the way as global megadeals hit a record in 2026. Will 2027 be China’s year for M&A?",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          30
+        ]
+      ]
+    },
+    "URL": "https://www.edwardjing.com/en/ma-2026/",
+    "language": "en",
+    "container-title": "Edward Jing"
+  },
+  {
     "id": "global-for-global-tax-zh",
     "type": "webpage",
     "title": "中国企业家出海的新烦恼，复杂税务身份导航",

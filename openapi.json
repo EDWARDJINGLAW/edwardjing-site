@@ -110,6 +110,8 @@
             "schema": {
               "type": "string",
               "enum": [
+                "ma-2026-zh",
+                "ma-2026-en",
                 "global-for-global-tax-zh",
                 "robotics-zh",
                 "robotics-en",

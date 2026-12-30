@@ -3,6 +3,12 @@
 **Business. Law. Capital.**  
 [About Edward](https://www.edwardjing.com/about/) · [Citations / 引用](https://www.edwardjing.com/citations/) · [Contact](https://www.edwardjing.com/contact/) · [All articles](https://www.edwardjing.com/#articles)
 
+## Year-end notes · Global M&A · 2026-12-30
+
+[2026年全球并购创纪录，AI主导，中国能否在2027年迎来并购大年？](https://www.edwardjing.com/ma-2026/) · [Markdown](https://www.edwardjing.com/ma-2026/article.txt) · [JSON](https://www.edwardjing.com/api/articles/ma-2026-zh.json)
+
+[AI led the way as global megadeals hit a record in 2026. Will 2027 be China’s year for M&A?](https://www.edwardjing.com/en/ma-2026/) · [Markdown](https://www.edwardjing.com/en/ma-2026/article.txt) · [JSON](https://www.edwardjing.com/api/articles/ma-2026-en.json)
+
 ## Global for Global · Cross-border tax · 2026-12-28
 
 [中国企业家出海的新烦恼，复杂税务身份导航](https://www.edwardjing.com/global-for-global-tax/) · [Markdown](https://www.edwardjing.com/global-for-global-tax/article.txt) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-tax-zh.json)

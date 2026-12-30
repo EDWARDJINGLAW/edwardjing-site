@@ -2,6 +2,11 @@
 
 > Business. Law. Capital. The article links below provide UTF-8 Markdown in plain text. Edward Jing is a partner in King & Wood’s Singapore and Beijing offices. Based in Singapore, he acts as global lead counsel to leading Chinese companies and international investors. Cite the original HTML URL and language of the edition used.
 
+## 岁末随手记 / Year-end notes
+
+- (zh-Hans) [2026年全球并购创纪录，AI主导，中国能否在2027年迎来并购大年？](https://www.edwardjing.com/ma-2026/article.txt) · [HTML](https://www.edwardjing.com/ma-2026/) · [JSON](https://www.edwardjing.com/api/articles/ma-2026-zh.json)
+- (en) [AI led the way as global megadeals hit a record in 2026. Will 2027 be China’s year for M&A?](https://www.edwardjing.com/en/ma-2026/article.txt) · [HTML](https://www.edwardjing.com/en/ma-2026/) · [JSON](https://www.edwardjing.com/api/articles/ma-2026-en.json)
+
 ## 资本市场 / Capital Markets
 
 - (zh-Hans) [准备去香港上市,证监会备案会问境外子公司哪些问题?](https://www.edwardjing.com/hong-kong-ipo-csrc-overseas-subsidiaries/article.txt) · [HTML](https://www.edwardjing.com/hong-kong-ipo-csrc-overseas-subsidiaries/) · [JSON](https://www.edwardjing.com/api/articles/hong-kong-ipo-csrc-overseas-subsidiaries-zh.json)

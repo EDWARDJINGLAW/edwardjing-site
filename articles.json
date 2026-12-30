@@ -6,6 +6,36 @@
   "contact": "https://www.edwardjing.com/contact/",
   "articles": [
     {
+      "id": "ma-2026-zh",
+      "title": "2026年全球并购创纪录，AI主导，中国能否在2027年迎来并购大年？",
+      "languages": [
+        "zh-Hans"
+      ],
+      "datePublished": "2026-12-30",
+      "url": "https://www.edwardjing.com/ma-2026/",
+      "summary": "全球四万多笔并购，光是其中的77笔，金额就占了三分之一。马斯克买 AI，安踏入股彪马，券商忙着买同行。两张榜单放在一起，明年谁会出手？",
+      "markdown": "https://www.edwardjing.com/ma-2026/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/ma-2026-zh.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/en/ma-2026/",
+      "series": "岁末随手记"
+    },
+    {
+      "id": "ma-2026-en",
+      "title": "AI led the way as global megadeals hit a record in 2026. Will 2027 be China’s year for M&A?",
+      "languages": [
+        "en"
+      ],
+      "datePublished": "2026-12-30",
+      "url": "https://www.edwardjing.com/en/ma-2026/",
+      "summary": "Just 77 deals accounted for a third of global M&A by value. A look at ten deals worldwide and ten involving China, from SpaceX and xAI to Anta and Puma. Who might be buying in 2027?",
+      "markdown": "https://www.edwardjing.com/en/ma-2026/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/ma-2026-en.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/ma-2026/",
+      "series": "Year-end notes"
+    },
+    {
       "id": "global-for-global-tax-zh",
       "title": "中国企业家出海的新烦恼，复杂税务身份导航",
       "languages": [
