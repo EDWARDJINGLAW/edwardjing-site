@@ -1,6 +1,6 @@
 # 2026年全球并购创纪录，AI主导，中国能否在2027年迎来并购大年？
 
-景岗 · Edward Jing · 岁末随手记 · 2026年12月30日 · 新加坡
+景岗 · Edward Jing · 岁末随手记 · 2026年12月30日
 
 https://www.edwardjing.com/ma-2026/
 
@@ -58,19 +58,15 @@ https://www.edwardjing.com/ma-2026/
 | 9 | [东阳光收购东数一号70%股权](https://finance.sina.com.cn/roll/2026-06-18/doc-inicuqhc5586110.shtml) | 数据中心 | 80.50 | [审核暂停，更新财务资料](https://static.cninfo.com.cn/finalpage/2026-12-01/1225698173.PDF) |
 | 10 | [中国铝业与力拓收购巴西铝业68.6%股份](https://static.cninfo.com.cn/finalpage/2026-01-30/1224957519.PDF) | 铝业 | 约62.86 | [通过巴西反垄断审查](https://economia.uol.com.br/noticias/estadao-conteudo/2026/03/11/cade-aprova-venda-de-controle-da-cba-para-chalco-e-rio-tinto.htm) |
 
-沐瞳科技据报道作价超过60亿美元。红隼煤矿最高对价24亿美元，含或有付款。彪马股份作价15.055亿欧元。这三笔按[12月29日人民币汇率中间价](https://www.chinamoney.com.cn/chinese/ccprnoticecontent/index.html?searchDate=2026-12-29)折算。巴西铝业一项列示两家买方合计的基础价款。
-
 十笔里，两笔是券商买同行。出海的几家，兖煤澳洲和中国铝业看中的是资源，安踏看中的是品牌。国内的算力热，在榜上也能看出些端倪。东阳光收购东数一号，瞄准的就是秦淮数据在中国的数据中心业务。
-
-安踏和紫金这两笔，放在一起看尤其有意思。安踏花了约15亿欧元，买下彪马29.06%的股份，成了第一大股东。安踏在[最初的公告](https://ir.anta.com/en/news_detail.php?id=159082)里还特意说，暂时没有全面收购的打算。
-
-紫金矿业通过子公司受让赤峰黄金的A股，又认购了增发的H股。算上原来持有的股份，紫金合计持股25.85%，就[取得了赤峰黄金的控制权](https://static.cninfo.com.cn/finalpage/2026-10-24/1225620996.PDF#page=5)。
 
 ## 2027年，全球并购的热度还能持续吗？
 
-[路透社](https://www.zawya.com/en/economy/ma/megadeals-to-drive-global-ma-surge-into-2027-bankers-say-3086668)年末采访的几位投行人士看好明年的大额并购。我也看好 AI 相关的交易。不过，借钱买公司，得算算利息。拿股票去换，得看自家的股价撑不撑得住。
+[路透社](https://www.zawya.com/en/economy/ma/megadeals-to-drive-global-ma-surge-into-2027-bankers-say-3086668)引述投行人士的判断，认为超大额交易的动力会延续到2027年，基本面包括充足的融资、较宽松的监管环境和跨境交易的增加（2026年跨境并购金额为1.7万亿美元，增长27%）。
 
-拿 Marvell 收购 Lumentum 来说。公告里那个醒目的数字是1,150亿美元。可要是你手里有一股 Lumentum，跟你最有关系的数字其实是**4.5**。按[双方的约定](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001193125-26-442714/d81187dex991.htm)，这一股将换来4.5股 Marvell。换股比例定了，交割时值多少钱，还得看那时候的股价。
+需要同时看到的约束有两点。一是[SpaceX 与特斯拉的合并谈判已经终止](https://theedgemalaysia.com/node/829943)，说明再大的交易也有变数。二是 [Mergermarket](https://ionanalytics.com/insights/mergermarket/strategic-necessity-fuels-usd-5-61tn-ma-boom/) 的数据显示亚太在全球并购中的占比降到17年来最低，亚太交易额同比下降17%。
+
+2027年的全球图景，大概率仍是少数超大额交易决定总额。
 
 ## 2027年，中国会迎来一个并购大年吗？
 
@@ -88,7 +84,7 @@ https://www.edwardjing.com/ma-2026/
 
 明年到底算不算并购大年，我更关心的是，**几亿元、十几亿元的买卖，能多做成多少笔？**
 
-### 不管买还是卖，年底不妨问自己三个问题
+### 不管是买方还是卖方，年底不妨问自己三个问题
 
 1. 我的行业里，谁最有可能出手收购？
 2. 过去想买、一直买不到的公司或资产，明年有没有机会买到？

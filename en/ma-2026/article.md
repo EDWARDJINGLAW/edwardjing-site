@@ -1,6 +1,6 @@
 # AI led the way as global megadeals hit a record in 2026. Will 2027 be China’s year for M&A?
 
-Edward Jing · Year-end notes · 30 December 2026 · Singapore
+Edward Jing · Year-end notes · 30 December 2026
 
 https://www.edwardjing.com/en/ma-2026/
 
@@ -58,19 +58,15 @@ In the same [Mergermarket report](https://ionanalytics.com/insights/mergermarket
 | 9 | [Guangdong HEC to buy 70% of Yichang Dongshu No. 1](https://finance.sina.com.cn/roll/2026-06-18/doc-inicuqhc5586110.shtml) | Data centres | 8.05 | [Review paused for updated financial statements](https://static.cninfo.com.cn/finalpage/2026-12-01/1225698173.PDF) |
 | 10 | [Chalco and Rio Tinto to buy 68.6% of Brazil’s CBA](https://static.cninfo.com.cn/finalpage/2026-01-30/1224957519.PDF) | Aluminium | ≈6.286 | [Cleared by Brazil’s competition authority](https://economia.uol.com.br/noticias/estadao-conteudo/2026/03/11/cade-aprova-venda-de-controle-da-cba-para-chalco-e-rio-tinto.htm) |
 
-The reported price for Moonton was more than US$6 billion. The Kestrel price includes contingent payments and can reach US$2.4 billion. Anta paid €1.5055 billion for its Puma stake. I used the [29 December reference rates](https://www.chinamoney.com.cn/chinese/ccprnoticecontent/index.html?searchDate=2026-12-29) for these three conversions. The CBA figure is the base price for both buyers combined.
-
 Two of the ten deals pair one securities firm with another. Overseas, Yancoal Australia and Chalco were looking for resources, and Anta had its eye on a brand. China’s appetite for computing power shows up here, too. The attraction for Guangdong HEC is Chindata’s data centre business in China.
-
-The Anta and Zijin deals make an interesting pair. Anta paid about €1.5 billion for 29.06% of Puma, becoming its largest shareholder. In its [original announcement](https://ir.anta.com/en/news_detail.php?id=159082), Anta made a point of saying it had no plans at the time to make a takeover offer.
-
-Zijin Mining bought existing A shares in Chifeng Gold and subscribed for new H shares through a subsidiary. Including the shares it already owned, Zijin [took control](https://static.cninfo.com.cn/finalpage/2026-10-24/1225620996.PDF#page=5) with a smaller stake, 25.85%.
 
 ## Will the market stay this busy in 2027?
 
-Several bankers [Reuters interviewed](https://www.zawya.com/en/economy/ma/megadeals-to-drive-global-ma-surge-into-2027-bankers-say-3086668) at year end expect another busy year for big deals. I think there’s more to come in AI, too. If you’re borrowing to buy a company, you have to do the sums on the interest bill. If you’re paying in shares, how well will your own share price hold up?
+Investment bankers interviewed by [Reuters](https://www.zawya.com/en/economy/ma/megadeals-to-drive-global-ma-surge-into-2027-bankers-say-3086668) expect the momentum behind megadeals to carry into 2027. They point to ample financing, a relatively favourable regulatory climate and a rise in cross-border deals. The value of cross-border M&A rose 27% in 2026 to US$1.7 trillion.
 
-Take Marvell’s bid for Lumentum. The headline figure was US$115 billion. If you own a share of Lumentum, the number that matters most to you is **4.5**. Under [the agreement](https://investor.marvell.com/sec-filings/all-sec-filings/content/0001193125-26-442714/d81187dex991.htm), that’s how many Marvell shares you’ll get for it. The exchange ratio is fixed. What those shares will be worth at closing is anyone’s guess.
+Two things give me pause. [SpaceX and Tesla called off their merger talks](https://theedgemalaysia.com/node/829943), a reminder that even the biggest deals can fall through. And according to [Mergermarket](https://ionanalytics.com/insights/mergermarket/strategic-necessity-fuels-usd-5-61tn-ma-boom/), deal value in Asia Pacific fell 17% year on year, taking the region’s share of global M&A to a 17-year low.
+
+In 2027, a handful of megadeals will probably once again determine where the global total ends up.
 
 ## Could 2027 be a big year for M&A in China?
 
@@ -96,7 +92,7 @@ To judge how big a year it really is, I’ll be watching the deals worth a few h
 
 Happy New Year! Here’s to a few good deals in 2027 and a very healthy profit to show for them.
 
-Edward Jing · Singapore · 30 December 2026
+Edward Jing · 30 December 2026
 
 ## Sources
 
