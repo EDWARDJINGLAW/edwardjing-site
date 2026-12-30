@@ -84,11 +84,17 @@ Funds are looking for exits, companies want to expand abroad and banks are keen 
 
 To judge how big a year it really is, I’ll be watching the deals worth a few hundred million yuan, or perhaps a billion or two. **How many more of those will actually get done?**
 
-### Three questions for buyers and sellers over the holidays
+### Two questions to ask yourself at year end
 
-1. Who in my industry is most likely to make a bid?
-2. Is there a business or an asset I’ve always wanted to buy that might finally come up for sale?
-3. If someone came along and offered to buy my company, would I sell? At what price? Would I take cash or shares?
+**First, where can our industry make money from AI?**
+
+Take that thought a step further. Who in our industry is most likely to make an acquisition, and who is most likely to be acquired?
+
+**Second, if we bring two companies together and add AI, can we make one plus one add up to more than two?**
+
+Could the two companies win business together that neither could win on its own?
+
+Whether you’re a buyer or a seller, keep your eyes wide open in 2027 for the right opportunity.
 
 Happy New Year! Here’s to a few good deals in 2027 and a very healthy profit to show for them.
 
