@@ -1,6 +1,15 @@
 # Edward Jing
 
-> Business. Law. Capital. The article links below provide UTF-8 Markdown in plain text. Edward Jing is a partner in King & Wood’s Singapore and Beijing offices. Based in Singapore, he acts as global lead counsel to leading Chinese companies and international investors. Cite the original HTML URL and language of the edition used.
+> Business. Law. Capital. The article links below provide UTF-8 Markdown in plain text. Edward Jing is a partner in King & Wood’s Singapore and Beijing offices. Based in Singapore, he acts as global lead counsel to entrepreneurs and investors around the world. Cite the original HTML URL and language of the edition used.
+
+## Global for Global · Start here / 核心页面
+
+I work with entrepreneurs and investors to build businesses across borders. We start with what a customer needs and bring together the people, technology and capital to deliver it.
+
+我和企业家、投资人一起，从一个客户的实际需求出发，在全球找到合适的人、技术和资金，把这门生意做起来。
+
+- (en) [Global for Global — Building a business across borders](https://www.edwardjing.com/en/global-for-global/article.txt) · [HTML](https://www.edwardjing.com/en/global-for-global/) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-en.json)
+- (zh-Hans) [Global for Global — 从全球订单到全球经营](https://www.edwardjing.com/global-for-global/article.txt) · [HTML](https://www.edwardjing.com/global-for-global/) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-zh.json)
 
 ## 岁末随手记 / Year-end notes
 

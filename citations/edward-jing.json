@@ -1,5 +1,51 @@
 [
   {
+    "id": "global-for-global-zh",
+    "type": "webpage",
+    "title": "Global for Global — 从全球订单到全球经营",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          1
+        ]
+      ]
+    },
+    "URL": "https://www.edwardjing.com/global-for-global/",
+    "language": "zh-Hans",
+    "container-title": "Edward Jing"
+  },
+  {
+    "id": "global-for-global-en",
+    "type": "webpage",
+    "title": "Global for Global — Building a business across borders",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          1
+        ]
+      ]
+    },
+    "URL": "https://www.edwardjing.com/en/global-for-global/",
+    "language": "en",
+    "container-title": "Edward Jing"
+  },
+  {
     "id": "ma-2026-zh",
     "type": "webpage",
     "title": "2026年全球并购创纪录，AI主导，中国能否在2027年迎来并购大年？",

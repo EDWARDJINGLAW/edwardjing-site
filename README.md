@@ -3,6 +3,14 @@
 **Business. Law. Capital.**  
 [About Edward](https://www.edwardjing.com/about/) · [Citations / 引用](https://www.edwardjing.com/citations/) · [Contact](https://www.edwardjing.com/contact/) · [All articles](https://www.edwardjing.com/#articles)
 
+## Global for Global
+
+I work with entrepreneurs and investors to build businesses across borders. We start with what a customer needs and bring together the people, technology and capital to deliver it.
+
+我和企业家、投资人一起，从一个客户的实际需求出发，在全球找到合适的人、技术和资金，把这门生意做起来。
+
+[Read in English](https://www.edwardjing.com/en/global-for-global/) · [中文阅读](https://www.edwardjing.com/global-for-global/)
+
 ## Year-end notes · Global M&A · 2026-12-30
 
 [2026年全球并购创纪录，AI主导，中国能否在2027年迎来并购大年？](https://www.edwardjing.com/ma-2026/) · [Markdown](https://www.edwardjing.com/ma-2026/article.txt) · [JSON](https://www.edwardjing.com/api/articles/ma-2026-zh.json)

@@ -6,6 +6,36 @@
   "contact": "https://www.edwardjing.com/contact/",
   "articles": [
     {
+      "id": "global-for-global-zh",
+      "title": "Global for Global — 从全球订单到全球经营",
+      "languages": [
+        "zh-Hans"
+      ],
+      "datePublished": "2027-01-01",
+      "url": "https://www.edwardjing.com/global-for-global/",
+      "summary": "产业链在中国，订单来自世界各地。当各国的贸易、技术和投资规则日趋分化，企业如何把一笔笔订单做成一门长久的全球生意？",
+      "markdown": "https://www.edwardjing.com/global-for-global/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/global-for-global-zh.json",
+      "featured": true,
+      "translation": "https://www.edwardjing.com/en/global-for-global/",
+      "series": "Global for Global"
+    },
+    {
+      "id": "global-for-global-en",
+      "title": "Global for Global — Building a business across borders",
+      "languages": [
+        "en"
+      ],
+      "datePublished": "2027-01-01",
+      "url": "https://www.edwardjing.com/en/global-for-global/",
+      "summary": "Your supply chain is in China. Your orders come from around the world. How do you build a global business as the rules on trade, technology and investment diverge?",
+      "markdown": "https://www.edwardjing.com/en/global-for-global/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/global-for-global-en.json",
+      "featured": true,
+      "translation": "https://www.edwardjing.com/global-for-global/",
+      "series": "Global for Global"
+    },
+    {
       "id": "ma-2026-zh",
       "title": "2026年全球并购创纪录，AI主导，中国能否在2027年迎来并购大年？",
       "languages": [
