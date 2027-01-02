@@ -110,6 +110,8 @@
             "schema": {
               "type": "string",
               "enum": [
+                "us-china-laws-2027-zh",
+                "us-china-laws-2027-en",
                 "global-for-global-zh",
                 "global-for-global-en",
                 "ma-2026-zh",

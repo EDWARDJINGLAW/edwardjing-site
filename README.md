@@ -11,6 +11,12 @@ I work with entrepreneurs and investors to build businesses across borders. We s
 
 [Read in English](https://www.edwardjing.com/en/global-for-global/) · [中文阅读](https://www.edwardjing.com/global-for-global/)
 
+## Legislative review · US–China · 2027-01-02
+
+[岁末年初，美国三项涉华立法概要](https://www.edwardjing.com/us-china-laws-2027/) · [Markdown](https://www.edwardjing.com/us-china-laws-2027/article.txt) · [JSON](https://www.edwardjing.com/api/articles/us-china-laws-2027-zh.json)
+
+[Three new US laws affecting China as 2027 begins](https://www.edwardjing.com/en/us-china-laws-2027/) · [Markdown](https://www.edwardjing.com/en/us-china-laws-2027/article.txt) · [JSON](https://www.edwardjing.com/api/articles/us-china-laws-2027-en.json)
+
 ## Year-end notes · Global M&A · 2026-12-30
 
 [2026年全球并购创纪录，AI主导，中国能否在2027年迎来并购大年？](https://www.edwardjing.com/ma-2026/) · [Markdown](https://www.edwardjing.com/ma-2026/article.txt) · [JSON](https://www.edwardjing.com/api/articles/ma-2026-zh.json)

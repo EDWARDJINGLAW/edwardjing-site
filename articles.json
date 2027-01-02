@@ -6,6 +6,36 @@
   "contact": "https://www.edwardjing.com/contact/",
   "articles": [
     {
+      "id": "us-china-laws-2027-zh",
+      "title": "岁末年初，美国三项涉华立法概要",
+      "languages": [
+        "zh-Hans"
+      ],
+      "datePublished": "2027-01-02",
+      "url": "https://www.edwardjing.com/us-china-laws-2027/",
+      "summary": "美国对涉华网联汽车的限制何时实施？远程使用芯片何时需要许可？中美双边航天合作有哪些例外？",
+      "markdown": "https://www.edwardjing.com/us-china-laws-2027/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/us-china-laws-2027-zh.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/en/us-china-laws-2027/",
+      "series": "立法概要"
+    },
+    {
+      "id": "us-china-laws-2027-en",
+      "title": "Three new US laws affecting China as 2027 begins",
+      "languages": [
+        "en"
+      ],
+      "datePublished": "2027-01-02",
+      "url": "https://www.edwardjing.com/en/us-china-laws-2027/",
+      "summary": "Three new US laws affect market access for connected vehicles, licensing for remote access to chips and the use of federal funds for space cooperation with China.",
+      "markdown": "https://www.edwardjing.com/en/us-china-laws-2027/article.txt",
+      "json": "https://www.edwardjing.com/api/articles/us-china-laws-2027-en.json",
+      "featured": false,
+      "translation": "https://www.edwardjing.com/us-china-laws-2027/",
+      "series": "Legislative review"
+    },
+    {
       "id": "global-for-global-zh",
       "title": "Global for Global — 从全球订单到全球经营",
       "languages": [

@@ -1,5 +1,50 @@
 [
   {
+    "id": "us-china-laws-2027-zh",
+    "type": "webpage",
+    "title": "岁末年初，美国三项涉华立法概要",
+    "author": [
+      {
+        "literal": "景律师"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          2
+        ]
+      ]
+    },
+    "URL": "https://www.edwardjing.com/us-china-laws-2027/",
+    "language": "zh-Hans",
+    "container-title": "Edward Jing"
+  },
+  {
+    "id": "us-china-laws-2027-en",
+    "type": "webpage",
+    "title": "Three new US laws affecting China as 2027 begins",
+    "author": [
+      {
+        "family": "Jing",
+        "given": "Edward"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2027,
+          1,
+          2
+        ]
+      ]
+    },
+    "URL": "https://www.edwardjing.com/en/us-china-laws-2027/",
+    "language": "en",
+    "container-title": "Edward Jing"
+  },
+  {
     "id": "global-for-global-zh",
     "type": "webpage",
     "title": "Global for Global — 从全球订单到全球经营",
