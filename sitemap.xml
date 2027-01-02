@@ -130,7 +130,7 @@
   </url>
   <url>
     <loc>https://www.edwardjing.com/about/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
   </url>
   <url>
     <loc>https://www.edwardjing.com/contact/</loc>
@@ -152,5 +152,9 @@
   <url>
     <loc>https://www.edwardjing.com/citations/</loc>
     <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://www.edwardjing.com/about/practice/</loc>
+    <lastmod>2027-01-02</lastmod>
   </url>
 </urlset>

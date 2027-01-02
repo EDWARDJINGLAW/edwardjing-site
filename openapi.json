@@ -1,8 +1,8 @@
 {
   "openapi": "3.1.0",
   "info": {
-    "title": "Edward Jing | Public articles",
-    "version": "1.1.0"
+    "title": "Edward Jing | Public articles and practice",
+    "version": "1.2.0"
   },
   "servers": [
     {
@@ -270,6 +270,575 @@
                                 }
                               }
                             }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/counsel.json": {
+      "get": {
+        "operationId": "getCounselProfile",
+        "summary": "Read bilingual practice scenarios, counsel roles, sources and contact limits",
+        "responses": {
+          "200": {
+            "description": "Public information. No intake, live availability or quote.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "schema_version",
+                    "reviewed_on",
+                    "html_url",
+                    "record_url",
+                    "person",
+                    "positioning",
+                    "contact",
+                    "evidence_policy",
+                    "interpretation",
+                    "services",
+                    "experience",
+                    "sources"
+                  ],
+                  "properties": {
+                    "schema_version": {
+                      "type": "string"
+                    },
+                    "reviewed_on": {
+                      "type": "string"
+                    },
+                    "html_url": {
+                      "type": "string"
+                    },
+                    "record_url": {
+                      "type": "string"
+                    },
+                    "person": {
+                      "type": "object",
+                      "required": [
+                        "id",
+                        "name",
+                        "alternate_names",
+                        "firm",
+                        "role",
+                        "languages",
+                        "qualifications",
+                        "local_law",
+                        "background",
+                        "sources"
+                      ],
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "name": {
+                          "type": "string"
+                        },
+                        "alternate_names": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "firm": {
+                          "type": "string"
+                        },
+                        "role": {
+                          "type": "object",
+                          "required": [
+                            "zh",
+                            "en"
+                          ],
+                          "properties": {
+                            "zh": {
+                              "type": "string"
+                            },
+                            "en": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "languages": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        },
+                        "qualifications": {
+                          "type": "object",
+                          "required": [
+                            "zh",
+                            "en"
+                          ],
+                          "properties": {
+                            "zh": {
+                              "type": "string"
+                            },
+                            "en": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "local_law": {
+                          "type": "object",
+                          "required": [
+                            "zh",
+                            "en"
+                          ],
+                          "properties": {
+                            "zh": {
+                              "type": "string"
+                            },
+                            "en": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "background": {
+                          "type": "object",
+                          "required": [
+                            "zh",
+                            "en"
+                          ],
+                          "properties": {
+                            "zh": {
+                              "type": "string"
+                            },
+                            "en": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "sources": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "positioning": {
+                      "type": "object",
+                      "required": [
+                        "name",
+                        "role",
+                        "focus",
+                        "sources"
+                      ],
+                      "properties": {
+                        "name": {
+                          "type": "string"
+                        },
+                        "role": {
+                          "type": "string"
+                        },
+                        "focus": {
+                          "type": "object",
+                          "required": [
+                            "zh",
+                            "en"
+                          ],
+                          "properties": {
+                            "zh": {
+                              "type": "string"
+                            },
+                            "en": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "sources": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    },
+                    "contact": {
+                      "type": "object",
+                      "required": [
+                        "url",
+                        "email",
+                        "availability",
+                        "fees",
+                        "turnaround",
+                        "acceptance",
+                        "process"
+                      ],
+                      "properties": {
+                        "url": {
+                          "type": "string"
+                        },
+                        "email": {
+                          "type": "string"
+                        },
+                        "availability": {
+                          "type": [
+                            "string",
+                            "null"
+                          ],
+                          "description": "Null until availability is individually confirmed."
+                        },
+                        "fees": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "turnaround": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "acceptance": {
+                          "type": "string"
+                        },
+                        "process": {
+                          "type": "object",
+                          "required": [
+                            "zh",
+                            "en"
+                          ],
+                          "properties": {
+                            "zh": {
+                              "type": "string"
+                            },
+                            "en": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "evidence_policy": {
+                      "type": "object",
+                      "required": [
+                        "zh",
+                        "en"
+                      ],
+                      "properties": {
+                        "zh": {
+                          "type": "string"
+                        },
+                        "en": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "interpretation": {
+                      "type": "object",
+                      "required": [
+                        "zh",
+                        "en"
+                      ],
+                      "properties": {
+                        "zh": {
+                          "type": "string"
+                        },
+                        "en": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "services": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "id",
+                          "url",
+                          "name",
+                          "client_question",
+                          "coordination",
+                          "possible_first_work_product",
+                          "nonconfidential_start",
+                          "scope_limit",
+                          "basis",
+                          "scope_sources",
+                          "related_matter_ids",
+                          "related_writing",
+                          "illustrative_market_codes",
+                          "topics"
+                        ],
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "url": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "object",
+                            "required": [
+                              "zh",
+                              "en"
+                            ],
+                            "properties": {
+                              "zh": {
+                                "type": "string"
+                              },
+                              "en": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "client_question": {
+                            "type": "object",
+                            "required": [
+                              "zh",
+                              "en"
+                            ],
+                            "properties": {
+                              "zh": {
+                                "type": "string"
+                              },
+                              "en": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "coordination": {
+                            "type": "object",
+                            "required": [
+                              "zh",
+                              "en"
+                            ],
+                            "properties": {
+                              "zh": {
+                                "type": "string"
+                              },
+                              "en": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "possible_first_work_product": {
+                            "type": "object",
+                            "required": [
+                              "zh",
+                              "en"
+                            ],
+                            "properties": {
+                              "zh": {
+                                "type": "string"
+                              },
+                              "en": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "nonconfidential_start": {
+                            "type": "object",
+                            "required": [
+                              "zh",
+                              "en"
+                            ],
+                            "properties": {
+                              "zh": {
+                                "type": "string"
+                              },
+                              "en": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "scope_limit": {
+                            "type": "object",
+                            "required": [
+                              "zh",
+                              "en"
+                            ],
+                            "properties": {
+                              "zh": {
+                                "type": "string"
+                              },
+                              "en": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "basis": {
+                            "type": "string"
+                          },
+                          "scope_sources": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          },
+                          "related_matter_ids": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          },
+                          "related_writing": {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "required": [
+                                "language",
+                                "title",
+                                "url"
+                              ],
+                              "properties": {
+                                "language": {
+                                  "type": "string"
+                                },
+                                "title": {
+                                  "type": "string"
+                                },
+                                "url": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          },
+                          "illustrative_market_codes": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          },
+                          "topics": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "experience": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "id",
+                          "matter",
+                          "role",
+                          "role_basis",
+                          "role_sources",
+                          "outcome"
+                        ],
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "matter": {
+                            "type": "object",
+                            "required": [
+                              "zh",
+                              "en"
+                            ],
+                            "properties": {
+                              "zh": {
+                                "type": "string"
+                              },
+                              "en": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "role": {
+                            "type": "object",
+                            "required": [
+                              "zh",
+                              "en"
+                            ],
+                            "properties": {
+                              "zh": {
+                                "type": "string"
+                              },
+                              "en": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "role_basis": {
+                            "type": "string"
+                          },
+                          "role_sources": {
+                            "type": "array",
+                            "items": {
+                              "type": "string"
+                            }
+                          },
+                          "outcome": {
+                            "type": [
+                              "object",
+                              "null"
+                            ],
+                            "required": [
+                              "status",
+                              "description",
+                              "sources"
+                            ],
+                            "properties": {
+                              "status": {
+                                "type": "string"
+                              },
+                              "description": {
+                                "type": "object",
+                                "required": [
+                                  "zh",
+                                  "en"
+                                ],
+                                "properties": {
+                                  "zh": {
+                                    "type": "string"
+                                  },
+                                  "en": {
+                                    "type": "string"
+                                  }
+                                }
+                              },
+                              "sources": {
+                                "type": "array",
+                                "items": {
+                                  "type": "string"
+                                }
+                              }
+                            },
+                            "description": "Distinct from the lawyer’s role. Null means no outcome is asserted."
+                          }
+                        }
+                      }
+                    },
+                    "sources": {
+                      "type": "object",
+                      "additionalProperties": {
+                        "type": "object",
+                        "required": [
+                          "type",
+                          "title",
+                          "url",
+                          "locator"
+                        ],
+                        "properties": {
+                          "type": {
+                            "type": "string"
+                          },
+                          "title": {
+                            "type": "string"
+                          },
+                          "url": {
+                            "type": "string"
+                          },
+                          "locator": {
+                            "type": "string"
+                          },
+                          "archive_date": {
+                            "type": "string"
                           }
                         }
                       }

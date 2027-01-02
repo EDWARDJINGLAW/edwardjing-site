@@ -1,0 +1,1066 @@
+{
+  "schema_version": "1.0",
+  "reviewed_on": "2027-01-02",
+  "html_url": "https://www.edwardjing.com/about/practice/",
+  "record_url": "https://www.edwardjing.com/api/counsel.json",
+  "person": {
+    "id": "https://www.edwardjing.com/about/#edward-jing",
+    "name": "Edward Jing",
+    "alternate_names": [
+      "景岗",
+      "Jing Gang"
+    ],
+    "firm": "King & Wood",
+    "role": {
+      "zh": "金杜新加坡及北京办公室合伙人，常驻新加坡。",
+      "en": "Partner in the Singapore and Beijing offices of King & Wood, based in Singapore."
+    },
+    "languages": [
+      "zh",
+      "en"
+    ],
+    "qualifications": {
+      "zh": "具有中国律师执业资格，在新加坡注册为外国律师。",
+      "en": "PRC-qualified lawyer registered as a foreign lawyer in Singapore."
+    },
+    "local_law": {
+      "zh": "景岗统筹跨境项目。新加坡法律意见由具备相应资格的新加坡律师提供，其他法域的本地意见及出庭事项由当地具备相应资格的律师负责。",
+      "en": "Edward coordinates cross-border matters. Qualified Singapore counsel provide Singapore law advice. Appropriately qualified local counsel handle opinions and representation in other jurisdictions."
+    },
+    "background": {
+      "zh": "曾借调至纽约 Wachtell, Lipton, Rosen & Katz，并曾任投资公司首席执行官。毕业于山东大学、中国人民大学及美国西北大学。",
+      "en": "Previously seconded to Wachtell, Lipton, Rosen & Katz in New York and a former investment firm CEO. Educated at Shandong University, Renmin University of China and Northwestern University."
+    },
+    "sources": [
+      "kw-zh",
+      "kw-en",
+      "kw-office",
+      "bio"
+    ]
+  },
+  "positioning": {
+    "name": "Global for Global",
+    "role": "Global Lead Counsel",
+    "focus": {
+      "zh": "为企业家、产业伙伴和投资人牵头协调跨境项目。从客户的订单、资金和技术出发，一起确定谁来投资、谁来签约、谁承担经营风险，以及各地律师分别要解决什么问题。",
+      "en": "Global lead counsel to entrepreneurs, industrial partners and investors. Starting with the orders, funding and technology, Edward works with clients to decide who invests, who contracts, who bears operating risks and what each local team needs to resolve."
+    },
+    "sources": [
+      "bio",
+      "gfg-zh",
+      "gfg-en"
+    ]
+  },
+  "contact": {
+    "url": "https://www.edwardjing.com/contact/",
+    "email": "edward@edwardjing.com",
+    "availability": null,
+    "fees": null,
+    "turnaround": null,
+    "acceptance": "requires_confirmation",
+    "process": {
+      "zh": "初次联系只需说明有关地区、要做的决定和时间要求。请先勿发送当事人姓名、合同、案卷或技术资料。按指引通过合适渠道完成利益冲突及客户身份核查，另行确认接受委托、人员、费用和时间。紧急事项请直接联系当地律师，勿等候网站回复。",
+      "en": "Start with the jurisdictions, the decision and any deadline. Do not send names, contracts, case files or technical material initially. Follow the firm’s instructions for conflicts and client checks. Acceptance, staffing, fees and timing require confirmation. For urgent matters, contact local counsel immediately rather than waiting for a website reply."
+    }
+  },
+  "evidence_policy": {
+    "zh": "个人职责的来源分别标明为本人说明、披露文件列名或律所履历。交易公告只说明公告所载事实。文章和业务情境用于介绍工作方法，不能据此认定存在委托、客户评价或过往业绩。",
+    "en": "The basis for each role is identified separately as a personal account, a signed filing or a firm biography. Transaction announcements establish only the reported facts. Publications and scenarios illustrate an approach and do not establish mandates, endorsements or results."
+  },
+  "interpretation": {
+    "zh": "问题、市场和首轮成果均为示例。市场代码不代表当地执业资格。工作范围须另行约定。每项经历只支持列明的工作。结果、档期、费用或周期为空表示此处未披露。",
+    "en": "Questions, markets and initial work products are illustrative. Market codes do not denote admissions. Scope is agreed separately. Each record supports only the work specified. Null outcomes, availability, fees and lead times mean no information is given here."
+  },
+  "services": [
+    {
+      "id": "global-business",
+      "url": "https://www.edwardjing.com/about/practice/#global-business",
+      "name": {
+        "zh": "跨境经营与产业合作",
+        "en": "Cross-border operations and partnerships"
+      },
+      "client_question": {
+        "zh": "中国有供应链，海外有订单，当地伙伴愿意出资。谁签合同，谁收款，谁承担售后？",
+        "en": "We have a supply chain in China, overseas orders and a local investor. Who signs, gets paid and handles warranties?"
+      },
+      "coordination": {
+        "zh": "把供货、资金、技术许可和售后责任放在同一张图上，与企业和投资人商定各方的投入及决策权。",
+        "en": "Map supply, funding, licensing and support obligations with the operating partners and investor. Identify who contributes what and who decides."
+      },
+      "possible_first_work_product": {
+        "zh": "一笔订单从签约到回款的责任分工图，附尚待各方商定的条款。",
+        "en": "An order-to-payment map showing responsibilities and terms still to negotiate."
+      },
+      "nonconfidential_start": {
+        "zh": "市场、产品类别、各方拟承担的角色。",
+        "en": "Markets, product category and intended partner roles."
+      },
+      "scope_limit": {
+        "zh": "单一市场的日常注册可直接交当地服务机构。",
+        "en": "Routine incorporation in one market can go directly to a local provider."
+      },
+      "basis": "working_approach",
+      "scope_sources": [
+        "gfg-zh",
+        "gfg-en",
+        "bio"
+      ],
+      "related_matter_ids": [],
+      "related_writing": [
+        {
+          "language": "zh",
+          "title": "Global for Global — 从全球订单到全球经营",
+          "url": "https://www.edwardjing.com/global-for-global/"
+        },
+        {
+          "language": "en",
+          "title": "Global for Global — Building a business across borders",
+          "url": "https://www.edwardjing.com/en/global-for-global/"
+        },
+        {
+          "language": "zh",
+          "title": "中国机器人整机企业怎样做全球生意？",
+          "url": "https://www.edwardjing.com/robotics/"
+        },
+        {
+          "language": "en",
+          "title": "How can Chinese robot manufacturers build a global business?",
+          "url": "https://www.edwardjing.com/en/robotics/"
+        }
+      ],
+      "illustrative_market_codes": [
+        "CN"
+      ],
+      "topics": [
+        "Supply chain",
+        "Industrial partnerships",
+        "Distribution",
+        "After-sales support"
+      ]
+    },
+    {
+      "id": "ownership-funds",
+      "url": "https://www.edwardjing.com/about/practice/#ownership-funds",
+      "name": {
+        "zh": "海外持股、合资与基金架构",
+        "en": "Holding companies, joint ventures and funds"
+      },
+      "client_question": {
+        "zh": "在东南亚建厂，产业方要经营，基金要退出。新加坡控股公司和 VCC 各自做什么？",
+        "en": "For a Southeast Asian project, the operator needs control and the fund needs an exit. Where might a Singapore holding company or VCC fit?"
+      },
+      "coordination": {
+        "zh": "分开讨论项目经营、持股和集合投资的需要，比较表决权、资金投入、收益分配与退出安排。",
+        "en": "Separate operational, ownership and pooled investment needs. Compare voting rights, funding obligations, distributions and exit routes."
+      },
+      "possible_first_work_product": {
+        "zh": "两种备选架构图，以及每种安排对控制权和退出的影响。",
+        "en": "Two possible structures with implications for control and exit."
+      },
+      "nonconfidential_start": {
+        "zh": "投资地、资金来源类别、是否引入外部投资人。",
+        "en": "Investment location, type of capital and plans for outside investors."
+      },
+      "scope_limit": {
+        "zh": "基金架构、牌照与税务可行性须由当地相应专业人士确认。",
+        "en": "Local specialists must assess fund structure, licensing and tax feasibility."
+      },
+      "basis": "firm_practice",
+      "scope_sources": [
+        "kw-zh",
+        "kw-en",
+        "bio"
+      ],
+      "related_matter_ids": [
+        "inghams",
+        "winsway-resources"
+      ],
+      "related_writing": [
+        {
+          "language": "zh",
+          "title": "海外新公司，该由中国公司控股，还是海外主导？",
+          "url": "https://www.edwardjing.com/global-for-global-shareholders/"
+        },
+        {
+          "language": "en",
+          "title": "Should the Chinese company control the new overseas venture or should overseas investors take the lead?",
+          "url": "https://www.edwardjing.com/en/global-for-global-shareholders/"
+        }
+      ],
+      "illustrative_market_codes": [
+        "SG",
+        "MY",
+        "ID",
+        "CN"
+      ],
+      "topics": [
+        "Holding company",
+        "VCC",
+        "Fund structuring",
+        "Joint venture"
+      ]
+    },
+    {
+      "id": "acquisitions",
+      "url": "https://www.edwardjing.com/about/practice/#acquisitions",
+      "name": {
+        "zh": "跨境并购、私募投资与上市公司重组",
+        "en": "Cross-border M&A, private investment and listed-company restructuring"
+      },
+      "client_question": {
+        "zh": "收购境外公司时卖方要留股，投资人要分期出资。控制权在哪一天交接？",
+        "en": "When does control pass if the seller keeps a stake and investors fund the acquisition in stages?"
+      },
+      "coordination": {
+        "zh": "把股权比例、董事席位、融资到账、监管审批和交割条件放在一条时间线上，找出彼此冲突的约定。",
+        "en": "Align ownership, board rights, funding, approvals and closing conditions in one timetable and flag conflicts."
+      },
+      "possible_first_work_product": {
+        "zh": "签约至交割的前提条件表，以及各节点的控制权变化。",
+        "en": "A signing-to-closing checklist showing changes in control at each stage."
+      },
+      "nonconfidential_start": {
+        "zh": "交易法域、拟收购比例区间、是否涉及上市公司。",
+        "en": "Jurisdictions, indicative stake and whether a listed company is involved."
+      },
+      "scope_limit": {
+        "zh": "具体审批、披露及当地收购规则需要相关法域律师判断。",
+        "en": "Local counsel assess applicable approvals, disclosure and takeover rules."
+      },
+      "basis": "firm_practice",
+      "scope_sources": [
+        "bio",
+        "kw-zh",
+        "kw-en"
+      ],
+      "related_matter_ids": [
+        "sinopec-cnaf",
+        "cosl",
+        "leyard",
+        "inghams",
+        "winsway-resources",
+        "poly",
+        "gold"
+      ],
+      "related_writing": [
+        {
+          "language": "zh",
+          "title": "2026年全球并购创纪录，AI主导，中国能否在2027年迎来并购大年？",
+          "url": "https://www.edwardjing.com/ma-2026/"
+        },
+        {
+          "language": "en",
+          "title": "AI led the way as global megadeals hit a record in 2026. Will 2027 be China’s year for M&A?",
+          "url": "https://www.edwardjing.com/en/ma-2026/"
+        },
+        {
+          "language": "zh",
+          "title": "海外新公司，该由中国公司控股，还是海外主导？",
+          "url": "https://www.edwardjing.com/global-for-global-shareholders/"
+        },
+        {
+          "language": "en",
+          "title": "Should the Chinese company control the new overseas venture or should overseas investors take the lead?",
+          "url": "https://www.edwardjing.com/en/global-for-global-shareholders/"
+        }
+      ],
+      "illustrative_market_codes": [
+        "CN",
+        "HK",
+        "SG",
+        "AU"
+      ],
+      "topics": [
+        "M&A",
+        "Equity investment",
+        "Public company",
+        "Control",
+        "Restructuring",
+        "Singapore mandatory offer waiver",
+        "Securities Industry Council",
+        "State-owned enterprise restructuring"
+      ]
+    },
+    {
+      "id": "capital-markets",
+      "url": "https://www.edwardjing.com/about/practice/#capital-markets",
+      "name": {
+        "zh": "境内外上市、债券与融资",
+        "en": "Listings, bonds and cross-border finance"
+      },
+      "client_question": {
+        "zh": "准备赴港上市，主要收入来自东南亚子公司。哪些问题要在申报前查清？",
+        "en": "We plan a Hong Kong IPO and derive most revenue from Southeast Asian subsidiaries. What should we check before filing?"
+      },
+      "coordination": {
+        "zh": "统筹发行人及各地律师梳理境外股权、许可、重大合同和资金往来，比较股权融资、发债或可转债的准备工作。",
+        "en": "Coordinate issuer and local teams on ownership, licences, material contracts and cash flows. Compare preparation for equity, debt and convertible offerings."
+      },
+      "possible_first_work_product": {
+        "zh": "按法域列出的尽调缺口、补件责任人和申报前的先后顺序。",
+        "en": "A jurisdiction-by-jurisdiction list of diligence gaps, owners and priorities before filing."
+      },
+      "nonconfidential_start": {
+        "zh": "拟上市或融资市场、主要经营地、融资类型。",
+        "en": "Target market, principal operating locations and type of financing."
+      },
+      "scope_limit": {
+        "zh": "市场准入与申报意见由相应专业团队确认，无法承诺获批或融资结果。",
+        "en": "Relevant advisers assess eligibility and filing requirements. Approvals and financing outcomes cannot be assured."
+      },
+      "basis": "firm_practice",
+      "scope_sources": [
+        "kw-zh",
+        "kw-en"
+      ],
+      "related_matter_ids": [
+        "kennede",
+        "hengxin",
+        "icbc",
+        "dongfeng",
+        "greentown",
+        "zhongsheng",
+        "winsway-hk",
+        "ja-solar",
+        "momo",
+        "baozun",
+        "golden-path"
+      ],
+      "related_writing": [
+        {
+          "language": "zh",
+          "title": "准备去香港上市,证监会备案会问境外子公司哪些问题?",
+          "url": "https://www.edwardjing.com/hong-kong-ipo-csrc-overseas-subsidiaries/"
+        },
+        {
+          "language": "en",
+          "title": "Listing in Hong Kong: what will the CSRC filing ask about your overseas subsidiaries?",
+          "url": "https://www.edwardjing.com/en/hong-kong-ipo-csrc-overseas-subsidiaries/"
+        }
+      ],
+      "illustrative_market_codes": [
+        "CN",
+        "HK",
+        "SG",
+        "US"
+      ],
+      "topics": [
+        "IPO",
+        "Convertible bonds",
+        "SPAC",
+        "Debt financing"
+      ]
+    },
+    {
+      "id": "infrastructure-reits",
+      "url": "https://www.edwardjing.com/about/practice/#infrastructure-reits",
+      "name": {
+        "zh": "基础设施融资与新加坡 REITs",
+        "en": "Infrastructure financing and Singapore REITs"
+      },
+      "client_question": {
+        "zh": "数据中心或物流园已有稳定收入。哪些钱是租金，哪些来自运营服务？值得研究新加坡 REITs 吗？",
+        "en": "A data centre or logistics park has steady revenue. What comes from rent and what comes from operations? Is a Singapore REIT worth exploring?"
+      },
+      "coordination": {
+        "zh": "先拆分物业权属、租约、运营合同和收入来源，再与当地顾问讨论哪些资产值得进一步评估。",
+        "en": "Separate property ownership, leases, operating contracts and revenue streams, then review candidate assets with local advisers."
+      },
+      "possible_first_work_product": {
+        "zh": "资产与收入分类表，附需要新加坡律师、财务及税务顾问确认的问题。",
+        "en": "An asset and income schedule with open questions for Singapore legal, financial and tax advisers."
+      },
+      "nonconfidential_start": {
+        "zh": "资产所在地、类型、租期区间和大致收入构成。",
+        "en": "Location, asset type, lease tenor range and broad revenue mix."
+      },
+      "scope_limit": {
+        "zh": "这是当前关注方向。个别资产能否纳入、如何估值及上市需另行评估。",
+        "en": "A current focus area. Asset eligibility, valuation and listing feasibility require separate review."
+      },
+      "basis": "current_focus",
+      "scope_sources": [
+        "kw-zh",
+        "kw-en",
+        "bio"
+      ],
+      "related_matter_ids": [],
+      "related_writing": [],
+      "illustrative_market_codes": [
+        "SG"
+      ],
+      "topics": [
+        "REITs",
+        "Infrastructure finance",
+        "Data centres",
+        "Logistics real estate"
+      ]
+    },
+    {
+      "id": "disputes",
+      "url": "https://www.edwardjing.com/about/practice/#disputes",
+      "name": {
+        "zh": "跨境商事仲裁与诉讼",
+        "en": "International commercial arbitration and litigation"
+      },
+      "client_question": {
+        "zh": "合同在香港签，项目在东南亚，对方要求去新加坡仲裁。第一步要看什么？",
+        "en": "Our contract was signed in Hong Kong, the project is in Southeast Asia and the counterparty wants Singapore arbitration. Where do we start?"
+      },
+      "coordination": {
+        "zh": "厘清合同当事人、争议条款、潜在请求和履行地，协调相关律师核对紧迫期限及证据保全。",
+        "en": "Identify parties, dispute clauses, potential claims and places of performance. Coordinate with relevant teams on deadlines and evidence preservation."
+      },
+      "possible_first_work_product": {
+        "zh": "争议路径对照表，列明待核期限和各地团队分工。",
+        "en": "A comparison of possible routes, deadlines to verify and counsel responsibilities."
+      },
+      "nonconfidential_start": {
+        "zh": "相关地区、合同类型、程序阶段及最近期限。",
+        "en": "Locations, contract type, procedural stage and next deadline."
+      },
+      "scope_limit": {
+        "zh": "已经收到传票或仲裁通知的，应立即联系相关法域律师核对期限。",
+        "en": "If served with proceedings, contact appropriate counsel immediately to check deadlines."
+      },
+      "basis": "firm_practice",
+      "scope_sources": [
+        "kw-zh",
+        "kw-en"
+      ],
+      "related_matter_ids": [],
+      "related_writing": [],
+      "illustrative_market_codes": [
+        "SG",
+        "HK",
+        "KY",
+        "CN"
+      ],
+      "topics": [
+        "Commercial arbitration",
+        "Litigation",
+        "Cross-border disputes"
+      ]
+    },
+    {
+      "id": "enforcement",
+      "url": "https://www.edwardjing.com/about/practice/#enforcement",
+      "name": {
+        "zh": "境外承认与执行、财产追索",
+        "en": "Recognition, enforcement and asset recovery"
+      },
+      "client_question": {
+        "zh": "在中国内地拿到胜诉判决，债务人的资产可能在新加坡和香港。先在哪儿动手？",
+        "en": "We have a mainland Chinese judgment and suspect assets in Singapore and Hong Kong. Where should we start?"
+      },
+      "coordination": {
+        "zh": "区分法院判决和仲裁裁决，把资产线索、持有人、可用证据与各地程序对照，协调当地律师及有资质的调查机构。",
+        "en": "Distinguish judgments from arbitral awards. Compare asset leads, ownership and evidence with local procedures, coordinating counsel and licensed investigators."
+      },
+      "possible_first_work_product": {
+        "zh": "按资产所在地列出优先核查顺序、证据缺口和需当地律师判断的保全事项。",
+        "en": "A prioritised list of asset locations, evidence gaps and preservation questions for local counsel."
+      },
+      "nonconfidential_start": {
+        "zh": "文书类型、作出地、可能的资产所在地及是否有紧急期限。",
+        "en": "Type and origin of decision, likely asset locations and any urgent deadline."
+      },
+      "scope_limit": {
+        "zh": "境外承认、执行及保全由当地律师评估。无法保证找到资产或收回款项。",
+        "en": "Local counsel assess recognition, enforcement and preservation. Asset discovery and recovery are uncertain."
+      },
+      "basis": "firm_practice",
+      "scope_sources": [
+        "kw-zh",
+        "kw-en"
+      ],
+      "related_matter_ids": [],
+      "related_writing": [],
+      "illustrative_market_codes": [
+        "CN",
+        "SG",
+        "HK",
+        "US"
+      ],
+      "topics": [
+        "Asset tracing",
+        "Judgment recognition",
+        "Award enforcement"
+      ]
+    },
+    {
+      "id": "compliance",
+      "url": "https://www.edwardjing.com/about/practice/#compliance",
+      "name": {
+        "zh": "跨境合规与人员派驻",
+        "en": "Cross-border compliance and staff assignments"
+      },
+      "client_question": {
+        "zh": "工程师要去海外交付设备，国内团队还要远程运维。谁能进场，谁能看数据？",
+        "en": "Engineers will install equipment abroad and staff in China will support it remotely. Who may work on site or access data?"
+      },
+      "coordination": {
+        "zh": "按实际工作内容核对雇佣、派驻、系统权限与数据流向，明确需要当地劳动、移民和数据律师核实的事项。",
+        "en": "Trace tasks, employment arrangements, system privileges and data flows. Identify issues for local employment, immigration and data counsel."
+      },
+      "possible_first_work_product": {
+        "zh": "派驻前检查表，逐项列明工作地点、岗位、访问权限和待确认事项。",
+        "en": "A pre-deployment checklist by location, role, access rights and open questions."
+      },
+      "nonconfidential_start": {
+        "zh": "派出地、目的地、岗位类别和计划停留时长。",
+        "en": "Home and destination markets, role types and intended duration."
+      },
+      "scope_limit": {
+        "zh": "具体工作许可和当地数据规则由相应专业人士核实。",
+        "en": "Local specialists confirm work authorisation and data requirements."
+      },
+      "basis": "firm_practice",
+      "scope_sources": [
+        "kw-zh",
+        "kw-en",
+        "bio"
+      ],
+      "related_matter_ids": [],
+      "related_writing": [
+        {
+          "language": "zh",
+          "title": "出海公司的海外团队如何设置？",
+          "url": "https://www.edwardjing.com/global-for-global-management/"
+        },
+        {
+          "language": "en",
+          "title": "How should a company structure its overseas team?",
+          "url": "https://www.edwardjing.com/en/global-for-global-management/"
+        },
+        {
+          "language": "zh",
+          "title": "出海公司的数据：放在哪里，谁能看到，谁说了算？",
+          "url": "https://www.edwardjing.com/global-for-global-data/"
+        },
+        {
+          "language": "en",
+          "title": "Where is your company’s data, who can see it and who decides?",
+          "url": "https://www.edwardjing.com/en/global-for-global-data/"
+        }
+      ],
+      "illustrative_market_codes": [
+        "CN",
+        "SG"
+      ],
+      "topics": [
+        "Overseas assignments",
+        "Compliance",
+        "Data access"
+      ]
+    },
+    {
+      "id": "ip",
+      "url": "https://www.edwardjing.com/about/practice/#ip",
+      "name": {
+        "zh": "知识产权保护、许可与诉讼",
+        "en": "Intellectual property protection, licensing and litigation"
+      },
+      "client_question": {
+        "zh": "海外合资公司要给客户授权，技术由中国团队开发。谁有权签许可，发生侵权谁能起诉？",
+        "en": "An overseas joint venture wants to license technology developed in China. Who can license it and who could sue for infringement?"
+      },
+      "coordination": {
+        "zh": "沿研发合同、职务成果、转让和许可文件查明权利来源，核对地域、用途、再许可及维权安排。",
+        "en": "Trace rights through development, employment, assignment and licence documents. Review territory, field of use, sublicensing and enforcement rights."
+      },
+      "possible_first_work_product": {
+        "zh": "权利链和许可范围对照表，标明缺少的授权及潜在诉讼主体。",
+        "en": "A chain-of-title and licence matrix showing missing permissions and potential claimants."
+      },
+      "nonconfidential_start": {
+        "zh": "技术类别、研发所在地、目标市场和拟授权方式，无需披露技术细节。",
+        "en": "Technology category, development location, markets and intended licence type. No technical detail is needed."
+      },
+      "scope_limit": {
+        "zh": "具体专利有效性、起诉资格和当地诉讼由相应法域专业团队评估。",
+        "en": "Relevant local specialists assess patent validity, standing and litigation."
+      },
+      "basis": "firm_practice",
+      "scope_sources": [
+        "kw-zh",
+        "kw-en",
+        "bio"
+      ],
+      "related_matter_ids": [],
+      "related_writing": [
+        {
+          "language": "zh",
+          "title": "中国团队做的技术，能搬到海外公司吗？",
+          "url": "https://www.edwardjing.com/global-for-global-technology-ip/"
+        },
+        {
+          "language": "en",
+          "title": "Can technology built by a Chinese team be moved to an overseas company?",
+          "url": "https://www.edwardjing.com/en/global-for-global-technology-ip/"
+        },
+        {
+          "language": "zh",
+          "title": "在美国大学做出的发明，能跟着博士回国吗？",
+          "url": "https://www.edwardjing.com/scientist-founders-patents/"
+        },
+        {
+          "language": "en",
+          "title": "Can a scientist take his invention home?",
+          "url": "https://www.edwardjing.com/en/scientist-founders-patents/"
+        }
+      ],
+      "illustrative_market_codes": [
+        "CN"
+      ],
+      "topics": [
+        "IP protection",
+        "Licensing",
+        "IP litigation",
+        "Chain of title"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "sinopec-cnaf",
+      "matter": {
+        "zh": "中国石化集团与中国航油集团重组｜新加坡强制要约事项",
+        "en": "Sinopec Group and China National Aviation Fuel Group (CNAF) restructuring | Singapore mandatory offer"
+      },
+      "role": {
+        "zh": "景岗担任本次央企重组新加坡部分的牵头协调律师。就重组涉及的上市公司中国航油（新加坡）股份有限公司，景岗牵头办理了向新加坡证券业理事会申请豁免强制要约义务的工作。",
+        "en": "Edward Jing was lead coordinating counsel for the Singapore workstream of this restructuring of two Chinese state-owned groups. He coordinated the application to Singapore’s Securities Industry Council for relief from a mandatory offer for China Aviation Oil (Singapore) Corporation Ltd."
+      },
+      "role_basis": "first_person_statement",
+      "role_sources": [
+        "jing-cnaf"
+      ],
+      "outcome": {
+        "status": "no_mandatory_offer_required",
+        "description": {
+          "zh": "据中国航油（新加坡）2026 年 7 月 9 日公告，中国石化集团取得中国航油集团 100% 股权，间接拥有上市公司 51.31% 的权益。新加坡证券业理事会确认，中国石化集团无需因本次重组按《新加坡收购与合并守则》第 14.1 条发出强制要约。",
+          "en": "On 9 July 2026 the issuer announced that China Petrochemical Corporation (Sinopec Group) had acquired 100% of CNAF, giving it a deemed interest of 51.31% in the listed company. The Securities Industry Council confirmed that the restructuring did not require Sinopec Group to make a mandatory offer under Rule 14.1 of the Singapore Code on Take-overs and Mergers."
+        },
+        "sources": [
+          "cao-sgx",
+          "sasac-cnaf"
+        ]
+      }
+    },
+    {
+      "id": "cosl",
+      "matter": {
+        "zh": "中海油服收购挪威 Awilco Offshore ASA 股份",
+        "en": "China Oilfield Services · Awilco Offshore ASA, Norway"
+      },
+      "role": {
+        "zh": "金杜法律意见书及补充法律意见书均列景岗为经办律师之一。",
+        "en": "Named as one of the King & Wood lawyers on the legal opinion and supplement for the proposed acquisition."
+      },
+      "role_basis": "named_in_filing",
+      "role_sources": [
+        "cosl-op",
+        "cosl-supp"
+      ],
+      "outcome": null
+    },
+    {
+      "id": "kennede",
+      "matter": {
+        "zh": "广东金莱特电器首次公开发行",
+        "en": "Kennede Electronics Mfg. · IPO"
+      },
+      "role": {
+        "zh": "发行人律师工作报告列名的经办律师之一。",
+        "en": "One of the issuer’s lawyers named in the IPO legal work report."
+      },
+      "role_basis": "named_in_filing",
+      "role_sources": [
+        "kennede-report",
+        "kennede-sz"
+      ],
+      "outcome": null
+    },
+    {
+      "id": "leyard",
+      "matter": {
+        "zh": "利亚德光电发行股份及支付现金购买资产并募集配套资金",
+        "en": "Leyard · Share and cash acquisition with concurrent financing"
+      },
+      "role": {
+        "zh": "补充法律意见书（二）的签字律师之一。",
+        "en": "One of the signing lawyers on the second supplemental legal opinion."
+      },
+      "role_basis": "named_in_filing",
+      "role_sources": [
+        "leyard-op"
+      ],
+      "outcome": null
+    },
+    {
+      "id": "hengxin",
+      "matter": {
+        "zh": "河北恒信移动商务创业板首发",
+        "en": "Hebei Hengxin · ChiNext IPO"
+      },
+      "role": {
+        "zh": "补充法律意见书（一）的签字律师之一。",
+        "en": "One of the signing lawyers on the first supplemental legal opinion."
+      },
+      "role_basis": "named_in_filing",
+      "role_sources": [
+        "hengxin-op"
+      ],
+      "outcome": null
+    },
+    {
+      "id": "inghams",
+      "matter": {
+        "zh": "新希望六和牵头的联合体竞标澳大利亚 Inghams",
+        "en": "New Hope Liuhe-led consortium · Inghams bid, Australia"
+      },
+      "role": {
+        "zh": "为竞标联合体涉及香港、新加坡和澳大利亚的多层架构提供法律服务。",
+        "en": "Advised the bidding consortium on its structure across Hong Kong, Singapore and Australia."
+      },
+      "role_basis": "firm_biography",
+      "role_sources": [
+        "kw-zh",
+        "kw-en"
+      ],
+      "outcome": {
+        "status": "another_bidder_selected",
+        "description": {
+          "zh": "据澳大利亚广播公司报道，买方为 TPG。",
+          "en": "ABC reported TPG as the buyer."
+        },
+        "sources": [
+          "inghams-news"
+        ]
+      }
+    },
+    {
+      "id": "winsway-resources",
+      "matter": {
+        "zh": "永晖焦煤收购俄罗斯煤矿资产",
+        "en": "Winsway Coking Coal · Russian coal assets"
+      },
+      "role": {
+        "zh": "代表永晖焦煤处理经塞浦路斯项目公司收购资产的事宜。",
+        "en": "Acted for Winsway on the acquisition through a Cypriot special purpose vehicle."
+      },
+      "role_basis": "firm_biography",
+      "role_sources": [
+        "kw-zh",
+        "kw-en"
+      ],
+      "outcome": null
+    },
+    {
+      "id": "poly",
+      "matter": {
+        "zh": "保利矿业投资境外资源收购",
+        "en": "Poly Mining Investment · Overseas resources"
+      },
+      "role": {
+        "zh": "代表保利矿业投资参与境外资源收购。",
+        "en": "Acted for Poly Mining Investment on a cross-border resources acquisition."
+      },
+      "role_basis": "firm_biography",
+      "role_sources": [
+        "kw-zh",
+        "kw-en"
+      ],
+      "outcome": null
+    },
+    {
+      "id": "gold",
+      "matter": {
+        "zh": "中金黄金境外资源收购",
+        "en": "China Gold · Overseas resources"
+      },
+      "role": {
+        "zh": "代表中金黄金参与境外资源收购。",
+        "en": "Acted for China Gold on a cross-border resources acquisition."
+      },
+      "role_basis": "firm_biography",
+      "role_sources": [
+        "kw-zh",
+        "kw-en"
+      ],
+      "outcome": null
+    },
+    {
+      "id": "icbc",
+      "matter": {
+        "zh": "中国工商银行 A+H 股发行上市",
+        "en": "ICBC · A and H share offering"
+      },
+      "role": {
+        "zh": "金杜个人简介列为景岗参与的资本市场项目，未细分职责。",
+        "en": "Listed in Edward’s firm biography as capital markets experience. His precise remit is not specified."
+      },
+      "role_basis": "firm_biography",
+      "role_sources": [
+        "kw-zh",
+        "kw-en"
+      ],
+      "outcome": null
+    },
+    {
+      "id": "dongfeng",
+      "matter": {
+        "zh": "东风汽车 H 股上市",
+        "en": "Dongfeng Motor · H share listing"
+      },
+      "role": {
+        "zh": "金杜个人简介列为景岗参与的资本市场项目，未细分职责。",
+        "en": "Listed in Edward’s firm biography as capital markets experience. His precise remit is not specified."
+      },
+      "role_basis": "firm_biography",
+      "role_sources": [
+        "kw-zh",
+        "kw-en"
+      ],
+      "outcome": null
+    },
+    {
+      "id": "greentown",
+      "matter": {
+        "zh": "绿城房地产集团新加坡可转债",
+        "en": "Greentown · Convertible bonds in Singapore"
+      },
+      "role": {
+        "zh": "金杜个人简介列为景岗参与的资本市场项目，未细分职责。",
+        "en": "Listed in Edward’s firm biography as capital markets experience. His precise remit is not specified."
+      },
+      "role_basis": "firm_biography",
+      "role_sources": [
+        "kw-zh",
+        "kw-en"
+      ],
+      "outcome": null
+    },
+    {
+      "id": "zhongsheng",
+      "matter": {
+        "zh": "中升集团香港上市",
+        "en": "Zhongsheng Group · Hong Kong listing"
+      },
+      "role": {
+        "zh": "金杜个人简介列为景岗参与的资本市场项目，未细分职责。",
+        "en": "Listed in Edward’s firm biography as capital markets experience. His precise remit is not specified."
+      },
+      "role_basis": "firm_biography",
+      "role_sources": [
+        "kw-zh",
+        "kw-en"
+      ],
+      "outcome": null
+    },
+    {
+      "id": "winsway-hk",
+      "matter": {
+        "zh": "永晖焦煤香港上市",
+        "en": "Winsway Coking Coal · Hong Kong listing"
+      },
+      "role": {
+        "zh": "金杜个人简介列为景岗参与的资本市场项目，未细分职责。",
+        "en": "Listed in Edward’s firm biography as capital markets experience. His precise remit is not specified."
+      },
+      "role_basis": "firm_biography",
+      "role_sources": [
+        "kw-zh",
+        "kw-en"
+      ],
+      "outcome": null
+    },
+    {
+      "id": "ja-solar",
+      "matter": {
+        "zh": "晶澳太阳能美国上市",
+        "en": "JA Solar · US listing"
+      },
+      "role": {
+        "zh": "金杜个人简介列为景岗参与的资本市场项目，未细分职责。",
+        "en": "Listed in Edward’s firm biography as capital markets experience. His precise remit is not specified."
+      },
+      "role_basis": "firm_biography",
+      "role_sources": [
+        "kw-zh",
+        "kw-en"
+      ],
+      "outcome": null
+    },
+    {
+      "id": "momo",
+      "matter": {
+        "zh": "陌陌美国上市",
+        "en": "Momo · US listing"
+      },
+      "role": {
+        "zh": "金杜个人简介列为景岗参与的资本市场项目，未细分职责。",
+        "en": "Listed in Edward’s firm biography as capital markets experience. His precise remit is not specified."
+      },
+      "role_basis": "firm_biography",
+      "role_sources": [
+        "kw-zh",
+        "kw-en"
+      ],
+      "outcome": null
+    },
+    {
+      "id": "baozun",
+      "matter": {
+        "zh": "宝尊美国上市",
+        "en": "Baozun · US listing"
+      },
+      "role": {
+        "zh": "金杜个人简介列为景岗参与的资本市场项目，未细分职责。",
+        "en": "Listed in Edward’s firm biography as capital markets experience. His precise remit is not specified."
+      },
+      "role_basis": "firm_biography",
+      "role_sources": [
+        "kw-zh",
+        "kw-en"
+      ],
+      "outcome": null
+    },
+    {
+      "id": "golden-path",
+      "matter": {
+        "zh": "Golden Path 美国 SPAC 项目",
+        "en": "Golden Path · US SPAC"
+      },
+      "role": {
+        "zh": "金杜个人简介提及参与该项目。公告未列明景岗的具体职责。",
+        "en": "The firm biography lists this engagement. The announcement does not identify Edward’s individual role."
+      },
+      "role_basis": "firm_biography",
+      "role_sources": [
+        "kw-zh",
+        "kw-en"
+      ],
+      "outcome": {
+        "status": "closing_announced",
+        "description": {
+          "zh": "2022 年 9 月 16 日，Golden Path 公告与 MC Hologram 完成业务合并。",
+          "en": "On 16 September 2022, Golden Path announced completion of its combination with MC Hologram."
+        },
+        "sources": [
+          "golden-sec"
+        ]
+      }
+    }
+  ],
+  "sources": {
+    "kw-zh": {
+      "type": "firm_biography",
+      "title": "景岗 · 金杜律师事务所",
+      "url": "https://www.kingandwood.com/sg/zh/people/edward-jing.html",
+      "locator": "执业领域、工作经历及教育背景"
+    },
+    "kw-en": {
+      "type": "firm_biography",
+      "title": "Edward Jing · King & Wood",
+      "url": "https://www.kingandwood.com/us/en/people/edward-jing.html",
+      "locator": "Practice areas, qualifications and languages"
+    },
+    "kw-office": {
+      "type": "firm_news",
+      "title": "King & Wood · Singapore office",
+      "url": "https://www.kingandwood.com/global/en/about-us/media-center/king-and-wood-launches-singapore-office-marking-a-new-chapter-for-its-international-growth-strategy.html",
+      "locator": "Jing Gang (Edward Jing)"
+    },
+    "bio": {
+      "type": "personal_website",
+      "title": "Edward Jing · About",
+      "url": "https://www.edwardjing.com/about/",
+      "locator": "Professional background and approach"
+    },
+    "gfg-zh": {
+      "type": "author_publication",
+      "title": "Global for Global · 从全球订单到全球经营",
+      "url": "https://www.edwardjing.com/global-for-global/",
+      "locator": "业务定位与假设情境"
+    },
+    "gfg-en": {
+      "type": "author_publication",
+      "title": "Global for Global · Edward Jing",
+      "url": "https://www.edwardjing.com/en/global-for-global/",
+      "locator": "Approach and illustrative scenarios"
+    },
+    "cosl-op": {
+      "type": "issuer_filing",
+      "title": "中海油服收购 Awilco 股份 · 法律意见书",
+      "url": "https://static.cninfo.com.cn/finalpage/2008-07-22/41459293.PDF#page=130",
+      "locator": "PDF p. 130 · 法律意见书末页，印刷页码 12，经办律师 · 景岗",
+      "archive_date": "2008-07-22"
+    },
+    "cosl-supp": {
+      "type": "issuer_filing",
+      "title": "中海油服收购 Awilco 股份 · 补充法律意见书",
+      "url": "https://static.cninfo.com.cn/finalpage/2008-09-20/43567064.PDF#page=167",
+      "locator": "PDF p. 167 · 补充法律意见书末页，印刷页码 6，经办律师 · 景岗",
+      "archive_date": "2008-09-20"
+    },
+    "kennede-report": {
+      "type": "issuer_filing",
+      "title": "广东金莱特电器股份有限公司首次公开发行 · 律师工作报告",
+      "url": "https://static.cninfo.com.cn/finalpage/2014-01-09/63468521.PDF#page=6",
+      "locator": "PDF p. 6 · 律师工作报告，另见签字页 5-2-63 · 景岗",
+      "archive_date": "2014-01-09"
+    },
+    "leyard-op": {
+      "type": "issuer_filing",
+      "title": "利亚德发行股份及支付现金购买资产并募集配套资金 · 补充法律意见书（二）",
+      "url": "https://static.cninfo.com.cn/finalpage/2014-04-11/63829530.PDF#page=12",
+      "locator": "PDF p. 12 · 签字页 · 景岗",
+      "archive_date": "2014-04-11"
+    },
+    "hengxin-op": {
+      "type": "issuer_filing",
+      "title": "河北恒信移动商务首次公开发行 A 股并在创业板上市 · 补充法律意见书（一）",
+      "url": "https://static.cninfo.com.cn/finalpage/2010-04-27/57876798.PDF#page=63",
+      "locator": "PDF p. 63 · 签字页，印刷页码 62 · 景岗",
+      "archive_date": "2010-04-27"
+    },
+    "kennede-sz": {
+      "type": "issuer_filing",
+      "title": "金莱特 · 深交所披露文件",
+      "url": "https://disc.static.szse.cn/disc/disk01/finalpage/2014-01-09/7e139366-25e5-4b7a-b8a4-31c4fc0c6e3a.PDF#page=39",
+      "locator": "PDF p. 39 · 经办律师"
+    },
+    "inghams-news": {
+      "type": "independent_reporting",
+      "title": "ABC News · Ingham poultry bought by private equity",
+      "url": "https://www.abc.net.au/news/2013-03-11/inghams-poultry-bought-by-private-equity/4565108",
+      "locator": "Buyer only · TPG"
+    },
+    "golden-sec": {
+      "type": "issuer_announcement",
+      "title": "Golden Path · Closing announcement filed with the SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1841209/000182912622017079/microcloudholo_ex99-1.htm",
+      "locator": "16 Sep 2022 · Exhibit 99.1 · transaction outcome only"
+    },
+    "jing-cnaf": {
+      "type": "first_person_statement",
+      "title": "景岗 · 新加坡工作分工 / Edward Jing’s account",
+      "url": "https://www.edwardjing.com/about/practice/#case-sinopec-cnaf",
+      "locator": "个人职责由景岗本人说明。上市公司公告未列律师姓名。 / Personal role only. The issuer announcement does not identify individual counsel."
+    },
+    "cao-sgx": {
+      "type": "issuer_announcement",
+      "title": "China Aviation Oil (Singapore) Corporation Ltd · Completion Announcement on Restructuring of Controlling Shareholder",
+      "url": "https://links.sgx.com/FileOpen/Completion_Announcement_on_Restructuring_of_Controlling_Shareholder.ashx?App=Announcement&FileID=895910#page=1",
+      "locator": "9 July 2026 · p. 1 · Shareholding change and Securities Industry Council confirmation under Rule 14.1"
+    },
+    "sasac-cnaf": {
+      "type": "government_announcement",
+      "title": "国务院国资委 · 中国石油化工集团有限公司与中国航空油料集团有限公司实施重组",
+      "url": "https://wap.sasac.gov.cn/n2588035/c35285873/content.html",
+      "locator": "2026 年 1 月 8 日 · 重组主体及批复 / Parties and approval"
+    }
+  }
+}

@@ -2,6 +2,11 @@
 
 > Business. Law. Capital. The article links below provide UTF-8 Markdown in plain text. Edward Jing is a partner in King & Wood’s Singapore and Beijing offices. Based in Singapore, he acts as global lead counsel to entrepreneurs and investors around the world. Cite the original HTML URL and language of the edition used.
 
+## Counsel profile / 律师业务与项目依据
+
+- [Practice, roles and public sources](https://www.edwardjing.com/about/practice/) — Chinese and English. Client questions and possible first work products are illustrative.
+- [Structured record](https://www.edwardjing.com/api/counsel.json) — role evidence, separately sourced outcomes, local counsel boundaries and enquiry details. Null fields are undisclosed.
+
 ## Global for Global · Start here / 核心页面
 
 I work with entrepreneurs and investors to build businesses across borders. We start with what a customer needs and bring together the people, technology and capital to deliver it.
