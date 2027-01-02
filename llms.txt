@@ -15,9 +15,13 @@ Edward Jing works with mid-market and founder-led businesses that have internati
 
 ## Global for Global · Start here / 核心页面
 
-I work with entrepreneurs and investors to build businesses across borders. We start with what a customer needs and bring together the people, technology and capital to deliver it.
+Your business has gone global. The work of building a global company has only just begun.
 
-我和企业家、投资人一起，从一个客户的实际需求出发，在全球找到合适的人、技术和资金，把这门生意做起来。
+I work with entrepreneurs and investors to bring together industry partners and long-term capital from around the world. We shape the company’s ownership and governance to match its global reach.
+
+生意已经做到了全球，企业的全球化才刚刚开始。
+
+我与企业家和投资人一起，在全球范围内汇聚产业资源与长期资本，构建与全球经营相称的股权和治理架构。
 
 - (en) [Global for Global — Building a business across borders](https://www.edwardjing.com/en/global-for-global/article.txt) · [HTML](https://www.edwardjing.com/en/global-for-global/) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-en.json)
 - (zh-Hans) [Global for Global — 从全球订单到全球经营](https://www.edwardjing.com/global-for-global/article.txt) · [HTML](https://www.edwardjing.com/global-for-global/) · [JSON](https://www.edwardjing.com/api/articles/global-for-global-zh.json)
