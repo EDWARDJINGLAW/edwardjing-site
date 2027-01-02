@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.1",
+  "schema_version": "1.2",
   "reviewed_on": "2027-01-02",
   "html_url": "https://www.edwardjing.com/about/practice/",
   "record_url": "https://www.edwardjing.com/api/counsel.json",
@@ -36,7 +36,84 @@
       "kw-en",
       "kw-office",
       "bio"
-    ]
+    ],
+    "past_appointments": [
+      {
+        "id": "ruc-lawyer-college",
+        "status": "former",
+        "organization": {
+          "zh": "中国人民大学律师学院",
+          "en": "Lawyer College, Renmin University of China"
+        },
+        "role": {
+          "zh": "客座教授、硕士生导师",
+          "en": "Visiting Professor and master’s supervisor"
+        },
+        "description": {
+          "zh": "景岗曾任中国人民大学律师学院客座教授、硕士生导师。律师学院设在该校法学院。",
+          "en": "Edward Jing served as a visiting professor and supervised master’s students at Renmin University of China’s Lawyer College, part of the university’s Law School."
+        },
+        "evidence_basis": "university_profile",
+        "sources": [
+          "ruc-lawyer-college-jing",
+          "ruc-college-en"
+        ],
+        "academic_context": {
+          "zh": "中国人民大学法学院",
+          "en": "Law School, Renmin University of China"
+        }
+      },
+      {
+        "id": "sse-listing-committee-3",
+        "status": "former",
+        "organization": {
+          "zh": "上海证券交易所",
+          "en": "Shanghai Stock Exchange"
+        },
+        "role": {
+          "zh": "第三届上市委员会委员",
+          "en": "Member of the third Listing Committee"
+        },
+        "description": {
+          "zh": "景岗曾任上海证券交易所第三届上市委员会委员。",
+          "en": "Edward Jing served on the third Listing Committee of the Shanghai Stock Exchange."
+        },
+        "evidence_basis": "university_profile_and_public_biographies",
+        "sources": [
+          "ruc-lawyer-college-jing",
+          "conf-jing",
+          "book-jing",
+          "36kr-jing"
+        ],
+        "committee_term": 3
+      },
+      {
+        "id": "central-enterprises-youth-federation",
+        "status": "former",
+        "organization": {
+          "zh": "中央企业青年联合会",
+          "en": "Central Enterprises Youth Federation"
+        },
+        "role": {
+          "zh": "委员",
+          "en": "Member"
+        },
+        "description": {
+          "zh": "景岗曾任中央企业青年联合会（央企青联）委员。",
+          "en": "Edward Jing was a member of China’s Central Enterprises Youth Federation."
+        },
+        "evidence_basis": "public_biographies",
+        "sources": [
+          "conf-jing",
+          "book-jing",
+          "36kr-jing"
+        ]
+      }
+    ],
+    "past_appointments_note": {
+      "zh": "下列任职均为过往经历。来源按条目列示。",
+      "en": "These are past appointments. Sources are listed for each entry."
+    }
   },
   "positioning": {
     "name": "Global for Global",
@@ -1087,6 +1164,36 @@
       "title": "金杜新加坡 · 证券与资本市场 / Singapore capital markets",
       "url": "https://www.kingandwood.com/sg/zh/expertise/practices/securities-and-capital-markets.html",
       "locator": "主要联系人 · 景岗 / Practice contact only"
+    },
+    "ruc-lawyer-college-jing": {
+      "type": "university_profile",
+      "title": "中国人民大学律师学院 · 师资力量 · 景岗",
+      "url": "https://lawyer.ruc.edu.cn/szll/a8ef4845cdd04a3b98eff2731be3b52b.htm",
+      "locator": "师资页，标注发布日期 2013-07-20。客座教授、硕士生导师及上交所相关经历。 / Faculty profile, dated 20 July 2013."
+    },
+    "ruc-college-en": {
+      "type": "university_overview",
+      "title": "Renmin University of China · Lawyer College",
+      "url": "https://en.ruc.edu.cn/2025-09/28/c_3092.htm",
+      "locator": "学院英文名称及其与法学院的关系，2025-09-28。 / Institutional name and affiliation only."
+    },
+    "conf-jing": {
+      "type": "conference_biography",
+      "title": "中国农村电子商务大会 · 邀请嘉宾 · 景岗",
+      "url": "https://rec.ec.com.cn/channel/ncdsfzdh/jbjs.shtml.htm",
+      "locator": "“景岗 社员网CEO”条目。 / Speaker biography, under 景岗."
+    },
+    "book-jing": {
+      "type": "author_biography",
+      "title": "《不惑（试读本）》· 景岗 · 当当云阅读",
+      "url": "https://e.dangdang.com/touch/products/1901000314.html",
+      "locator": "作者简介。 / Author biography."
+    },
+    "36kr-jing": {
+      "type": "business_profile",
+      "title": "36氪项目库 · 社员网 · 景岗",
+      "url": "https://pitchhub.36kr.com/project/1679665386574594",
+      "locator": "团队介绍中的创始人履历。 / Founder profile."
     }
   },
   "business_lines": [
