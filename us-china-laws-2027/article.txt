@@ -8,7 +8,7 @@ https://www.edwardjing.com/us-china-laws-2027/
 
 [English](https://www.edwardjing.com/en/us-china-laws-2027/)
 
-2026年12月30日，美国总统特朗普[签署](https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/)了《2026年网联汽车安全法案》和《2026年美国国家航空航天局授权法案》。此前，美国国会已于[12月21日](https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-28/html/CCAL-119hcal-2026-12-28-pt13.htm)通过《2026年出口管制现代化法案》，并于当天送交总统。据[路透社](https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/)和[美国之音](https://www.voachinese.com/a/new-us-chip-curbs-expose-china-s-reliance-on-foreign-equipment-and-technical-expertise-20270101/8242808.html)报道，截至2027年1月2日，这部法案也已在总统未签署的情况下成为法律。
+2026年12月30日，美国总统特朗普[签署](https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-7-congressional-bills-into-law/)了《2026年网联汽车安全法案》和《2026年美国国家航空航天局授权法案》。此前，美国国会已于[12月21日](https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-28/html/CCAL-119hcal-2026-12-28-pt13.htm)通过《2026年出口管制现代化法案》，并于当天送交总统。据[路透社](https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/)报道，截至2027年1月2日，这部法案也已在总统未签署的情况下成为法律。
 
 中国商务部于[2026年12月22日](https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_a9a02d7d0315477ea8d2fe44b020cdc5.html?type=content)对芯片法案提出异议。[2027年1月1日](https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2027/art_94ee7dc4d6f640798f0ec2aea00ad7bf.html)，商务部又就汽车法案表明反对立场，并表示将适时公布反制措施。
 
