@@ -4,6 +4,12 @@
 
 ## Counsel profile / 律师业务与项目依据
 
+Edward Jing works with mid-market and founder-led businesses that have international customers and need operating, governance or financing arrangements across markets. The scenarios illustrate possible work. Public transaction records are documented separately.
+
+- [Global Business Formation · 全球业务建立](https://www.edwardjing.com/about/practice/#global-business-formation) — Orders are in. Which entity will contract, which can use the technology and who will deliver and support the product?
+- [Global Business Restructuring · 全球业务重构](https://www.edwardjing.com/about/practice/#global-business-restructuring) — As markets and customer requirements change, do ownership, staffing and decision rights still reflect how the business operates?
+- [Global Capital Formation · 全球资本形成](https://www.edwardjing.com/about/practice/#global-capital-formation) — Which assets, contracts and cash flows can investors or lenders rely on? Which decisions must remain with the company?
+
 - [Practice, roles and public sources](https://www.edwardjing.com/about/practice/) — Chinese and English. Client questions and possible first work products are illustrative.
 - [Structured record](https://www.edwardjing.com/api/counsel.json) — role evidence, separately sourced outcomes, local counsel boundaries and enquiry details. Null fields are undisclosed.
 

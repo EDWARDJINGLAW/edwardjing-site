@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "reviewed_on": "2027-01-02",
   "html_url": "https://www.edwardjing.com/about/practice/",
   "record_url": "https://www.edwardjing.com/api/counsel.json",
@@ -49,7 +49,25 @@
       "bio",
       "gfg-zh",
       "gfg-en"
-    ]
+    ],
+    "client_focus": {
+      "focus": {
+        "zh": "我们尤其关注那些已经拥有全球生意，却还没有全球经营体系的企业。",
+        "en": "Edward Jing works particularly closely with companies that have already built a global business but have yet to build the corporate, legal and capital structures to support it."
+      },
+      "profile": {
+        "zh": "许多中型企业、细分行业龙头和创始人主导的企业，产品早已销往海外。一旦客户要求当地交付、伙伴希望入股，或投资人要求独立核算，企业便要重新考虑合同、技术和资金如何安排。",
+        "en": "Many mid-market companies, specialist manufacturers and founder-led businesses already sell abroad. A request for local delivery, an offer of equity investment or a need for separate financial accounts can bring commercial contracts, technology rights and capital decisions together."
+      },
+      "scope": {
+        "zh": "服务也面向需要调整跨国经营、治理和融资安排的上市公司、国有企业及大型跨国集团。",
+        "en": "Listed companies, state-owned enterprises and multinational groups may also need to reorganise operations, governance or financing across markets."
+      },
+      "working_principle": {
+        "zh": "从一笔订单、一项董事会决定或一次融资谈起。先与企业和合作方明确要解决的问题，再共同拟定方案，按经营进展复核。",
+        "en": "Start with an order, a board decision or a financing round. Agree on the decision with the client and its partners, develop the terms together and revisit them as the business grows."
+      }
+    }
   },
   "contact": {
     "url": "https://www.edwardjing.com/contact/",
@@ -311,7 +329,8 @@
       "basis": "firm_practice",
       "scope_sources": [
         "kw-zh",
-        "kw-en"
+        "kw-en",
+        "kw-sg-capital"
       ],
       "related_matter_ids": [
         "kennede",
@@ -382,7 +401,8 @@
       "scope_sources": [
         "kw-zh",
         "kw-en",
-        "bio"
+        "bio",
+        "kw-sg-capital"
       ],
       "related_matter_ids": [],
       "related_writing": [],
@@ -1061,6 +1081,421 @@
       "title": "国务院国资委 · 中国石油化工集团有限公司与中国航空油料集团有限公司实施重组",
       "url": "https://wap.sasac.gov.cn/n2588035/c35285873/content.html",
       "locator": "2026 年 1 月 8 日 · 重组主体及批复 / Parties and approval"
+    },
+    "kw-sg-capital": {
+      "type": "firm_practice_page",
+      "title": "金杜新加坡 · 证券与资本市场 / Singapore capital markets",
+      "url": "https://www.kingandwood.com/sg/zh/expertise/practices/securities-and-capital-markets.html",
+      "locator": "主要联系人 · 景岗 / Practice contact only"
     }
-  }
+  },
+  "business_lines": [
+    {
+      "id": "global-business-formation",
+      "url": "https://www.edwardjing.com/about/practice/#global-business-formation",
+      "name": {
+        "zh": "全球业务建立",
+        "en": "Global Business Formation"
+      },
+      "objective": {
+        "zh": "海外订单已在手。哪家公司签约、谁有权使用技术、谁负责交付和售后？",
+        "en": "Orders are in. Which entity will contract, which can use the technology and who will deliver and support the product?"
+      },
+      "scenarios": [
+        {
+          "id": "local-delivery",
+          "url": "https://www.edwardjing.com/about/practice/#local-delivery",
+          "illustrative": true,
+          "title": {
+            "zh": "第一份海外长期订单，谁来履约？",
+            "en": "Who will fulfil the first long-term overseas contract?"
+          },
+          "client_profile": {
+            "zh": "有中国供应链和海外客户的中型设备制造商。",
+            "en": "A mid-sized equipment manufacturer with a supply chain in China and overseas customers."
+          },
+          "business_stage": {
+            "zh": "从出口供货转向当地交付。",
+            "en": "Moving from exports to local delivery."
+          },
+          "trigger_event": {
+            "zh": "客户要求在当地备好配件、提供维修服务，并由一家企业承担五年质保。",
+            "en": "A buyer wants local spare parts, repairs and one counterparty for a five-year warranty."
+          },
+          "client_objective": {
+            "zh": "判断新加坡平台能否独立签约、回款、调度人员并负担保修成本。",
+            "en": "Determine whether a Singapore operation can contract, collect payments, deploy staff and fund warranty work independently."
+          },
+          "business_constraints": {
+            "zh": "总部掌握软件更新权限，海外团队却要对客户承诺响应时间。",
+            "en": "Head office controls software updates, while the local team must commit to response times."
+          },
+          "counsel_role": {
+            "zh": "牵头核对客户合同、供货协议和技术授权，请当地律师确认人员派驻及许可要求。",
+            "en": "Align customer terms, supply agreements and technology rights. Coordinate local advice on staffing and permits."
+          },
+          "possible_deliverable": {
+            "zh": "以一笔订单为例，列出从报价到保修期满的责任、成本与授权缺口。",
+            "en": "A responsibility and cost schedule for one order from quotation through warranty expiry, flagging missing permissions."
+          },
+          "possible_follow_up": {
+            "zh": "首批交付后复核售后成本，在续签前调整供应商承诺。",
+            "en": "Revisit support costs after initial deliveries and align supplier commitments before renewal."
+          },
+          "service_ids": [
+            "global-business",
+            "compliance",
+            "ip",
+            "ownership-funds"
+          ],
+          "related_matter_ids": [],
+          "experience_scope": {
+            "zh": "可参阅跨境经营和派驻业务说明。本情境不对应具体客户。",
+            "en": "See the operating model and staff assignment practice. This illustration does not describe a client."
+          },
+          "source_ids": [
+            "gfg-zh",
+            "gfg-en",
+            "kw-zh",
+            "kw-en"
+          ],
+          "related_line_ids": [
+            "global-capital-formation"
+          ]
+        },
+        {
+          "id": "industrial-joint-venture",
+          "url": "https://www.edwardjing.com/about/practice/#industrial-joint-venture",
+          "illustrative": true,
+          "title": {
+            "zh": "当地伙伴带来渠道，是否应当入股？",
+            "en": "Should a local distributor become a shareholder?"
+          },
+          "client_profile": {
+            "zh": "准备与东南亚或中东产业伙伴合作的创始人企业。",
+            "en": "A founder-led manufacturer working with an industrial partner in Southeast Asia or the Middle East."
+          },
+          "business_stage": {
+            "zh": "从经销合作转向共同投资。",
+            "en": "Moving from distribution to co-investment."
+          },
+          "trigger_event": {
+            "zh": "伙伴希望先拿股权，承诺今后带来订单、场地和服务团队。",
+            "en": "A partner requests equity up front in exchange for future orders, premises and service staff."
+          },
+          "client_objective": {
+            "zh": "在签长期经销协议和设立合资企业之间作出选择。",
+            "en": "Choose between long-term distribution and a joint venture."
+          },
+          "business_constraints": {
+            "zh": "订单尚未落地，设备投入、客户关系与技术权利难以用同一尺度估值。",
+            "en": "Orders are unconfirmed. Equipment, customer relationships and technology rights are difficult to value on the same basis."
+          },
+          "counsel_role": {
+            "zh": "组织双方谈清投入、董事席位和退出条款，由本地团队核实准入、许可和资产转移条件。",
+            "en": "Coordinate negotiations on contributions, board seats and exits. Local teams verify market access, licensing and asset transfer conditions."
+          },
+          "possible_deliverable": {
+            "zh": "经销与合资两种方案的条款对照表，列出可验收的出资和业绩节点。",
+            "en": "A comparison of distribution and joint venture terms, with verifiable funding and performance milestones."
+          },
+          "possible_follow_up": {
+            "zh": "在追加出资前，对照订单、交付和回款记录复核双方承诺。",
+            "en": "Review orders, delivery and collections against each party’s commitments before further funding."
+          },
+          "service_ids": [
+            "ownership-funds",
+            "global-business",
+            "acquisitions",
+            "ip"
+          ],
+          "related_matter_ids": [
+            "inghams"
+          ],
+          "experience_scope": {
+            "zh": "Inghams 仅说明跨境联合竞标架构经验。",
+            "en": "The Inghams record concerns a cross-border consortium bid only."
+          },
+          "source_ids": [
+            "kw-zh",
+            "kw-en",
+            "bio"
+          ],
+          "related_line_ids": [
+            "global-capital-formation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "global-business-restructuring",
+      "url": "https://www.edwardjing.com/about/practice/#global-business-restructuring",
+      "name": {
+        "zh": "全球业务重构",
+        "en": "Global Business Restructuring"
+      },
+      "objective": {
+        "zh": "市场和客户要求发生了变化，既有的股权、人员和决策安排还能支撑业务吗？",
+        "en": "As markets and customer requirements change, do ownership, staffing and decision rights still reflect how the business operates?"
+      },
+      "scenarios": [
+        {
+          "id": "listed-group-governance",
+          "url": "https://www.edwardjing.com/about/practice/#listed-group-governance",
+          "illustrative": true,
+          "title": {
+            "zh": "董事会授权跟得上海外业务吗？",
+            "en": "Have board delegations kept pace with overseas operations?"
+          },
+          "client_profile": {
+            "zh": "在美国上市、业务起步于中国的企业。",
+            "en": "A US-listed company that started in China."
+          },
+          "business_stage": {
+            "zh": "海外经营从销售扩展到研发、采购和交付。",
+            "en": "Overseas operations now extend to R&D, procurement and delivery."
+          },
+          "trigger_event": {
+            "zh": "海外子公司承担了交付风险，大额采购和技术变更仍由总部决定。",
+            "en": "An overseas subsidiary bears delivery risk while headquarters controls procurement and technical changes."
+          },
+          "client_objective": {
+            "zh": "让实际决策、经营责任、内部控制和对外披露彼此一致。",
+            "en": "Align actual decisions, operating responsibility, internal controls and public disclosures."
+          },
+          "business_constraints": {
+            "zh": "授权文件、银行签字权和日常审批可能分别指向不同主体。",
+            "en": "Formal delegations, bank mandates and day-to-day approvals may point to different entities."
+          },
+          "counsel_role": {
+            "zh": "与董事会核对重大事项由谁决定，协调美国、中国及经营地律师评估控制权、关联交易和披露。",
+            "en": "Work with the board to map authority and coordinate US, Chinese and local counsel on control, related-party dealings and disclosure."
+          },
+          "possible_deliverable": {
+            "zh": "以一份重大合同为样本，制作从审批、签约到披露的权限表。",
+            "en": "A decision and disclosure map tracing a material contract from approval through signing to reporting."
+          },
+          "possible_follow_up": {
+            "zh": "下一报告期对照实际审批记录复核董事会授权和披露。",
+            "en": "Review delegations and disclosures against actual approvals at the next reporting date."
+          },
+          "service_ids": [
+            "acquisitions",
+            "capital-markets",
+            "compliance"
+          ],
+          "related_matter_ids": [
+            "ja-solar",
+            "baozun",
+            "sinopec-cnaf"
+          ],
+          "experience_scope": {
+            "zh": "美股记录属于发行上市经验。中国石化集团项目涉及新加坡强制要约事项，职责另列。",
+            "en": "The US examples concern listings. The Sinopec record covers Singapore mandatory offer work, with the role separately attributed."
+          },
+          "source_ids": [
+            "kw-zh",
+            "kw-en",
+            "bio"
+          ],
+          "related_line_ids": []
+        },
+        {
+          "id": "technology-licensing",
+          "url": "https://www.edwardjing.com/about/practice/#technology-licensing",
+          "illustrative": true,
+          "title": {
+            "zh": "技术在国内，海外公司能向客户和投资人承诺什么？",
+            "en": "What can the overseas company promise when the technology stays in China?"
+          },
+          "client_profile": {
+            "zh": "核心技术在中国研发、客户遍布多地的中型科技企业。",
+            "en": "A mid-market technology business with R&D in China and customers across markets."
+          },
+          "business_stage": {
+            "zh": "由总部直接授权转向海外公司对客签约。",
+            "en": "Moving from direct parent licensing to local customer contracts."
+          },
+          "trigger_event": {
+            "zh": "投资人要求海外公司有持续经营权，客户又要求能升级、转授权和获得长期维护。",
+            "en": "Investors want continuity. Customers require upgrades, sublicensing rights and long-term maintenance."
+          },
+          "client_objective": {
+            "zh": "确定海外公司的股权与融资安排需要哪些技术权利支持，以及许可期限应当多长。",
+            "en": "Identify the technology rights and licence term needed to support the equity and financing arrangements."
+          },
+          "business_constraints": {
+            "zh": "研发成果权属、改进技术、数据访问和融资期限可能相互制约。",
+            "en": "Title, improvements, access to data and funding terms may conflict."
+          },
+          "counsel_role": {
+            "zh": "牵头核对权利来源及股东安排，协调当地专业人员审查技术跨境许可、数据和出口管制事项。",
+            "en": "Trace ownership and review shareholder arrangements. Coordinate specialist advice on cross-border licensing, data and export controls."
+          },
+          "possible_deliverable": {
+            "zh": "权利与合同期限对照表，标出融资前须补齐的许可及客户同意。",
+            "en": "A rights and term comparison identifying licences and customer consents to resolve before financing."
+          },
+          "possible_follow_up": {
+            "zh": "新增产品、地域或融资轮次时复核许可范围。",
+            "en": "Recheck licence scope for each product launch, market entry or financing round."
+          },
+          "service_ids": [
+            "ip",
+            "ownership-funds",
+            "compliance",
+            "capital-markets"
+          ],
+          "related_matter_ids": [],
+          "experience_scope": {
+            "zh": "依据为知识产权业务简介。未披露特定许可交易或争议结果。",
+            "en": "The firm biography describes the IP practice. No particular licensing mandate or litigation result is asserted."
+          },
+          "source_ids": [
+            "kw-zh",
+            "kw-en",
+            "bio"
+          ],
+          "related_line_ids": [
+            "global-capital-formation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "global-capital-formation",
+      "url": "https://www.edwardjing.com/about/practice/#global-capital-formation",
+      "name": {
+        "zh": "全球资本形成",
+        "en": "Global Capital Formation"
+      },
+      "objective": {
+        "zh": "投资人或贷款人能依靠哪些资产、合同和现金流？企业希望保留哪些决策权？",
+        "en": "Which assets, contracts and cash flows can investors or lenders rely on? Which decisions must remain with the company?"
+      },
+      "scenarios": [
+        {
+          "id": "overseas-spin-off",
+          "url": "https://www.edwardjing.com/about/practice/#overseas-spin-off",
+          "illustrative": true,
+          "title": {
+            "zh": "境外板块能否单独融资、独立上市？",
+            "en": "Can an overseas division raise capital and list separately?"
+          },
+          "client_profile": {
+            "zh": "拟引入国际资本的中国上市公司。",
+            "en": "A listed company in China seeking international investors."
+          },
+          "business_stage": {
+            "zh": "从集团内部融资转向境外业务独立筹资。",
+            "en": "Moving from parent funding to a separate capital raise."
+          },
+          "trigger_event": {
+            "zh": "新投资人要求单独估值，核心客户合同和授信仍由母公司持有。",
+            "en": "Investors want a standalone valuation, but the parent holds key customer contracts and credit lines."
+          },
+          "client_objective": {
+            "zh": "比较先引入少数股东、分拆后融资与筹备独立上市的条件和顺序。",
+            "en": "Compare bringing in a minority investor, financing a carve-out and preparing a standalone listing."
+          },
+          "business_constraints": {
+            "zh": "共用人员、担保、技术和关联采购可能影响业务独立性及可核实成本。",
+            "en": "Shared staff, guarantees, technology and related-party purchasing complicate standalone cost and dependency analysis."
+          },
+          "counsel_role": {
+            "zh": "与管理层、财务顾问和各地律师划定分拆范围，核对母公司审批、披露及上市地要求。",
+            "en": "Define the carve-out perimeter with management, financial advisers and counsel. Map parent approvals, disclosure and listing-market requirements."
+          },
+          "possible_deliverable": {
+            "zh": "分拆清单和融资次序表，逐项说明哪些合同、资产和担保需要处理。",
+            "en": "A carve-out and financing sequence identifying contracts, assets and guarantees requiring action."
+          },
+          "possible_follow_up": {
+            "zh": "在投资条款书、重组和上市申报各阶段复核同一套独立性假设。",
+            "en": "Revisit the same independence assumptions at term sheet, restructuring and filing stages."
+          },
+          "service_ids": [
+            "capital-markets",
+            "acquisitions",
+            "ownership-funds"
+          ],
+          "related_matter_ids": [
+            "leyard",
+            "icbc",
+            "zhongsheng"
+          ],
+          "experience_scope": {
+            "zh": "利亚德涉及资产收购与配套融资，另两项为发行上市经历。未将其列作分拆上市。",
+            "en": "Leyard involved an acquisition with financing. The other examples are listings. None is presented as a spin-off mandate."
+          },
+          "source_ids": [
+            "kw-zh",
+            "kw-en",
+            "kw-sg-capital"
+          ],
+          "related_line_ids": [
+            "global-business-restructuring"
+          ]
+        },
+        {
+          "id": "infrastructure-funding",
+          "url": "https://www.edwardjing.com/about/practice/#infrastructure-funding",
+          "illustrative": true,
+          "title": {
+            "zh": "基础设施有稳定利润，什么资金最合适？",
+            "en": "What funding fits a profitable infrastructure business?"
+          },
+          "client_profile": {
+            "zh": "持有海外数据中心、物流园或其他运营资产的企业。",
+            "en": "An owner of overseas data centres, logistics parks or other operating assets."
+          },
+          "business_stage": {
+            "zh": "由建设期融资转向成熟资产再融资。",
+            "en": "Refinancing an operating asset after construction."
+          },
+          "trigger_event": {
+            "zh": "项目产生稳定收入，股东考虑通过新加坡市场融资，释放资金用于新项目。",
+            "en": "With steady income, sponsors are considering Singapore capital markets to fund the next project."
+          },
+          "client_objective": {
+            "zh": "比较贷款、债券、股权融资及新加坡 REITs 的可行性和控制权影响。",
+            "en": "Compare debt facilities, bonds, equity and a possible Singapore REIT, including the impact on control."
+          },
+          "business_constraints": {
+            "zh": "利润中可能同时包含租金和服务费。租约、特许经营期和债务到期日也可能错开。",
+            "en": "Profits may include both rent and service fees. Leases, concessions and debt may expire at different times."
+          },
+          "counsel_role": {
+            "zh": "牵头梳理资产权属、现金流和合同，协调投行、审计、估值、税务及新加坡和资产所在地律师分工。",
+            "en": "Map title, cash flows and contracts. Coordinate banks, auditors, valuers, tax advisers and lawyers in Singapore and the asset jurisdiction."
+          },
+          "possible_deliverable": {
+            "zh": "按资金来源列明可依赖的收入、主要限制和所需专业意见。",
+            "en": "A comparison of funding routes showing dependable income, key constraints and specialist advice needed."
+          },
+          "possible_follow_up": {
+            "zh": "在融资条款变化、租约续签或装入新资产时重估方案。",
+            "en": "Revisit the route when financing terms, leases or the asset portfolio change."
+          },
+          "service_ids": [
+            "infrastructure-reits",
+            "capital-markets"
+          ],
+          "related_matter_ids": [
+            "greentown"
+          ],
+          "experience_scope": {
+            "zh": "绿城项目为新加坡可转债。基础设施 REITs 为关注方向，个别项目资格须另行评估。",
+            "en": "Greentown concerns convertible bonds in Singapore. Infrastructure REITs are a focus area. Eligibility requires a separate assessment."
+          },
+          "source_ids": [
+            "kw-sg-capital",
+            "kw-zh",
+            "kw-en"
+          ],
+          "related_line_ids": []
+        }
+      ]
+    }
+  ]
 }
